@@ -1,0 +1,198 @@
+[
+  {
+    "path": "/embed/calculator?lang=en",
+    "url": "https://porta-potty.ca/embed/calculator?lang=en",
+    "language": "en",
+    "type": "calculator",
+    "source": "archive/queries/1543f3bdfc7be30905aab49b.html",
+    "seo": {
+      "title": "Porta Potty Rental Cost Calculator",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "robots",
+          "content": "noindex, nofollow"
+        }
+      ],
+      "canonical": "",
+      "alternates": {},
+      "headings": [
+        {
+          "level": 2,
+          "text": "Porta Potty Rental Cost Calculator"
+        }
+      ],
+      "structuredData": []
+    },
+    "inertAnchors": [],
+    "components": {},
+    "switch": "",
+    "copy": "## Porta Potty Rental Cost Calculator\nEstimate your rental cost in 30 seconds\nUnit type\nStandard portable toilet\nDeluxe flushable unit\nWheelchair-accessible unit\nHeated winter unit\nLuxury restroom trailer\nHand-wash station\nRental duration\n1 day (event)\nWeekend (Fri–Sun)\n1 week\n1 month\n3+ months\nNumber of units: 1\n1 10 25 50+\nSame-day delivery (rush fee)\nRemote location (long-distance surcharge)\nEstimated total\n$125 – $200\nAll-inclusive estimate: delivery, pickup and weekly servicing included. Final pricing depends on city, dates and site access.\nGet an Exact Quote\nPowered by Porta-Potty.ca — Portable Toilet Rental Across Canada",
+    "links": [
+      {
+        "href": "/contact",
+        "text": "Get an Exact Quote"
+      },
+      {
+        "href": "https://porta-potty.ca",
+        "text": "Powered by Porta-Potty.ca — Portable Toilet Rental Across Canada",
+        "rel": "noopener",
+        "target": "_blank"
+      }
+    ],
+    "media": [],
+    "controls": [
+      {
+        "tag": "form",
+        "attributes": {
+          "class": "space-y-5"
+        }
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "_R_1av5vivb_-unit",
+          "class": "block text-sm font-semibold text-gray-700 mb-2"
+        },
+        "label": "Unit type"
+      },
+      {
+        "tag": "select",
+        "attributes": {
+          "id": "_R_1av5vivb_-unit",
+          "class": "w-full px-4 py-3 border border-gray-300 rounded-xl focus:border-[#1B5E20] focus:outline-none"
+        },
+        "options": [
+          {
+            "text": "Standard portable toilet",
+            "value": "standard",
+            "selected": ""
+          },
+          {
+            "text": "Deluxe flushable unit",
+            "value": "deluxe"
+          },
+          {
+            "text": "Wheelchair-accessible unit",
+            "value": "accessible"
+          },
+          {
+            "text": "Heated winter unit",
+            "value": "heated"
+          },
+          {
+            "text": "Luxury restroom trailer",
+            "value": "trailer"
+          },
+          {
+            "text": "Hand-wash station",
+            "value": "handwash"
+          }
+        ]
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "_R_1av5vivb_-duration",
+          "class": "block text-sm font-semibold text-gray-700 mb-2"
+        },
+        "label": "Rental duration"
+      },
+      {
+        "tag": "select",
+        "attributes": {
+          "id": "_R_1av5vivb_-duration",
+          "class": "w-full px-4 py-3 border border-gray-300 rounded-xl focus:border-[#1B5E20] focus:outline-none"
+        },
+        "options": [
+          {
+            "text": "1 day (event)",
+            "value": "day"
+          },
+          {
+            "text": "Weekend (Fri–Sun)",
+            "value": "weekend"
+          },
+          {
+            "text": "1 week",
+            "value": "week"
+          },
+          {
+            "text": "1 month",
+            "value": "month",
+            "selected": ""
+          },
+          {
+            "text": "3+ months",
+            "value": "multi-month"
+          }
+        ]
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "_R_1av5vivb_-units",
+          "class": "block text-sm font-semibold text-gray-700 mb-2"
+        },
+        "label": "Number of units: 1"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "id": "_R_1av5vivb_-units",
+          "type": "range",
+          "min": "1",
+          "max": "50",
+          "class": "w-full",
+          "value": "1"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "class": "flex items-center gap-2 text-sm text-gray-700 cursor-pointer"
+        },
+        "label": "Same-day delivery (rush fee)"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "type": "checkbox",
+          "class": "w-4 h-4"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "class": "flex items-center gap-2 text-sm text-gray-700 cursor-pointer"
+        },
+        "label": "Remote location (long-distance surcharge)"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "type": "checkbox",
+          "class": "w-4 h-4"
+        },
+        "label": ""
+      }
+    ],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": []
+  }
+]

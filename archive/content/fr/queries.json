@@ -1,0 +1,198 @@
+[
+  {
+    "path": "/embed/calculator?lang=fr",
+    "url": "https://porta-potty.ca/embed/calculator?lang=fr",
+    "language": "fr",
+    "type": "calculator",
+    "source": "archive/queries/d31d1b6558cb9de501a3eb2f.html",
+    "seo": {
+      "title": "Porta Potty Rental Cost Calculator",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "robots",
+          "content": "noindex, nofollow"
+        }
+      ],
+      "canonical": "",
+      "alternates": {},
+      "headings": [
+        {
+          "level": 2,
+          "text": "Calculateur de Coût de Location"
+        }
+      ],
+      "structuredData": []
+    },
+    "inertAnchors": [],
+    "components": {},
+    "switch": "",
+    "copy": "## Calculateur de Coût de Location\nEstimation en 30 secondes\nType d'unité\nToilette portative standard\nUnité de luxe avec chasse\nUnité accessible en fauteuil\nUnité chauffée d'hiver\nRemorque sanitaire de luxe\nStation lave-mains\nDurée de location\n1 jour (événement)\nFin de semaine (ven–dim)\n1 semaine\n1 mois\n3 mois+\nNombre d'unités: 1\n1 10 25 50+\nLivraison le jour même (frais d'urgence)\nLieu éloigné (surcharge longue distance)\nTotal estimé\n125 $ – 200 $\nEstimation tout-inclus : livraison, ramassage et entretien hebdomadaire inclus. Prix final selon la ville, les dates et l'accès au site.\nObtenir un Prix Exact\nPropulsé par Porta-Potty.ca — Location de toilettes portatives au Canada",
+    "links": [
+      {
+        "href": "/fr/contact",
+        "text": "Obtenir un Prix Exact"
+      },
+      {
+        "href": "https://porta-potty.ca",
+        "text": "Propulsé par Porta-Potty.ca — Location de toilettes portatives au Canada",
+        "rel": "noopener",
+        "target": "_blank"
+      }
+    ],
+    "media": [],
+    "controls": [
+      {
+        "tag": "form",
+        "attributes": {
+          "class": "space-y-5"
+        }
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "_R_1av5vivb_-unit",
+          "class": "block text-sm font-semibold text-gray-700 mb-2"
+        },
+        "label": "Type d'unité"
+      },
+      {
+        "tag": "select",
+        "attributes": {
+          "id": "_R_1av5vivb_-unit",
+          "class": "w-full px-4 py-3 border border-gray-300 rounded-xl focus:border-[#1B5E20] focus:outline-none"
+        },
+        "options": [
+          {
+            "text": "Toilette portative standard",
+            "value": "standard",
+            "selected": ""
+          },
+          {
+            "text": "Unité de luxe avec chasse",
+            "value": "deluxe"
+          },
+          {
+            "text": "Unité accessible en fauteuil",
+            "value": "accessible"
+          },
+          {
+            "text": "Unité chauffée d'hiver",
+            "value": "heated"
+          },
+          {
+            "text": "Remorque sanitaire de luxe",
+            "value": "trailer"
+          },
+          {
+            "text": "Station lave-mains",
+            "value": "handwash"
+          }
+        ]
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "_R_1av5vivb_-duration",
+          "class": "block text-sm font-semibold text-gray-700 mb-2"
+        },
+        "label": "Durée de location"
+      },
+      {
+        "tag": "select",
+        "attributes": {
+          "id": "_R_1av5vivb_-duration",
+          "class": "w-full px-4 py-3 border border-gray-300 rounded-xl focus:border-[#1B5E20] focus:outline-none"
+        },
+        "options": [
+          {
+            "text": "1 jour (événement)",
+            "value": "day"
+          },
+          {
+            "text": "Fin de semaine (ven–dim)",
+            "value": "weekend"
+          },
+          {
+            "text": "1 semaine",
+            "value": "week"
+          },
+          {
+            "text": "1 mois",
+            "value": "month",
+            "selected": ""
+          },
+          {
+            "text": "3 mois+",
+            "value": "multi-month"
+          }
+        ]
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "_R_1av5vivb_-units",
+          "class": "block text-sm font-semibold text-gray-700 mb-2"
+        },
+        "label": "Nombre d'unités: 1"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "id": "_R_1av5vivb_-units",
+          "type": "range",
+          "min": "1",
+          "max": "50",
+          "class": "w-full",
+          "value": "1"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "class": "flex items-center gap-2 text-sm text-gray-700 cursor-pointer"
+        },
+        "label": "Livraison le jour même (frais d'urgence)"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "type": "checkbox",
+          "class": "w-4 h-4"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "class": "flex items-center gap-2 text-sm text-gray-700 cursor-pointer"
+        },
+        "label": "Lieu éloigné (surcharge longue distance)"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "type": "checkbox",
+          "class": "w-4 h-4"
+        },
+        "label": ""
+      }
+    ],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": []
+  }
+]

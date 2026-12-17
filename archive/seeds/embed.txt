@@ -1,0 +1,3 @@
+/embed/calculator
+/embed/calculator?lang=en
+/embed/calculator?lang=fr

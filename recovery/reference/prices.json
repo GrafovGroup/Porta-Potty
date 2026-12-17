@@ -1,0 +1,1306 @@
+{
+  "chrome": "159.0.8154.107",
+  "issues": [],
+  "compared": 36,
+  "definition": "Offline is the actual export. Control removes only the discretionary price breaks and emergency wrapping in disposable tabs. Overflow fields show extra CSS pixels. Image metrics compare controls to the original captures.",
+  "changedHeights": 32,
+  "worstControlPercentOver10": 0.03242,
+  "results": [
+    {
+      "image": "images/standard-en-desktop.jpg",
+      "path": "/standard-portable-toilet",
+      "device": "desktop",
+      "offline": {
+        "text": "$125-$200/month",
+        "boxHeight": 80,
+        "boxWidth": 256,
+        "textOverflow": 0,
+        "cardOverflow": 0,
+        "pageWidth": 1600,
+        "pageOverflow": 0
+      },
+      "control": {
+        "text": "$125-$200/month",
+        "boxHeight": 40,
+        "boxWidth": 256,
+        "textOverflow": 67,
+        "cardOverflow": 35,
+        "pageWidth": 1600,
+        "pageOverflow": 0
+      },
+      "controlExtent": 1600,
+      "controlVersusLive": {
+        "localWidth": 1600,
+        "localHeight": 4558,
+        "heightDelta": 0,
+        "equalJPEG": true,
+        "differentAreaPixels": 0,
+        "originalSHA256": "1a646fdec02b917dd920dea3de79f195c1f6c3a9c8c0e54e268fb74c12caa61c",
+        "localSHA256": "1a646fdec02b917dd920dea3de79f195c1f6c3a9c8c0e54e268fb74c12caa61c",
+        "meanChannelError": 0,
+        "percentOver10": 0,
+        "percentOver32": 0
+      }
+    },
+    {
+      "image": "images/standard-en-mobile.jpg",
+      "path": "/standard-portable-toilet",
+      "device": "mobile",
+      "offline": {
+        "text": "$125-$200/month",
+        "boxHeight": 80,
+        "boxWidth": 278,
+        "textOverflow": 0,
+        "cardOverflow": 0,
+        "pageWidth": 390,
+        "pageOverflow": 0
+      },
+      "control": {
+        "text": "$125-$200/month",
+        "boxHeight": 40,
+        "boxWidth": 278,
+        "textOverflow": 45,
+        "cardOverflow": 13,
+        "pageWidth": 390,
+        "pageOverflow": 0
+      },
+      "controlExtent": 390,
+      "controlVersusLive": {
+        "localWidth": 390,
+        "localHeight": 7764,
+        "heightDelta": 0,
+        "equalJPEG": false,
+        "differentAreaPixels": 0,
+        "originalSHA256": "f590a78f96f1177b9dc6a77b86668c09cf69403331c5d54da63f30a273e2075e",
+        "localSHA256": "5c69e75285a01dbcfdd6b3695f23d6c5a8a3a32374b29373031f78982395949e",
+        "meanChannelError": 0.00042,
+        "percentOver10": 0.00076,
+        "percentOver32": 7e-05
+      }
+    },
+    {
+      "image": "images/standard-fr-desktop.jpg",
+      "path": "/fr/toilette-portative-standard",
+      "device": "desktop",
+      "offline": {
+        "text": "$125-$200/month",
+        "boxHeight": 80,
+        "boxWidth": 256,
+        "textOverflow": 0,
+        "cardOverflow": 0,
+        "pageWidth": 1600,
+        "pageOverflow": 0
+      },
+      "control": {
+        "text": "$125-$200/month",
+        "boxHeight": 40,
+        "boxWidth": 256,
+        "textOverflow": 67,
+        "cardOverflow": 35,
+        "pageWidth": 1600,
+        "pageOverflow": 0
+      },
+      "controlExtent": 1600,
+      "controlVersusLive": {
+        "localWidth": 1600,
+        "localHeight": 4597,
+        "heightDelta": 0,
+        "equalJPEG": false,
+        "differentAreaPixels": 0,
+        "originalSHA256": "6f99b9e6feeaed0000489ac60fdebde47ac6c37a049dd4017cd7afc01647e24f",
+        "localSHA256": "dbc436a0868fdfe8e316e9c29629ef279c3b74fd06b05c7acb013d5e46a668c6",
+        "meanChannelError": 0.08114,
+        "percentOver10": 0.00209,
+        "percentOver32": 0.0
+      }
+    },
+    {
+      "image": "images/standard-fr-mobile.jpg",
+      "path": "/fr/toilette-portative-standard",
+      "device": "mobile",
+      "offline": {
+        "text": "$125-$200/month",
+        "boxHeight": 80,
+        "boxWidth": 278,
+        "textOverflow": 0,
+        "cardOverflow": 0,
+        "pageWidth": 390,
+        "pageOverflow": 0
+      },
+      "control": {
+        "text": "$125-$200/month",
+        "boxHeight": 40,
+        "boxWidth": 278,
+        "textOverflow": 45,
+        "cardOverflow": 13,
+        "pageWidth": 390,
+        "pageOverflow": 0
+      },
+      "controlExtent": 390,
+      "controlVersusLive": {
+        "localWidth": 390,
+        "localHeight": 7920,
+        "heightDelta": 0,
+        "equalJPEG": false,
+        "differentAreaPixels": 0,
+        "originalSHA256": "c748f9d5928e10ee7ee0d1a4c503d3dee1c0530399bba1c43f3b9b9a54997c68",
+        "localSHA256": "4c1b34e9c5bb342c6ef1f6c1da275fc0114abf901276dbd3b336fec3e8d8e5c5",
+        "meanChannelError": 0.00238,
+        "percentOver10": 0.00602,
+        "percentOver32": 0.00036
+      }
+    },
+    {
+      "image": "images/flushable-en-desktop.jpg",
+      "path": "/deluxe-flushable-unit",
+      "device": "desktop",
+      "offline": {
+        "text": "$250-$450/month",
+        "boxHeight": 80,
+        "boxWidth": 256,
+        "textOverflow": 0,
+        "cardOverflow": 0,
+        "pageWidth": 1600,
+        "pageOverflow": 0
+      },
+      "control": {
+        "text": "$250-$450/month",
+        "boxHeight": 40,
+        "boxWidth": 256,
+        "textOverflow": 75,
+        "cardOverflow": 43,
+        "pageWidth": 1600,
+        "pageOverflow": 0
+      },
+      "controlExtent": 1600,
+      "controlVersusLive": {
+        "localWidth": 1600,
+        "localHeight": 5374,
+        "heightDelta": 0,
+        "equalJPEG": true,
+        "differentAreaPixels": 0,
+        "originalSHA256": "e3e0f37cd508646904621fda200b390a565e0202a6b2d3a0e88c4716cecc8bae",
+        "localSHA256": "e3e0f37cd508646904621fda200b390a565e0202a6b2d3a0e88c4716cecc8bae",
+        "meanChannelError": 0,
+        "percentOver10": 0,
+        "percentOver32": 0
+      }
+    },
+    {
+      "image": "images/flushable-en-mobile.jpg",
+      "path": "/deluxe-flushable-unit",
+      "device": "mobile",
+      "offline": {
+        "text": "$250-$450/month",
+        "boxHeight": 80,
+        "boxWidth": 278,
+        "textOverflow": 0,
+        "cardOverflow": 0,
+        "pageWidth": 390,
+        "pageOverflow": 0
+      },
+      "control": {
+        "text": "$250-$450/month",
+        "boxHeight": 40,
+        "boxWidth": 278,
+        "textOverflow": 53,
+        "cardOverflow": 21,
+        "pageWidth": 390,
+        "pageOverflow": 0
+      },
+      "controlExtent": 390,
+      "controlVersusLive": {
+        "localWidth": 390,
+        "localHeight": 8318,
+        "heightDelta": 0,
+        "equalJPEG": false,
+        "differentAreaPixels": 0,
+        "originalSHA256": "5a170c74ff73d0b43af43a38aeb8e3bbb9fd98b6d6b22c111d379f9795338e01",
+        "localSHA256": "c9e2e5ab4851891600124411bb60a41a29b3e19ef519e219323a7fd43bf537b5",
+        "meanChannelError": 0.00043,
+        "percentOver10": 0.00096,
+        "percentOver32": 3e-05
+      }
+    },
+    {
+      "image": "images/flushable-fr-desktop.jpg",
+      "path": "/fr/unite-luxe-chasse-eau",
+      "device": "desktop",
+      "offline": {
+        "text": "$250-$450/month",
+        "boxHeight": 80,
+        "boxWidth": 256,
+        "textOverflow": 0,
+        "cardOverflow": 0,
+        "pageWidth": 1600,
+        "pageOverflow": 0
+      },
+      "control": {
+        "text": "$250-$450/month",
+        "boxHeight": 40,
+        "boxWidth": 256,
+        "textOverflow": 75,
+        "cardOverflow": 43,
+        "pageWidth": 1600,
+        "pageOverflow": 0
+      },
+      "controlExtent": 1600,
+      "controlVersusLive": {
+        "localWidth": 1600,
+        "localHeight": 5345,
+        "heightDelta": 0,
+        "equalJPEG": false,
+        "differentAreaPixels": 0,
+        "originalSHA256": "dc2ab627b40f5a538e03edf3d73344944cf4ca4bceb059efe05f0e863d5dc776",
+        "localSHA256": "952d16f6ae10fc9ae2df807a81dda6fb3b53520250c1069c705622018c148ab3",
+        "meanChannelError": 0.00832,
+        "percentOver10": 1e-05,
+        "percentOver32": 0.0
+      }
+    },
+    {
+      "image": "images/flushable-fr-mobile.jpg",
+      "path": "/fr/unite-luxe-chasse-eau",
+      "device": "mobile",
+      "offline": {
+        "text": "$250-$450/month",
+        "boxHeight": 80,
+        "boxWidth": 278,
+        "textOverflow": 0,
+        "cardOverflow": 0,
+        "pageWidth": 390,
+        "pageOverflow": 0
+      },
+      "control": {
+        "text": "$250-$450/month",
+        "boxHeight": 40,
+        "boxWidth": 278,
+        "textOverflow": 53,
+        "cardOverflow": 21,
+        "pageWidth": 390,
+        "pageOverflow": 0
+      },
+      "controlExtent": 390,
+      "controlVersusLive": {
+        "localWidth": 390,
+        "localHeight": 8371,
+        "heightDelta": 0,
+        "equalJPEG": false,
+        "differentAreaPixels": 0,
+        "originalSHA256": "7a03a30fb671fc4a75e365bad61bb2c178e34a834ad4a72da46f8fa17e80cf09",
+        "localSHA256": "99803be68b22a2bd9285a6a34d036ab6c1a155a4e05b51368e2e7c3731153ad4",
+        "meanChannelError": 0.07751,
+        "percentOver10": 0.00579,
+        "percentOver32": 0.00025
+      }
+    },
+    {
+      "image": "images/accessible-en-desktop.jpg",
+      "path": "/wheelchair-accessible-unit",
+      "device": "desktop",
+      "offline": {
+        "text": "$200-$350/month",
+        "boxHeight": 80,
+        "boxWidth": 256,
+        "textOverflow": 0,
+        "cardOverflow": 0,
+        "pageWidth": 1600,
+        "pageOverflow": 0
+      },
+      "control": {
+        "text": "$200-$350/month",
+        "boxHeight": 40,
+        "boxWidth": 256,
+        "textOverflow": 76,
+        "cardOverflow": 44,
+        "pageWidth": 1600,
+        "pageOverflow": 0
+      },
+      "controlExtent": 1600,
+      "controlVersusLive": {
+        "localWidth": 1600,
+        "localHeight": 4555,
+        "heightDelta": 1,
+        "equalJPEG": false,
+        "differentAreaPixels": 1600,
+        "originalSHA256": "b152e1bc437a5338e53490e2cd584aa57c58ed05054841d289015a7028d6d018",
+        "localSHA256": "7af57f72bc77f1b4edac5fef0bfef2da15997b756e0925ab84d1023b5c79034e",
+        "meanChannelError": 0.01174,
+        "percentOver10": 0.02195,
+        "percentOver32": 0.02195
+      }
+    },
+    {
+      "image": "images/accessible-en-mobile.jpg",
+      "path": "/wheelchair-accessible-unit",
+      "device": "mobile",
+      "offline": {
+        "text": "$200-$350/month",
+        "boxHeight": 80,
+        "boxWidth": 278,
+        "textOverflow": 0,
+        "cardOverflow": 0,
+        "pageWidth": 390,
+        "pageOverflow": 0
+      },
+      "control": {
+        "text": "$200-$350/month",
+        "boxHeight": 40,
+        "boxWidth": 278,
+        "textOverflow": 54,
+        "cardOverflow": 22,
+        "pageWidth": 390,
+        "pageOverflow": 0
+      },
+      "controlExtent": 390,
+      "controlVersusLive": {
+        "localWidth": 390,
+        "localHeight": 7819,
+        "heightDelta": 0,
+        "equalJPEG": false,
+        "differentAreaPixels": 0,
+        "originalSHA256": "1f081a74d454813ea0a180aeb770fa5fa3821c8809d174699439603a1f719889",
+        "localSHA256": "e3983396accef18cc5e18d74462280a0b562d04489b5bf3dbbd7574dc4e33fe7",
+        "meanChannelError": 0.00043,
+        "percentOver10": 0.00105,
+        "percentOver32": 7e-05
+      }
+    },
+    {
+      "image": "images/accessible-fr-desktop.jpg",
+      "path": "/fr/unite-accessible-fauteuil-roulant",
+      "device": "desktop",
+      "offline": {
+        "text": "$200-$350/month",
+        "boxHeight": 80,
+        "boxWidth": 256,
+        "textOverflow": 0,
+        "cardOverflow": 0,
+        "pageWidth": 1600,
+        "pageOverflow": 0
+      },
+      "control": {
+        "text": "$200-$350/month",
+        "boxHeight": 40,
+        "boxWidth": 256,
+        "textOverflow": 76,
+        "cardOverflow": 44,
+        "pageWidth": 1600,
+        "pageOverflow": 0
+      },
+      "controlExtent": 1600,
+      "controlVersusLive": {
+        "localWidth": 1600,
+        "localHeight": 4608,
+        "heightDelta": 1,
+        "equalJPEG": false,
+        "differentAreaPixels": 1600,
+        "originalSHA256": "18342d3ca74a9aa91759d916266aca2efa008c4dfaee464aa331ac578b061c34",
+        "localSHA256": "da8f68ded3effca3cac5f625b802da3b1654abdfceaae3748b26619668664514",
+        "meanChannelError": 0.01636,
+        "percentOver10": 0.02177,
+        "percentOver32": 0.0217
+      }
+    },
+    {
+      "image": "images/accessible-fr-mobile.jpg",
+      "path": "/fr/unite-accessible-fauteuil-roulant",
+      "device": "mobile",
+      "offline": {
+        "text": "$200-$350/month",
+        "boxHeight": 80,
+        "boxWidth": 278,
+        "textOverflow": 0,
+        "cardOverflow": 0,
+        "pageWidth": 390,
+        "pageOverflow": 0
+      },
+      "control": {
+        "text": "$200-$350/month",
+        "boxHeight": 40,
+        "boxWidth": 278,
+        "textOverflow": 54,
+        "cardOverflow": 22,
+        "pageWidth": 390,
+        "pageOverflow": 0
+      },
+      "controlExtent": 390,
+      "controlVersusLive": {
+        "localWidth": 390,
+        "localHeight": 7999,
+        "heightDelta": 0,
+        "equalJPEG": false,
+        "differentAreaPixels": 0,
+        "originalSHA256": "8ac263eea6083ff2de50113f24f49192a386d6e233fca5da7177b47b0b931550",
+        "localSHA256": "13166b2347c5247729a1b76c8e63c469e501cbe8e76e0322367a4b9239c1fe08",
+        "meanChannelError": 0.04507,
+        "percentOver10": 0.00686,
+        "percentOver32": 0.00013
+      }
+    },
+    {
+      "image": "images/trailer-en-desktop.jpg",
+      "path": "/luxury-restroom-trailer",
+      "device": "desktop",
+      "offline": {
+        "text": "$800-$3,000+/event",
+        "boxHeight": 80,
+        "boxWidth": 256,
+        "textOverflow": 0,
+        "cardOverflow": 0,
+        "pageWidth": 1600,
+        "pageOverflow": 0
+      },
+      "control": {
+        "text": "$800-$3,000+/event",
+        "boxHeight": 40,
+        "boxWidth": 256,
+        "textOverflow": 123,
+        "cardOverflow": 91,
+        "pageWidth": 1600,
+        "pageOverflow": 0
+      },
+      "controlExtent": 1600,
+      "controlVersusLive": {
+        "localWidth": 1600,
+        "localHeight": 4619,
+        "heightDelta": 0,
+        "equalJPEG": false,
+        "differentAreaPixels": 0,
+        "originalSHA256": "35ef4e17cb1965c52181a726676a033297c579c4604e3fd3b4e8c577e40be701",
+        "localSHA256": "779af5ce3261ba48b958475c04070b99f5095bb93218cbfdd4349c2c2bebd000",
+        "meanChannelError": 0.00827,
+        "percentOver10": 0.0,
+        "percentOver32": 0.0
+      }
+    },
+    {
+      "image": "images/trailer-en-mobile.jpg",
+      "path": "/luxury-restroom-trailer",
+      "device": "mobile",
+      "offline": {
+        "text": "$800-$3,000+/event",
+        "boxHeight": 80,
+        "boxWidth": 278,
+        "textOverflow": 0,
+        "cardOverflow": 0,
+        "pageWidth": 390,
+        "pageOverflow": 0
+      },
+      "control": {
+        "text": "$800-$3,000+/event",
+        "boxHeight": 40,
+        "boxWidth": 278,
+        "textOverflow": 101,
+        "cardOverflow": 69,
+        "pageWidth": 435,
+        "pageOverflow": 45
+      },
+      "controlExtent": 435,
+      "controlVersusLive": {
+        "localWidth": 390,
+        "localHeight": 7852,
+        "heightDelta": 0,
+        "equalJPEG": false,
+        "differentAreaPixels": 0,
+        "originalSHA256": "fa54d51d0b37b4b6292d3a3deb600a801e9836d53b8c096738b1e3539ec6774f",
+        "localSHA256": "539eb9550fd95a724275e89b19b21523d5568aa76fb6f87f57d18107e788720b",
+        "meanChannelError": 0.00042,
+        "percentOver10": 0.00088,
+        "percentOver32": 7e-05
+      }
+    },
+    {
+      "image": "images/trailer-fr-desktop.jpg",
+      "path": "/fr/remorque-toilettes-luxe",
+      "device": "desktop",
+      "offline": {
+        "text": "$800-$3,000+/event",
+        "boxHeight": 80,
+        "boxWidth": 256,
+        "textOverflow": 0,
+        "cardOverflow": 0,
+        "pageWidth": 1600,
+        "pageOverflow": 0
+      },
+      "control": {
+        "text": "$800-$3,000+/event",
+        "boxHeight": 40,
+        "boxWidth": 256,
+        "textOverflow": 123,
+        "cardOverflow": 91,
+        "pageWidth": 1600,
+        "pageOverflow": 0
+      },
+      "controlExtent": 1600,
+      "controlVersusLive": {
+        "localWidth": 1600,
+        "localHeight": 4668,
+        "heightDelta": 0,
+        "equalJPEG": false,
+        "differentAreaPixels": 0,
+        "originalSHA256": "a0a009d03ef92ea968361e9100197e485b62c33f09c1db807a4f810e26252351",
+        "localSHA256": "a33c7357645b270ee95114e5a4e26369e65a1ca1da6e1b313b178f6c7fb744b7",
+        "meanChannelError": 0.00959,
+        "percentOver10": 0.0,
+        "percentOver32": 0.0
+      }
+    },
+    {
+      "image": "images/trailer-fr-mobile.jpg",
+      "path": "/fr/remorque-toilettes-luxe",
+      "device": "mobile",
+      "offline": {
+        "text": "$800-$3,000+/event",
+        "boxHeight": 80,
+        "boxWidth": 278,
+        "textOverflow": 0,
+        "cardOverflow": 0,
+        "pageWidth": 390,
+        "pageOverflow": 0
+      },
+      "control": {
+        "text": "$800-$3,000+/event",
+        "boxHeight": 40,
+        "boxWidth": 278,
+        "textOverflow": 101,
+        "cardOverflow": 69,
+        "pageWidth": 435,
+        "pageOverflow": 45
+      },
+      "controlExtent": 435,
+      "controlVersusLive": {
+        "localWidth": 390,
+        "localHeight": 8092,
+        "heightDelta": 0,
+        "equalJPEG": false,
+        "differentAreaPixels": 0,
+        "originalSHA256": "861cae1b402e1262fcbc69f2f4d9e47ec6b9206fbcb0fbed4ef67765cb5409eb",
+        "localSHA256": "b6ba8e52f9cd63dc780cbbeefa889acf880c3e1bd7246bf08f7c9c44ac6853df",
+        "meanChannelError": 0.05122,
+        "percentOver10": 0.00536,
+        "percentOver32": 0.00019
+      }
+    },
+    {
+      "image": "images/construction-unit-en-desktop.jpg",
+      "path": "/construction-portable-toilet",
+      "device": "desktop",
+      "offline": {
+        "text": "$150-$250/month",
+        "boxHeight": 80,
+        "boxWidth": 256,
+        "textOverflow": 0,
+        "cardOverflow": 0,
+        "pageWidth": 1600,
+        "pageOverflow": 0
+      },
+      "control": {
+        "text": "$150-$250/month",
+        "boxHeight": 40,
+        "boxWidth": 256,
+        "textOverflow": 67,
+        "cardOverflow": 35,
+        "pageWidth": 1600,
+        "pageOverflow": 0
+      },
+      "controlExtent": 1600,
+      "controlVersusLive": {
+        "localWidth": 1600,
+        "localHeight": 5327,
+        "heightDelta": 1,
+        "equalJPEG": false,
+        "differentAreaPixels": 1600,
+        "originalSHA256": "49ad62afe840bcb0f671a2115aa1a8ef34cdc422587eb32578cb7363cdd8f684",
+        "localSHA256": "bd3b6b65c3f9797f74dd6f397e815b2e078450c9c04e91f801d7d942677df657",
+        "meanChannelError": 0.00366,
+        "percentOver10": 0.01877,
+        "percentOver32": 0.01877
+      }
+    },
+    {
+      "image": "images/construction-unit-en-mobile.jpg",
+      "path": "/construction-portable-toilet",
+      "device": "mobile",
+      "offline": {
+        "text": "$150-$250/month",
+        "boxHeight": 80,
+        "boxWidth": 278,
+        "textOverflow": 0,
+        "cardOverflow": 0,
+        "pageWidth": 390,
+        "pageOverflow": 0
+      },
+      "control": {
+        "text": "$150-$250/month",
+        "boxHeight": 40,
+        "boxWidth": 278,
+        "textOverflow": 45,
+        "cardOverflow": 13,
+        "pageWidth": 390,
+        "pageOverflow": 0
+      },
+      "controlExtent": 390,
+      "controlVersusLive": {
+        "localWidth": 390,
+        "localHeight": 9057,
+        "heightDelta": 0,
+        "equalJPEG": false,
+        "differentAreaPixels": 0,
+        "originalSHA256": "e4a93a62eef18645f3c417b914db182644c8df753d642e1d723d85ce435eb9bc",
+        "localSHA256": "a01374209c30eac6fe50c4457b7ba22c440a161df2cc29f8884953df7090c9c9",
+        "meanChannelError": 0.00032,
+        "percentOver10": 0.00065,
+        "percentOver32": 3e-05
+      }
+    },
+    {
+      "image": "images/construction-unit-fr-desktop.jpg",
+      "path": "/fr/toilette-portative-chantier",
+      "device": "desktop",
+      "offline": {
+        "text": "$150-$250/month",
+        "boxHeight": 80,
+        "boxWidth": 256,
+        "textOverflow": 0,
+        "cardOverflow": 0,
+        "pageWidth": 1600,
+        "pageOverflow": 0
+      },
+      "control": {
+        "text": "$150-$250/month",
+        "boxHeight": 40,
+        "boxWidth": 256,
+        "textOverflow": 67,
+        "cardOverflow": 35,
+        "pageWidth": 1600,
+        "pageOverflow": 0
+      },
+      "controlExtent": 1600,
+      "controlVersusLive": {
+        "localWidth": 1600,
+        "localHeight": 4670,
+        "heightDelta": 0,
+        "equalJPEG": false,
+        "differentAreaPixels": 0,
+        "originalSHA256": "cec8bcefa501979cba3ddf9649c0ce535b01913ff3e30f51b7a4a41d380f4345",
+        "localSHA256": "46007293844d03a99cb264dbacc3a356f2ad34cf85691045516348a13a610e2d",
+        "meanChannelError": 0.00921,
+        "percentOver10": 0.0,
+        "percentOver32": 0.0
+      }
+    },
+    {
+      "image": "images/construction-unit-fr-mobile.jpg",
+      "path": "/fr/toilette-portative-chantier",
+      "device": "mobile",
+      "offline": {
+        "text": "$150-$250/month",
+        "boxHeight": 80,
+        "boxWidth": 278,
+        "textOverflow": 0,
+        "cardOverflow": 0,
+        "pageWidth": 390,
+        "pageOverflow": 0
+      },
+      "control": {
+        "text": "$150-$250/month",
+        "boxHeight": 40,
+        "boxWidth": 278,
+        "textOverflow": 45,
+        "cardOverflow": 13,
+        "pageWidth": 390,
+        "pageOverflow": 0
+      },
+      "controlExtent": 390,
+      "controlVersusLive": {
+        "localWidth": 390,
+        "localHeight": 8090,
+        "heightDelta": 0,
+        "equalJPEG": false,
+        "differentAreaPixels": 0,
+        "originalSHA256": "e9be42076fd61f2874aa4339b21979f01cb9b39d7087f3ba8660dc265999329c",
+        "localSHA256": "651874fc6df1f66abf4ce305b1f4675a6e44e0777e9ab1add91523731eab1835",
+        "meanChannelError": 0.06169,
+        "percentOver10": 0.0128,
+        "percentOver32": 0.00022
+      }
+    },
+    {
+      "image": "images/winter-en-desktop.jpg",
+      "path": "/heated-winter-portable-toilet",
+      "device": "desktop",
+      "offline": {
+        "text": "$300-$500/month",
+        "boxHeight": 80,
+        "boxWidth": 256,
+        "textOverflow": 0,
+        "cardOverflow": 0,
+        "pageWidth": 1600,
+        "pageOverflow": 0
+      },
+      "control": {
+        "text": "$300-$500/month",
+        "boxHeight": 40,
+        "boxWidth": 256,
+        "textOverflow": 78,
+        "cardOverflow": 46,
+        "pageWidth": 1600,
+        "pageOverflow": 0
+      },
+      "controlExtent": 1600,
+      "controlVersusLive": {
+        "localWidth": 1600,
+        "localHeight": 4658,
+        "heightDelta": 1,
+        "equalJPEG": false,
+        "differentAreaPixels": 1600,
+        "originalSHA256": "dad4d0b32d917bdbd507c974450fd59290f28105ec78cdc0c8f45a9562e7360d",
+        "localSHA256": "aa1c1309551db2c1da726ad8d62eeec67677895dc3a764dfdcfa80b9d0a86083",
+        "meanChannelError": 0.03958,
+        "percentOver10": 0.03242,
+        "percentOver32": 0.02147
+      }
+    },
+    {
+      "image": "images/winter-en-mobile.jpg",
+      "path": "/heated-winter-portable-toilet",
+      "device": "mobile",
+      "offline": {
+        "text": "$300-$500/month",
+        "boxHeight": 80,
+        "boxWidth": 278,
+        "textOverflow": 0,
+        "cardOverflow": 0,
+        "pageWidth": 390,
+        "pageOverflow": 0
+      },
+      "control": {
+        "text": "$300-$500/month",
+        "boxHeight": 40,
+        "boxWidth": 278,
+        "textOverflow": 56,
+        "cardOverflow": 24,
+        "pageWidth": 390,
+        "pageOverflow": 0
+      },
+      "controlExtent": 390,
+      "controlVersusLive": {
+        "localWidth": 390,
+        "localHeight": 8072,
+        "heightDelta": 0,
+        "equalJPEG": false,
+        "differentAreaPixels": 0,
+        "originalSHA256": "b506590837827df096c7647e797005cff8200efa4ae8ff24f2f1ad952437cfdd",
+        "localSHA256": "9da24cbee02bfcbb7ab525a767aafd0add284d5ee9701839b33164120468af6b",
+        "meanChannelError": 0.0004,
+        "percentOver10": 0.00102,
+        "percentOver32": 0.0001
+      }
+    },
+    {
+      "image": "images/winter-fr-desktop.jpg",
+      "path": "/fr/toilette-portative-chauffee-hiver",
+      "device": "desktop",
+      "offline": {
+        "text": "$300-$500/month",
+        "boxHeight": 80,
+        "boxWidth": 256,
+        "textOverflow": 0,
+        "cardOverflow": 0,
+        "pageWidth": 1600,
+        "pageOverflow": 0
+      },
+      "control": {
+        "text": "$300-$500/month",
+        "boxHeight": 40,
+        "boxWidth": 256,
+        "textOverflow": 78,
+        "cardOverflow": 46,
+        "pageWidth": 1600,
+        "pageOverflow": 0
+      },
+      "controlExtent": 1600,
+      "controlVersusLive": {
+        "localWidth": 1600,
+        "localHeight": 4760,
+        "heightDelta": 1,
+        "equalJPEG": false,
+        "differentAreaPixels": 1600,
+        "originalSHA256": "1fec07dc765892e1433c2397ed5752d18d73b68b254c2afd839a6b62a116dc34",
+        "localSHA256": "dee67754ddefb333df3fb1c716e82110de7760d7897742b1e80fac16bafea626",
+        "meanChannelError": 0.00371,
+        "percentOver10": 0.02101,
+        "percentOver32": 0.02101
+      }
+    },
+    {
+      "image": "images/winter-fr-mobile.jpg",
+      "path": "/fr/toilette-portative-chauffee-hiver",
+      "device": "mobile",
+      "offline": {
+        "text": "$300-$500/month",
+        "boxHeight": 80,
+        "boxWidth": 278,
+        "textOverflow": 0,
+        "cardOverflow": 0,
+        "pageWidth": 390,
+        "pageOverflow": 0
+      },
+      "control": {
+        "text": "$300-$500/month",
+        "boxHeight": 40,
+        "boxWidth": 278,
+        "textOverflow": 56,
+        "cardOverflow": 24,
+        "pageWidth": 390,
+        "pageOverflow": 0
+      },
+      "controlExtent": 390,
+      "controlVersusLive": {
+        "localWidth": 390,
+        "localHeight": 8289,
+        "heightDelta": 0,
+        "equalJPEG": false,
+        "differentAreaPixels": 0,
+        "originalSHA256": "0d67ab9ac00ce9c23c1b2d8d21dca5fdd8ec4d8d11515b0561f845a51ff2b607",
+        "localSHA256": "b05f86c2b79996457a594e0fd61263c5f40698c27d66d254fa72eb6587ce6f1d",
+        "meanChannelError": 0.04528,
+        "percentOver10": 0.00582,
+        "percentOver32": 3e-05
+      }
+    },
+    {
+      "image": "images/hand-wash-en-desktop.jpg",
+      "path": "/hand-wash-station",
+      "device": "desktop",
+      "offline": {
+        "text": "$75-$200/month",
+        "boxHeight": 80,
+        "boxWidth": 256,
+        "textOverflow": 0,
+        "cardOverflow": 0,
+        "pageWidth": 1600,
+        "pageOverflow": 0
+      },
+      "control": {
+        "text": "$75-$200/month",
+        "boxHeight": 40,
+        "boxWidth": 256,
+        "textOverflow": 49,
+        "cardOverflow": 17,
+        "pageWidth": 1600,
+        "pageOverflow": 0
+      },
+      "controlExtent": 1600,
+      "controlVersusLive": {
+        "localWidth": 1600,
+        "localHeight": 4847,
+        "heightDelta": 0,
+        "equalJPEG": false,
+        "differentAreaPixels": 0,
+        "originalSHA256": "f3f22b8844903f6bbdbec80de11fb4c36428a1fcc89cb5f34e34fffe8beb9608",
+        "localSHA256": "0165c08f85bbcc7fb9282ac892bd464f85c2f5f478c654c4f4ac09fa248bbb71",
+        "meanChannelError": 0.04653,
+        "percentOver10": 8e-05,
+        "percentOver32": 0.0
+      }
+    },
+    {
+      "image": "images/hand-wash-en-mobile.jpg",
+      "path": "/hand-wash-station",
+      "device": "mobile",
+      "offline": {
+        "text": "$75-$200/month",
+        "boxHeight": 80,
+        "boxWidth": 278,
+        "textOverflow": 0,
+        "cardOverflow": 0,
+        "pageWidth": 390,
+        "pageOverflow": 0
+      },
+      "control": {
+        "text": "$75-$200/month",
+        "boxHeight": 40,
+        "boxWidth": 278,
+        "textOverflow": 27,
+        "cardOverflow": 0,
+        "pageWidth": 390,
+        "pageOverflow": 0
+      },
+      "controlExtent": 390,
+      "controlVersusLive": {
+        "localWidth": 390,
+        "localHeight": 8032,
+        "heightDelta": 0,
+        "equalJPEG": false,
+        "differentAreaPixels": 0,
+        "originalSHA256": "08b609ec190d37011f71e8e5e78371dbca5e700f4e121581a2be5359f9c64fd3",
+        "localSHA256": "98f7a1cf6545c9f4fcfa4efb3e0ff05dfd38cc732ba258408a24999ca0354b8c",
+        "meanChannelError": 0.00037,
+        "percentOver10": 0.00099,
+        "percentOver32": 3e-05
+      }
+    },
+    {
+      "image": "images/hand-wash-fr-desktop.jpg",
+      "path": "/fr/station-lavage-mains",
+      "device": "desktop",
+      "offline": {
+        "text": "$75-$200/month",
+        "boxHeight": 80,
+        "boxWidth": 256,
+        "textOverflow": 0,
+        "cardOverflow": 0,
+        "pageWidth": 1600,
+        "pageOverflow": 0
+      },
+      "control": {
+        "text": "$75-$200/month",
+        "boxHeight": 40,
+        "boxWidth": 256,
+        "textOverflow": 49,
+        "cardOverflow": 17,
+        "pageWidth": 1600,
+        "pageOverflow": 0
+      },
+      "controlExtent": 1600,
+      "controlVersusLive": {
+        "localWidth": 1600,
+        "localHeight": 4935,
+        "heightDelta": 0,
+        "equalJPEG": false,
+        "differentAreaPixels": 0,
+        "originalSHA256": "d94a4baba0388c5b45a9d0d09600d59aa64b50de37c19f46a2db2e7fd50d9c28",
+        "localSHA256": "955645e7acfd7de331d5698b1d9af8d1fa6309e3ae789862429d79631b4ce8ec",
+        "meanChannelError": 0.04405,
+        "percentOver10": 6e-05,
+        "percentOver32": 0.0
+      }
+    },
+    {
+      "image": "images/hand-wash-fr-mobile.jpg",
+      "path": "/fr/station-lavage-mains",
+      "device": "mobile",
+      "offline": {
+        "text": "$75-$200/month",
+        "boxHeight": 80,
+        "boxWidth": 278,
+        "textOverflow": 0,
+        "cardOverflow": 0,
+        "pageWidth": 390,
+        "pageOverflow": 0
+      },
+      "control": {
+        "text": "$75-$200/month",
+        "boxHeight": 40,
+        "boxWidth": 278,
+        "textOverflow": 27,
+        "cardOverflow": 0,
+        "pageWidth": 390,
+        "pageOverflow": 0
+      },
+      "controlExtent": 390,
+      "controlVersusLive": {
+        "localWidth": 390,
+        "localHeight": 8188,
+        "heightDelta": 0,
+        "equalJPEG": false,
+        "differentAreaPixels": 0,
+        "originalSHA256": "06036b491e71ddad2ae03dc7158cb210798b2474f043ccbe32afc4f5528f1e9c",
+        "localSHA256": "31982a2940aed01fc6f4622d4a6ef271d91c37f38fc0084cc2835e9716f5afd5",
+        "meanChannelError": 0.002,
+        "percentOver10": 0.00485,
+        "percentOver32": 0.00019
+      }
+    },
+    {
+      "image": "images/events-en-desktop.jpg",
+      "path": "/event-portable-toilet",
+      "device": "desktop",
+      "offline": {
+        "text": "$150-$300/event",
+        "boxHeight": 80,
+        "boxWidth": 256,
+        "textOverflow": 0,
+        "cardOverflow": 0,
+        "pageWidth": 1600,
+        "pageOverflow": 0
+      },
+      "control": {
+        "text": "$150-$300/event",
+        "boxHeight": 40,
+        "boxWidth": 256,
+        "textOverflow": 55,
+        "cardOverflow": 23,
+        "pageWidth": 1600,
+        "pageOverflow": 0
+      },
+      "controlExtent": 1600,
+      "controlVersusLive": {
+        "localWidth": 1600,
+        "localHeight": 4606,
+        "heightDelta": 0,
+        "equalJPEG": false,
+        "differentAreaPixels": 0,
+        "originalSHA256": "921c3f8eff20aa8527225048baae92ff9e6613cbfc75579814fe100ff9721707",
+        "localSHA256": "20fbce780312b8168a5870afca0ff7197fb7de87be40a9da956524400d6a5b22",
+        "meanChannelError": 0.04025,
+        "percentOver10": 0.00011,
+        "percentOver32": 0.0
+      }
+    },
+    {
+      "image": "images/events-en-mobile.jpg",
+      "path": "/event-portable-toilet",
+      "device": "mobile",
+      "offline": {
+        "text": "$150-$300/event",
+        "boxHeight": 80,
+        "boxWidth": 278,
+        "textOverflow": 0,
+        "cardOverflow": 0,
+        "pageWidth": 390,
+        "pageOverflow": 0
+      },
+      "control": {
+        "text": "$150-$300/event",
+        "boxHeight": 40,
+        "boxWidth": 278,
+        "textOverflow": 33,
+        "cardOverflow": 1,
+        "pageWidth": 390,
+        "pageOverflow": 0
+      },
+      "controlExtent": 390,
+      "controlVersusLive": {
+        "localWidth": 390,
+        "localHeight": 7931,
+        "heightDelta": 0,
+        "equalJPEG": false,
+        "differentAreaPixels": 0,
+        "originalSHA256": "d7c1d723cbf6bae12ce90bd40f2ac97c22f42b146f399c936aadb8f5045db022",
+        "localSHA256": "23d4d66bc2f0923ebe556559677a81a7e41ddee4472edbc973a6c2894a65b7d1",
+        "meanChannelError": 0.00042,
+        "percentOver10": 0.00103,
+        "percentOver32": 6e-05
+      }
+    },
+    {
+      "image": "images/events-fr-desktop.jpg",
+      "path": "/fr/toilette-portative-evenementielle",
+      "device": "desktop",
+      "offline": {
+        "text": "$150-$300/event",
+        "boxHeight": 80,
+        "boxWidth": 256,
+        "textOverflow": 0,
+        "cardOverflow": 0,
+        "pageWidth": 1600,
+        "pageOverflow": 0
+      },
+      "control": {
+        "text": "$150-$300/event",
+        "boxHeight": 40,
+        "boxWidth": 256,
+        "textOverflow": 55,
+        "cardOverflow": 23,
+        "pageWidth": 1600,
+        "pageOverflow": 0
+      },
+      "controlExtent": 1600,
+      "controlVersusLive": {
+        "localWidth": 1600,
+        "localHeight": 4635,
+        "heightDelta": 0,
+        "equalJPEG": true,
+        "differentAreaPixels": 0,
+        "originalSHA256": "f189b7209459e8e32b88bcf106b24d83177c3811b03dc2afadeb5722574fb5f4",
+        "localSHA256": "f189b7209459e8e32b88bcf106b24d83177c3811b03dc2afadeb5722574fb5f4",
+        "meanChannelError": 0,
+        "percentOver10": 0,
+        "percentOver32": 0
+      }
+    },
+    {
+      "image": "images/events-fr-mobile.jpg",
+      "path": "/fr/toilette-portative-evenementielle",
+      "device": "mobile",
+      "offline": {
+        "text": "$150-$300/event",
+        "boxHeight": 80,
+        "boxWidth": 278,
+        "textOverflow": 0,
+        "cardOverflow": 0,
+        "pageWidth": 390,
+        "pageOverflow": 0
+      },
+      "control": {
+        "text": "$150-$300/event",
+        "boxHeight": 40,
+        "boxWidth": 278,
+        "textOverflow": 33,
+        "cardOverflow": 1,
+        "pageWidth": 390,
+        "pageOverflow": 0
+      },
+      "controlExtent": 390,
+      "controlVersusLive": {
+        "localWidth": 390,
+        "localHeight": 8096,
+        "heightDelta": 0,
+        "equalJPEG": false,
+        "differentAreaPixels": 0,
+        "originalSHA256": "c7eef3c6be9847fe63de0e2c17580435a6da261913df7b1b00a21c2c03bc8ea2",
+        "localSHA256": "49e447110e51318e728669bc06d2f381632ada0fe400c6e201f22195f944aa61",
+        "meanChannelError": 0.00233,
+        "percentOver10": 0.00589,
+        "percentOver32": 0.00035
+      }
+    },
+    {
+      "image": "images/septic-en-desktop.jpg",
+      "path": "/septic-pumping-service",
+      "device": "desktop",
+      "offline": {
+        "text": "$250-$500/pump-out",
+        "boxHeight": 80,
+        "boxWidth": 256,
+        "textOverflow": 0,
+        "cardOverflow": 0,
+        "pageWidth": 1600,
+        "pageOverflow": 0
+      },
+      "control": {
+        "text": "$250-$500/pump-out",
+        "boxHeight": 80,
+        "boxWidth": 256,
+        "textOverflow": 80,
+        "cardOverflow": 48,
+        "pageWidth": 1600,
+        "pageOverflow": 0
+      },
+      "controlExtent": 1600,
+      "controlVersusLive": {
+        "localWidth": 1600,
+        "localHeight": 4623,
+        "heightDelta": 1,
+        "equalJPEG": false,
+        "differentAreaPixels": 1600,
+        "originalSHA256": "134e577dd56e83de1027c003242bae7b4b33f6ac41891197565423dd38ce0edf",
+        "localSHA256": "279b699055ac1771261b5df1a7c7f4b441050169b6bbe1abc78c3152cc7ae565",
+        "meanChannelError": 0.01312,
+        "percentOver10": 0.02166,
+        "percentOver32": 0.02163
+      }
+    },
+    {
+      "image": "images/septic-en-mobile.jpg",
+      "path": "/septic-pumping-service",
+      "device": "mobile",
+      "offline": {
+        "text": "$250-$500/pump-out",
+        "boxHeight": 80,
+        "boxWidth": 278,
+        "textOverflow": 0,
+        "cardOverflow": 0,
+        "pageWidth": 390,
+        "pageOverflow": 0
+      },
+      "control": {
+        "text": "$250-$500/pump-out",
+        "boxHeight": 80,
+        "boxWidth": 278,
+        "textOverflow": 58,
+        "cardOverflow": 26,
+        "pageWidth": 392,
+        "pageOverflow": 2
+      },
+      "controlExtent": 392,
+      "controlVersusLive": {
+        "localWidth": 390,
+        "localHeight": 8028,
+        "heightDelta": 0,
+        "equalJPEG": false,
+        "differentAreaPixels": 0,
+        "originalSHA256": "b490595f67273711d8837a3d93ad9db2cd991dc65885b304d8f411c70978902f",
+        "localSHA256": "34568e52a73e81dc37c6272cc44df6a8db29654122cb491e5b61d33e813e12b7",
+        "meanChannelError": 0.00041,
+        "percentOver10": 0.00086,
+        "percentOver32": 6e-05
+      }
+    },
+    {
+      "image": "images/septic-fr-desktop.jpg",
+      "path": "/fr/service-pompage-septique",
+      "device": "desktop",
+      "offline": {
+        "text": "$250-$500/pump-out",
+        "boxHeight": 80,
+        "boxWidth": 256,
+        "textOverflow": 0,
+        "cardOverflow": 0,
+        "pageWidth": 1600,
+        "pageOverflow": 0
+      },
+      "control": {
+        "text": "$250-$500/pump-out",
+        "boxHeight": 80,
+        "boxWidth": 256,
+        "textOverflow": 80,
+        "cardOverflow": 48,
+        "pageWidth": 1600,
+        "pageOverflow": 0
+      },
+      "controlExtent": 1600,
+      "controlVersusLive": {
+        "localWidth": 1600,
+        "localHeight": 4735,
+        "heightDelta": 0,
+        "equalJPEG": true,
+        "differentAreaPixels": 0,
+        "originalSHA256": "f9d0186ca40ecb30d688e85def43d9806038007ca5a32849feff7a2f42e34acc",
+        "localSHA256": "f9d0186ca40ecb30d688e85def43d9806038007ca5a32849feff7a2f42e34acc",
+        "meanChannelError": 0,
+        "percentOver10": 0,
+        "percentOver32": 0
+      }
+    },
+    {
+      "image": "images/septic-fr-mobile.jpg",
+      "path": "/fr/service-pompage-septique",
+      "device": "mobile",
+      "offline": {
+        "text": "$250-$500/pump-out",
+        "boxHeight": 80,
+        "boxWidth": 278,
+        "textOverflow": 0,
+        "cardOverflow": 0,
+        "pageWidth": 390,
+        "pageOverflow": 0
+      },
+      "control": {
+        "text": "$250-$500/pump-out",
+        "boxHeight": 80,
+        "boxWidth": 278,
+        "textOverflow": 58,
+        "cardOverflow": 26,
+        "pageWidth": 392,
+        "pageOverflow": 2
+      },
+      "controlExtent": 392,
+      "controlVersusLive": {
+        "localWidth": 390,
+        "localHeight": 8298,
+        "heightDelta": 0,
+        "equalJPEG": false,
+        "differentAreaPixels": 0,
+        "originalSHA256": "3672dbf63b4b4cef50b2cea5f16c7a888abb5e0bc4c1f1457ecdaf8fb78c61f2",
+        "localSHA256": "e3ff22f6f2fa682745f91f7687a64cfe9086c6b112de22eb40636dc43242e649",
+        "meanChannelError": 0.00215,
+        "percentOver10": 0.00559,
+        "percentOver32": 0.00022
+      }
+    }
+  ]
+}

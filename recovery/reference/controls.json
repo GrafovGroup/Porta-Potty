@@ -1,0 +1,290 @@
+{
+  "chrome": "159.0.8154.107",
+  "urls": 41,
+  "contextsCompared": 43,
+  "matched": {
+    "products_links": 18,
+    "industries_links": 14,
+    "calculator": 24240,
+    "answers": 112,
+    "fields": 16,
+    "mobile_links": 20,
+    "mobile_ctas": 4
+  },
+  "source": "Original captured scripts and independent export. Disk responses only, no form submissions.",
+  "calculator": "All 6 unit types, 5 periods, 4 fee combinations and counts 1 to 50 on each homepage. Counts 1, 4, 5, 19, 20, 50 on other calculator pages.",
+  "originalBlocked": {
+    "script": 82,
+    "fetch": 952
+  },
+  "exportBlocked": {},
+  "digest": "SHA-256 of JSON-encoded states with sorted keys, independently matched.",
+  "results": {
+    "desktop /": {
+      "matched": {
+        "products_links": 9,
+        "industries_links": 7,
+        "calculator": 6000,
+        "answers": 5
+      },
+      "sha256": "45c33af9e23fecabb4f21229ca7587254312d5dba1984e3fbdfc4f649c3016bc"
+    },
+    "desktop /fr": {
+      "matched": {
+        "products_links": 9,
+        "industries_links": 7,
+        "calculator": 6000,
+        "answers": 5
+      },
+      "sha256": "ebc01047e3e88edd4f09a55e0c6c7b3373e88f3fca67ace7429f3a06c01b3ed6"
+    },
+    "desktop /faq": {
+      "matched": {
+        "answers": 15
+      },
+      "sha256": "255be68ef8d9710be680eec768035b8ccdcdd776c188065fbcfb2e17d11453c8"
+    },
+    "desktop /fr/faq": {
+      "matched": {
+        "answers": 15
+      },
+      "sha256": "b666769d345a393f4d6632eee37b2b4be38fb375b3a432e0da5a7651666fefce"
+    },
+    "desktop /contact": {
+      "matched": {
+        "fields": 8
+      },
+      "sha256": "76f0731488ebb376c898bdbf18eaa3b0588aa8b6ff69c47cce95562260c5832c"
+    },
+    "desktop /fr/contact": {
+      "matched": {
+        "fields": 8
+      },
+      "sha256": "0366db5e5b448b87752ff6ee3a75a1403fcdb87faaf6071f39f25a7251e93967"
+    },
+    "desktop /free-cost-calculator": {
+      "matched": {
+        "calculator": 720
+      },
+      "sha256": "e5221ac800e959946dce359718f4bed98fc5ffcd541209c3d12bd7459e0f1c68"
+    },
+    "desktop /affordable-porta-potty-rental": {
+      "matched": {
+        "calculator": 720
+      },
+      "sha256": "e5221ac800e959946dce359718f4bed98fc5ffcd541209c3d12bd7459e0f1c68"
+    },
+    "desktop /chemical-toilet-rental-prices-quebec": {
+      "matched": {
+        "calculator": 720
+      },
+      "sha256": "e5221ac800e959946dce359718f4bed98fc5ffcd541209c3d12bd7459e0f1c68"
+    },
+    "desktop /embed/calculator": {
+      "matched": {
+        "calculator": 720
+      },
+      "sha256": "e5221ac800e959946dce359718f4bed98fc5ffcd541209c3d12bd7459e0f1c68"
+    },
+    "desktop /embed/calculator?lang=fr": {
+      "matched": {
+        "calculator": 720
+      },
+      "sha256": "a2928f2eea38f763b84115b6d0e4c7ca32936f58f9d2f9d892a4e97149d83486"
+    },
+    "desktop /fr/cout-location-toilette-portative": {
+      "matched": {
+        "calculator": 720
+      },
+      "sha256": "a2928f2eea38f763b84115b6d0e4c7ca32936f58f9d2f9d892a4e97149d83486"
+    },
+    "desktop /fr/cout-mensuel-toilette-portative": {
+      "matched": {
+        "calculator": 720
+      },
+      "sha256": "a2928f2eea38f763b84115b6d0e4c7ca32936f58f9d2f9d892a4e97149d83486"
+    },
+    "desktop /fr/cout-toilette-portative-par-jour": {
+      "matched": {
+        "calculator": 720
+      },
+      "sha256": "a2928f2eea38f763b84115b6d0e4c7ca32936f58f9d2f9d892a4e97149d83486"
+    },
+    "desktop /fr/emplacements/toronto/location-construction-portable-toilet": {
+      "matched": {
+        "answers": 4
+      },
+      "sha256": "69e41d4453e4a887820402823e8889954358d65649cf961a586ca7ede459f879"
+    },
+    "desktop /fr/emplacements/toronto/location-deluxe-flushable-unit": {
+      "matched": {
+        "answers": 4
+      },
+      "sha256": "7966c60917b4f8188a4868a8cc28a4f9b15e5065dceecc448a1f2b216bbf5dca"
+    },
+    "desktop /fr/emplacements/toronto/location-event-portable-toilet": {
+      "matched": {
+        "answers": 4
+      },
+      "sha256": "9368c3996b9b8b33aea06316839e4b6e7b0ba56242ef11327a8c67c5013251a6"
+    },
+    "desktop /fr/emplacements/toronto/location-hand-wash-station": {
+      "matched": {
+        "answers": 4
+      },
+      "sha256": "be81c8bdba40c589c5073c57ba21d78b23384c12ef6c481453202ce8dccdd1dc"
+    },
+    "desktop /fr/emplacements/toronto/location-heated-winter-portable-toilet": {
+      "matched": {
+        "answers": 4
+      },
+      "sha256": "2c4f6ff98c275759e30be6fcc2dbe6ae2a302f40914f28378ab1f2d49f2e9c73"
+    },
+    "desktop /fr/emplacements/toronto/location-luxury-restroom-trailer": {
+      "matched": {
+        "answers": 4
+      },
+      "sha256": "21f0fb194daee5c37ed23db556a5bb403a62848280b6d35e5ae65574e1a2b56a"
+    },
+    "desktop /fr/emplacements/toronto/location-septic-pumping-service": {
+      "matched": {
+        "answers": 4
+      },
+      "sha256": "de4eaa65935f556bab084d58eb03d5e273ad5a4c68c7f2c867e0aae5700359a9"
+    },
+    "desktop /fr/emplacements/toronto/location-standard-portable-toilet": {
+      "matched": {
+        "answers": 4
+      },
+      "sha256": "788e5691317daa53bccf8fc946eeed53afb815250c3e432f50fbeefb27d55d74"
+    },
+    "desktop /fr/emplacements/toronto/location-wheelchair-accessible-unit": {
+      "matched": {
+        "answers": 4
+      },
+      "sha256": "e729581a4d11e3399cca1c8ebb3a3099e415999a9d483d29f87c0276230a25b2"
+    },
+    "desktop /fr/location-remorque-sanitaire": {
+      "matched": {
+        "calculator": 720
+      },
+      "sha256": "a2928f2eea38f763b84115b6d0e4c7ca32936f58f9d2f9d892a4e97149d83486"
+    },
+    "desktop /fr/location-toilette-portative-abordable": {
+      "matched": {
+        "calculator": 720
+      },
+      "sha256": "a2928f2eea38f763b84115b6d0e4c7ca32936f58f9d2f9d892a4e97149d83486"
+    },
+    "desktop /fr/location-toilette-portative-pres-de-moi": {
+      "matched": {
+        "calculator": 720
+      },
+      "sha256": "a2928f2eea38f763b84115b6d0e4c7ca32936f58f9d2f9d892a4e97149d83486"
+    },
+    "desktop /fr/prix-location-toilette-chimique": {
+      "matched": {
+        "calculator": 720
+      },
+      "sha256": "a2928f2eea38f763b84115b6d0e4c7ca32936f58f9d2f9d892a4e97149d83486"
+    },
+    "desktop /locations/toronto/construction-portable-toilet-rental": {
+      "matched": {
+        "answers": 4
+      },
+      "sha256": "b18f32e5d9906f8c6534019409655724bfd6743b28cd1a9f63fab1413ecd79dd"
+    },
+    "desktop /locations/toronto/deluxe-flushable-unit-rental": {
+      "matched": {
+        "answers": 4
+      },
+      "sha256": "579705e0e18d31308fad0a97b91958cbc545f0ee9ded853c969150fb1efa40eb"
+    },
+    "desktop /locations/toronto/event-portable-toilet-rental": {
+      "matched": {
+        "answers": 4
+      },
+      "sha256": "47b1af5c07cca6f24753f3cda6adb9bc6b76798cca45761e078daaf479c2cb1a"
+    },
+    "desktop /locations/toronto/hand-wash-station-rental": {
+      "matched": {
+        "answers": 4
+      },
+      "sha256": "fbc0cff655c0e3c56fcbdfdd1a1420d0cdcbb53921684a70f10e68bfc5091e50"
+    },
+    "desktop /locations/toronto/heated-winter-portable-toilet-rental": {
+      "matched": {
+        "answers": 4
+      },
+      "sha256": "a0a9d730d06d120a3b087c7779aa3c52cdc0216073ccffee6f36e89beadf19b7"
+    },
+    "desktop /locations/toronto/luxury-restroom-trailer-rental": {
+      "matched": {
+        "answers": 4
+      },
+      "sha256": "3f30d21e5eb1522b8a9c40c99bd999b947d51c3c77ef97fef5750ea6283a788b"
+    },
+    "desktop /locations/toronto/septic-pumping-service-rental": {
+      "matched": {
+        "answers": 4
+      },
+      "sha256": "4327997464dfe864cfaee230bb73412a4704c9ed0bae0f532eb3e894acc747ff"
+    },
+    "desktop /locations/toronto/standard-portable-toilet-rental": {
+      "matched": {
+        "answers": 4
+      },
+      "sha256": "c0e04db0ffad61e5360808444da5aa939afe767469504179e38d770abb25cbcf"
+    },
+    "desktop /locations/toronto/wheelchair-accessible-unit-rental": {
+      "matched": {
+        "answers": 4
+      },
+      "sha256": "2b582eaabcf4fa40af1338e850e57844d5e1742bd4edcde2d76a44039ef41b9c"
+    },
+    "desktop /monthly-porta-potty-rental-cost": {
+      "matched": {
+        "calculator": 720
+      },
+      "sha256": "e5221ac800e959946dce359718f4bed98fc5ffcd541209c3d12bd7459e0f1c68"
+    },
+    "desktop /porta-potty-rental-cost-per-day": {
+      "matched": {
+        "calculator": 720
+      },
+      "sha256": "e5221ac800e959946dce359718f4bed98fc5ffcd541209c3d12bd7459e0f1c68"
+    },
+    "desktop /porta-potty-rental-near-me": {
+      "matched": {
+        "calculator": 720
+      },
+      "sha256": "e5221ac800e959946dce359718f4bed98fc5ffcd541209c3d12bd7459e0f1c68"
+    },
+    "desktop /portable-toilet-rental-cost": {
+      "matched": {
+        "calculator": 720
+      },
+      "sha256": "e5221ac800e959946dce359718f4bed98fc5ffcd541209c3d12bd7459e0f1c68"
+    },
+    "desktop /restroom-trailer-rental": {
+      "matched": {
+        "calculator": 720
+      },
+      "sha256": "e5221ac800e959946dce359718f4bed98fc5ffcd541209c3d12bd7459e0f1c68"
+    },
+    "mobile /": {
+      "matched": {
+        "mobile_links": 10,
+        "mobile_ctas": 2
+      },
+      "sha256": "e3d472797af701bd7750b18ceff08bf66e1bd08fbe78bff4770e70f734c35a7e"
+    },
+    "mobile /fr": {
+      "matched": {
+        "mobile_links": 10,
+        "mobile_ctas": 2
+      },
+      "sha256": "31019de717d102462eac655348930a7658b09d933abdbd662112eee48880ad70"
+    }
+  }
+}

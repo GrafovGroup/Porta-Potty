@@ -1,0 +1,511 @@
+[
+  {
+    "path": "/embed/calculator",
+    "url": "https://porta-potty.ca/embed/calculator",
+    "language": "en",
+    "type": "calculator",
+    "source": "site/embed/calculator/index.html",
+    "seo": {
+      "title": "Porta Potty Rental Cost Calculator",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "robots",
+          "content": "noindex, nofollow"
+        }
+      ],
+      "canonical": "",
+      "alternates": {},
+      "headings": [
+        {
+          "level": 2,
+          "text": "Porta Potty Rental Cost Calculator"
+        }
+      ],
+      "structuredData": []
+    },
+    "inertAnchors": [],
+    "components": {},
+    "switch": "",
+    "copy": "## Porta Potty Rental Cost Calculator\nEstimate your rental cost in 30 seconds\nUnit type\nStandard portable toilet\nDeluxe flushable unit\nWheelchair-accessible unit\nHeated winter unit\nLuxury restroom trailer\nHand-wash station\nRental duration\n1 day (event)\nWeekend (Fri–Sun)\n1 week\n1 month\n3+ months\nNumber of units: 1\n1 10 25 50+\nSame-day delivery (rush fee)\nRemote location (long-distance surcharge)\nEstimated total\n$125 – $200\nAll-inclusive estimate: delivery, pickup and weekly servicing included. Final pricing depends on city, dates and site access.\nGet an Exact Quote\nPowered by Porta-Potty.ca — Portable Toilet Rental Across Canada",
+    "links": [
+      {
+        "href": "/contact",
+        "text": "Get an Exact Quote"
+      },
+      {
+        "href": "https://porta-potty.ca",
+        "text": "Powered by Porta-Potty.ca — Portable Toilet Rental Across Canada",
+        "rel": "noopener",
+        "target": "_blank"
+      }
+    ],
+    "media": [],
+    "controls": [
+      {
+        "tag": "form",
+        "attributes": {
+          "class": "space-y-5"
+        }
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "_R_1av5vivb_-unit",
+          "class": "block text-sm font-semibold text-gray-700 mb-2"
+        },
+        "label": "Unit type"
+      },
+      {
+        "tag": "select",
+        "attributes": {
+          "id": "_R_1av5vivb_-unit",
+          "class": "w-full px-4 py-3 border border-gray-300 rounded-xl focus:border-[#1B5E20] focus:outline-none"
+        },
+        "options": [
+          {
+            "text": "Standard portable toilet",
+            "value": "standard",
+            "selected": ""
+          },
+          {
+            "text": "Deluxe flushable unit",
+            "value": "deluxe"
+          },
+          {
+            "text": "Wheelchair-accessible unit",
+            "value": "accessible"
+          },
+          {
+            "text": "Heated winter unit",
+            "value": "heated"
+          },
+          {
+            "text": "Luxury restroom trailer",
+            "value": "trailer"
+          },
+          {
+            "text": "Hand-wash station",
+            "value": "handwash"
+          }
+        ]
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "_R_1av5vivb_-duration",
+          "class": "block text-sm font-semibold text-gray-700 mb-2"
+        },
+        "label": "Rental duration"
+      },
+      {
+        "tag": "select",
+        "attributes": {
+          "id": "_R_1av5vivb_-duration",
+          "class": "w-full px-4 py-3 border border-gray-300 rounded-xl focus:border-[#1B5E20] focus:outline-none"
+        },
+        "options": [
+          {
+            "text": "1 day (event)",
+            "value": "day"
+          },
+          {
+            "text": "Weekend (Fri–Sun)",
+            "value": "weekend"
+          },
+          {
+            "text": "1 week",
+            "value": "week"
+          },
+          {
+            "text": "1 month",
+            "value": "month",
+            "selected": ""
+          },
+          {
+            "text": "3+ months",
+            "value": "multi-month"
+          }
+        ]
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "_R_1av5vivb_-units",
+          "class": "block text-sm font-semibold text-gray-700 mb-2"
+        },
+        "label": "Number of units: 1"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "id": "_R_1av5vivb_-units",
+          "type": "range",
+          "min": "1",
+          "max": "50",
+          "class": "w-full",
+          "value": "1"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "class": "flex items-center gap-2 text-sm text-gray-700 cursor-pointer"
+        },
+        "label": "Same-day delivery (rush fee)"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "type": "checkbox",
+          "class": "w-4 h-4"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "class": "flex items-center gap-2 text-sm text-gray-700 cursor-pointer"
+        },
+        "label": "Remote location (long-distance surcharge)"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "type": "checkbox",
+          "class": "w-4 h-4"
+        },
+        "label": ""
+      }
+    ],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": []
+  },
+  {
+    "path": "/free-cost-calculator",
+    "url": "https://porta-potty.ca/free-cost-calculator",
+    "language": "en",
+    "type": "calculator",
+    "source": "site/free-cost-calculator/index.html",
+    "seo": {
+      "title": "Free Porta Potty Cost Calculator — Embed It On Your Site",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Free, embeddable portable toilet rental cost calculator for Canada. Add it to your event, wedding or construction site in one line of HTML — no signup."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "ucfL5NP9OVjhSjiaTIrWViuswoA_Hv-AgXG5sOr3Pjk"
+        },
+        {
+          "property": "og:title",
+          "content": "Free Porta Potty Cost Calculator — Embed It On Your Site"
+        },
+        {
+          "property": "og:description",
+          "content": "Free, embeddable portable toilet rental cost calculator for Canada. Add it to your event, wedding or construction site in one line of HTML — no signup."
+        },
+        {
+          "property": "og:url",
+          "content": "https://porta-potty.ca/free-cost-calculator"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Porta-Potty.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://porta-potty.ca/images/hero.jpg"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Free Porta Potty Cost Calculator — Embed It On Your Site"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Free Porta Potty Cost Calculator — Embed It On Your Site"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Free, embeddable portable toilet rental cost calculator for Canada. Add it to your event, wedding or construction site in one line of HTML — no signup."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://porta-potty.ca/images/hero.jpg"
+        }
+      ],
+      "canonical": "https://porta-potty.ca/free-cost-calculator",
+      "alternates": {},
+      "headings": [
+        {
+          "level": 1,
+          "text": "Free Porta Potty Cost Calculator"
+        },
+        {
+          "level": 2,
+          "text": "Porta Potty Rental Cost Calculator"
+        },
+        {
+          "level": 2,
+          "text": "Add it to your site in 30 seconds"
+        },
+        {
+          "level": 4,
+          "text": "Unit Types"
+        },
+        {
+          "level": 4,
+          "text": "Service Areas"
+        },
+        {
+          "level": 4,
+          "text": "Company"
+        },
+        {
+          "level": 4,
+          "text": "Popular Searches"
+        }
+      ],
+      "structuredData": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://porta-potty.ca/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Free Cost Calculator",
+              "item": "https://porta-potty.ca/free-cost-calculator"
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "427195948bdd9c8a",
+      "footer": "b871b9334b50f510",
+      "skip": "d470781182df502c"
+    },
+    "switch": "/fr/free-cost-calculator",
+    "copy": "Home Free Cost Calculator\n# Free Porta Potty Cost Calculator\nEmbed our portable-toilet rental cost estimator on your own website — free, no signup. Perfect for event planners, wedding venues, and construction blogs.\nGet a Free Quote (855) 54-POTTY (547-6889)\n## Porta Potty Rental Cost Calculator\nEstimate your rental cost in 30 seconds\nUnit type\nStandard portable toilet\nDeluxe flushable unit\nWheelchair-accessible unit\nHeated winter unit\nLuxury restroom trailer\nHand-wash station\nRental duration\n1 day (event)\nWeekend (Fri–Sun)\n1 week\n1 month\n3+ months\nNumber of units: 1\n1 10 25 50+\nSame-day delivery (rush fee)\nRemote location (long-distance surcharge)\nEstimated total\n$125 – $200\nAll-inclusive estimate: delivery, pickup and weekly servicing included. Final pricing depends on city, dates and site access.\nGet an Exact Quote\n## Add it to your site in 30 seconds\nCopy this snippet and paste it anywhere in your page's HTML. The calculator is fully responsive and works on any platform — WordPress, Wix, Squarespace, Webflow or plain HTML.\n<iframe\nsrc=\"https://porta-potty.ca/embed/calculator\"\ntitle=\"Porta Potty Rental Cost Calculator\"\nwidth=\"100%\"\nheight=\"880\"\nstyle=\"border:0;max-width:560px;border-radius:16px\"\nloading=\"lazy\"></iframe>\n- Free forever — no account, no API key, no tracking pixel required.\n- French version: add ?lang=fr to the iframe src.\n- The only condition: keep the small “Powered by Porta-Potty.ca” attribution link visible. That credit link is how we keep the tool free.",
+    "links": [
+      {
+        "href": "/",
+        "text": "Home"
+      },
+      {
+        "href": "/contact",
+        "text": "Get a Free Quote"
+      },
+      {
+        "href": "tel:+18555476889",
+        "text": "(855) 54-POTTY (547-6889)"
+      },
+      {
+        "href": "/contact",
+        "text": "Get an Exact Quote"
+      }
+    ],
+    "media": [],
+    "controls": [
+      {
+        "tag": "form",
+        "attributes": {
+          "class": "space-y-5"
+        }
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "_R_1lfiuuivb_-unit",
+          "class": "block text-sm font-semibold text-gray-700 mb-2"
+        },
+        "label": "Unit type"
+      },
+      {
+        "tag": "select",
+        "attributes": {
+          "id": "_R_1lfiuuivb_-unit",
+          "class": "w-full px-4 py-3 border border-gray-300 rounded-xl focus:border-[#1B5E20] focus:outline-none"
+        },
+        "options": [
+          {
+            "text": "Standard portable toilet",
+            "value": "standard",
+            "selected": ""
+          },
+          {
+            "text": "Deluxe flushable unit",
+            "value": "deluxe"
+          },
+          {
+            "text": "Wheelchair-accessible unit",
+            "value": "accessible"
+          },
+          {
+            "text": "Heated winter unit",
+            "value": "heated"
+          },
+          {
+            "text": "Luxury restroom trailer",
+            "value": "trailer"
+          },
+          {
+            "text": "Hand-wash station",
+            "value": "handwash"
+          }
+        ]
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "_R_1lfiuuivb_-duration",
+          "class": "block text-sm font-semibold text-gray-700 mb-2"
+        },
+        "label": "Rental duration"
+      },
+      {
+        "tag": "select",
+        "attributes": {
+          "id": "_R_1lfiuuivb_-duration",
+          "class": "w-full px-4 py-3 border border-gray-300 rounded-xl focus:border-[#1B5E20] focus:outline-none"
+        },
+        "options": [
+          {
+            "text": "1 day (event)",
+            "value": "day"
+          },
+          {
+            "text": "Weekend (Fri–Sun)",
+            "value": "weekend"
+          },
+          {
+            "text": "1 week",
+            "value": "week"
+          },
+          {
+            "text": "1 month",
+            "value": "month",
+            "selected": ""
+          },
+          {
+            "text": "3+ months",
+            "value": "multi-month"
+          }
+        ]
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "_R_1lfiuuivb_-units",
+          "class": "block text-sm font-semibold text-gray-700 mb-2"
+        },
+        "label": "Number of units: 1"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "id": "_R_1lfiuuivb_-units",
+          "type": "range",
+          "min": "1",
+          "max": "50",
+          "class": "w-full",
+          "value": "1"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "class": "flex items-center gap-2 text-sm text-gray-700 cursor-pointer"
+        },
+        "label": "Same-day delivery (rush fee)"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "type": "checkbox",
+          "class": "w-4 h-4"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "class": "flex items-center gap-2 text-sm text-gray-700 cursor-pointer"
+        },
+        "label": "Remote location (long-distance surcharge)"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "type": "checkbox",
+          "class": "w-4 h-4"
+        },
+        "label": ""
+      }
+    ],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": []
+  }
+]

@@ -1,0 +1,169 @@
+{
+  "all_pages": {
+    "types": {
+      "home": 2,
+      "cities": 96,
+      "company": 2,
+      "keywords": 36,
+      "industries": 21,
+      "guides": 4,
+      "directories": 10,
+      "articles": 8,
+      "products": 27,
+      "contact": 2,
+      "calculator": 2,
+      "faq": 2,
+      "legal": 4,
+      "local-products": 864
+    },
+    "languages": {
+      "en": 534,
+      "fr": 546
+    },
+    "noindex": 865,
+    "canonical_matches": 1065,
+    "title_description_one_h1": 1079,
+    "hreflang_reciprocal": 1064,
+    "language_switch_matches": 214,
+    "x_default_en": 1078,
+    "og_dimensions_match": 0,
+    "og_canonical_match": 1079,
+    "locale_matches": 1079,
+    "social_complete": 1079,
+    "verification_meta": 1079,
+    "distinct_copy": 1069,
+    "unique_titles": 1064,
+    "unique_descriptions": 1066,
+    "distances": {
+      "0": 2,
+      "2": 406,
+      "1": 116,
+      "unreachable": 304,
+      "3": 252
+    },
+    "ld_scripts": 2945,
+    "faq_markup": 3498,
+    "faq_controls": 3499,
+    "reviews": 10,
+    "tables": 49,
+    "media": 1975
+  },
+  "sitemap_pages": {
+    "types": {
+      "home": 2,
+      "contact": 2,
+      "calculator": 1,
+      "faq": 2,
+      "legal": 4,
+      "directories": 8,
+      "company": 2,
+      "guides": 4,
+      "articles": 8,
+      "keywords": 36,
+      "products": 18,
+      "industries": 16,
+      "cities": 96
+    },
+    "languages": {
+      "en": 100,
+      "fr": 99
+    },
+    "noindex": 0,
+    "canonical_matches": 199,
+    "title_description_one_h1": 199,
+    "hreflang_reciprocal": 198,
+    "language_switch_matches": 198,
+    "x_default_en": 198,
+    "og_dimensions_match": 0,
+    "og_canonical_match": 199,
+    "locale_matches": 199,
+    "social_complete": 199,
+    "verification_meta": 199,
+    "distinct_copy": 199,
+    "unique_titles": 197,
+    "unique_descriptions": 199,
+    "distances": {
+      "0": 2,
+      "1": 115,
+      "unreachable": 1,
+      "2": 81
+    },
+    "ld_scripts": 326,
+    "faq_markup": 42,
+    "faq_controls": 43,
+    "reviews": 10,
+    "tables": 49,
+    "media": 1050
+  },
+  "pages": 1080,
+  "sitemap_urls": 199,
+  "pairs": 532,
+  "schema": {
+    "Organization": 1,
+    "WebSite": 1,
+    "FAQPage": 869,
+    "BreadcrumbList": 1069,
+    "Service": 960,
+    "ItemList": 2,
+    "BlogPosting+Article": 8,
+    "CollectionPage": 8,
+    "Product": 27
+  },
+  "faq_match": {
+    "same": 3491,
+    "control only": 8,
+    "no matching control": 7
+  },
+  "issues": {
+    "no canonical": 1,
+    "canonical alias": 14,
+    "language switch": 865,
+    "unresolved fragment": 1014,
+    "anchor HTTP 404": 222
+  },
+  "unique_reviews": 10,
+  "counts": {
+    "specifications": 5346,
+    "html_anchors": 91056,
+    "related_product_matches": 438
+  },
+  "links": {
+    "internal_occurrences": 85670,
+    "broken_or_redirect_occurrences": 222,
+    "internal_destinations": 1287,
+    "unreachable": 304,
+    "unlinked": 304,
+    "reachable": 776,
+    "max_distance": 3
+  },
+  "destinations_by_status": {
+    "200": 1079,
+    "404": 208
+  },
+  "validated_counters": 16,
+  "csv_data_rows": {
+    "aliases": 14,
+    "articles": 8,
+    "calculator": 6,
+    "cities": 96,
+    "city-products": 864,
+    "companies": 24,
+    "contacts": 5356,
+    "industries": 16,
+    "internal-links": 65317,
+    "keywords": 36,
+    "language-pairs": 534,
+    "link-issues": 2116,
+    "migration": 5062,
+    "page-images": 1975,
+    "pages": 1080,
+    "price-mentions": 2885,
+    "products": 18,
+    "query-content": 2,
+    "questions": 3506,
+    "reviews": 10,
+    "services": 960,
+    "tables": 280,
+    "topics": 216
+  }
+}

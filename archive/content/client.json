@@ -1,0 +1,569 @@
+{
+  "routesSource": "site/_next/static/chunks/0z4fkao-f_kcw.js",
+  "routePairs": {
+    "pages": [
+      [
+        "about",
+        "a-propos"
+      ],
+      [
+        "best-porta-potty-rental-companies-canada",
+        "meilleures-compagnies-toilettes-portatives-canada"
+      ],
+      [
+        "blog",
+        "blogue"
+      ],
+      [
+        "buy-portable-toilet-canada",
+        "acheter-toilette-portative-canada"
+      ],
+      [
+        "cities",
+        "villes"
+      ],
+      [
+        "contact",
+        "contact"
+      ],
+      [
+        "faq",
+        "faq"
+      ],
+      [
+        "industries",
+        "industries"
+      ],
+      [
+        "locations",
+        "emplacements"
+      ],
+      [
+        "privacy",
+        "confidentialite"
+      ],
+      [
+        "products",
+        "produits"
+      ],
+      [
+        "terms",
+        "conditions"
+      ]
+    ],
+    "products": [
+      [
+        "standard-portable-toilet",
+        "toilette-portative-standard"
+      ],
+      [
+        "deluxe-flushable-unit",
+        "unite-luxe-chasse-eau"
+      ],
+      [
+        "wheelchair-accessible-unit",
+        "unite-accessible-fauteuil-roulant"
+      ],
+      [
+        "luxury-restroom-trailer",
+        "remorque-toilettes-luxe"
+      ],
+      [
+        "construction-portable-toilet",
+        "toilette-portative-chantier"
+      ],
+      [
+        "heated-winter-portable-toilet",
+        "toilette-portative-chauffee-hiver"
+      ],
+      [
+        "hand-wash-station",
+        "station-lavage-mains"
+      ],
+      [
+        "event-portable-toilet",
+        "toilette-portative-evenementielle"
+      ],
+      [
+        "septic-pumping-service",
+        "service-pompage-septique"
+      ]
+    ],
+    "industries": [
+      [
+        "construction",
+        "construction"
+      ],
+      [
+        "weddings-events",
+        "mariages-evenements"
+      ],
+      [
+        "festivals-concerts",
+        "festivals-concerts"
+      ],
+      [
+        "film-tv-production",
+        "production-cine-tele"
+      ],
+      [
+        "municipal-government",
+        "municipal-gouvernement"
+      ],
+      [
+        "sports-recreation",
+        "sports-loisirs"
+      ],
+      [
+        "agriculture-rural",
+        "agriculture-rural"
+      ],
+      [
+        "disaster-emergency",
+        "urgence-catastrophe"
+      ]
+    ],
+    "keywords": [
+      [
+        "portable-toilet-rental-cost",
+        "cout-location-toilette-portative"
+      ],
+      [
+        "luxury-restroom-trailer-rental",
+        "location-remorque-toilettes-luxe"
+      ],
+      [
+        "construction-toilet-rental",
+        "location-toilette-chantier"
+      ],
+      [
+        "event-portable-toilet-rental",
+        "location-toilette-portative-evenement"
+      ],
+      [
+        "wedding-portable-toilet",
+        "toilette-portative-mariage"
+      ],
+      [
+        "heated-portable-toilet-rental",
+        "location-toilette-portative-chauffee"
+      ],
+      [
+        "portable-hand-wash-station-rental",
+        "location-station-lavage-mains"
+      ],
+      [
+        "accessible-portable-toilet",
+        "toilette-portative-accessible"
+      ],
+      [
+        "restroom-trailer-rental",
+        "location-remorque-sanitaire"
+      ],
+      [
+        "porta-potty-rental-near-me",
+        "location-toilette-portative-pres-de-moi"
+      ],
+      [
+        "porta-potty-rental-companies",
+        "compagnies-location-toilette-portative"
+      ],
+      [
+        "porta-potty-rental-cost-per-day",
+        "cout-toilette-portative-par-jour"
+      ],
+      [
+        "monthly-porta-potty-rental-cost",
+        "cout-mensuel-toilette-portative"
+      ],
+      [
+        "same-day-porta-potty-rental",
+        "location-toilette-portative-jour-meme"
+      ],
+      [
+        "porta-potty-with-shower-rental",
+        "location-toilette-portative-avec-douche"
+      ],
+      [
+        "affordable-porta-potty-rental",
+        "location-toilette-portative-abordable"
+      ],
+      [
+        "chemical-toilet-rental-quebec",
+        "location-toilette-chimique"
+      ],
+      [
+        "chemical-toilet-rental-prices-quebec",
+        "prix-location-toilette-chimique"
+      ]
+    ],
+    "articles": [
+      [
+        "how-many-portable-toilets-for-event",
+        "combien-toilettes-portatives-evenement"
+      ],
+      [
+        "construction-portable-toilet-regulations-canada",
+        "reglementations-toilettes-portatives-chantier-canada"
+      ],
+      [
+        "heated-portable-toilets-winter-guide",
+        "toilettes-portatives-chauffees-guide-hiver"
+      ],
+      [
+        "accessible-portable-toilet-requirements-canada",
+        "exigences-toilettes-portatives-accessibles-canada"
+      ]
+    ]
+  },
+  "menus": [
+    [
+      {
+        "href": "/",
+        "label": "Home"
+      },
+      {
+        "href": "/products",
+        "label": "Our Units",
+        "children": [
+          {
+            "href": "/standard-portable-toilet",
+            "label": "Standard Portable Toilet"
+          },
+          {
+            "href": "/deluxe-flushable-unit",
+            "label": "Deluxe Flushable Unit"
+          },
+          {
+            "href": "/luxury-restroom-trailer",
+            "label": "Luxury Restroom Trailer"
+          },
+          {
+            "href": "/construction-portable-toilet",
+            "label": "Construction Toilet"
+          },
+          {
+            "href": "/heated-winter-portable-toilet",
+            "label": "Heated Winter Unit"
+          },
+          {
+            "href": "/wheelchair-accessible-unit",
+            "label": "Wheelchair Accessible"
+          },
+          {
+            "href": "/hand-wash-station",
+            "label": "Hand Wash Station"
+          },
+          {
+            "href": "/event-portable-toilet",
+            "label": "Event Portable Toilet"
+          }
+        ]
+      },
+      {
+        "href": "/industries",
+        "label": "Industries",
+        "children": [
+          {
+            "href": "/construction",
+            "label": "Construction"
+          },
+          {
+            "href": "/weddings-events",
+            "label": "Weddings & Events"
+          },
+          {
+            "href": "/festivals-concerts",
+            "label": "Festivals & Concerts"
+          },
+          {
+            "href": "/film-tv-production",
+            "label": "Film & TV Production"
+          },
+          {
+            "href": "/municipal-government",
+            "label": "Municipal & Government"
+          },
+          {
+            "href": "/sports-recreation",
+            "label": "Sports & Recreation"
+          }
+        ]
+      },
+      {
+        "href": "/cities",
+        "label": "Service Areas"
+      },
+      {
+        "href": "/about",
+        "label": "About"
+      },
+      {
+        "href": "/blog",
+        "label": "Resources"
+      },
+      {
+        "href": "/contact",
+        "label": "Contact"
+      }
+    ],
+    [
+      {
+        "href": "/fr",
+        "label": "Accueil"
+      },
+      {
+        "href": "/fr/produits",
+        "label": "Nos Unités",
+        "children": [
+          {
+            "href": "/fr/toilette-portative-standard",
+            "label": "Toilette Portative Standard"
+          },
+          {
+            "href": "/fr/unite-luxe-chasse-eau",
+            "label": "Unité de Luxe à Chasse d'Eau"
+          },
+          {
+            "href": "/fr/remorque-toilettes-luxe",
+            "label": "Remorque de Luxe"
+          },
+          {
+            "href": "/fr/toilette-portative-chantier",
+            "label": "Toilette de Chantier"
+          },
+          {
+            "href": "/fr/toilette-portative-chauffee-hiver",
+            "label": "Unité Chauffée d'Hiver"
+          },
+          {
+            "href": "/fr/unite-accessible-fauteuil-roulant",
+            "label": "Unité Accessible"
+          },
+          {
+            "href": "/fr/station-lavage-mains",
+            "label": "Station de Lavage"
+          },
+          {
+            "href": "/fr/toilette-portative-evenementielle",
+            "label": "Toilette Événementielle"
+          }
+        ]
+      },
+      {
+        "href": "/fr/industries",
+        "label": "Industries",
+        "children": [
+          {
+            "href": "/fr/construction",
+            "label": "Construction"
+          },
+          {
+            "href": "/fr/mariages-evenements",
+            "label": "Mariages & Événements"
+          },
+          {
+            "href": "/fr/festivals-concerts",
+            "label": "Festivals & Concerts"
+          },
+          {
+            "href": "/fr/production-cine-tele",
+            "label": "Production Ciné/Télé"
+          },
+          {
+            "href": "/fr/municipal-gouvernement",
+            "label": "Municipal & Gouvernement"
+          },
+          {
+            "href": "/fr/sports-loisirs",
+            "label": "Sports & Loisirs"
+          }
+        ]
+      },
+      {
+        "href": "/fr/villes",
+        "label": "Zones de Service"
+      },
+      {
+        "href": "/fr/a-propos",
+        "label": "À propos"
+      },
+      {
+        "href": "/fr/blogue",
+        "label": "Ressources"
+      },
+      {
+        "href": "/fr/contact",
+        "label": "Nous Joindre"
+      }
+    ]
+  ],
+  "photosSource": "site/_next/static/chunks/0bymdcqcycet1.js",
+  "cityPhotos": [
+    "abbotsford",
+    "ajax",
+    "barrie",
+    "brampton",
+    "brantford",
+    "burlington",
+    "burnaby",
+    "calgary",
+    "cambridge",
+    "charlottetown",
+    "clarington",
+    "coquitlam",
+    "edmonton",
+    "fredericton",
+    "gatineau",
+    "guelph",
+    "halifax",
+    "hamilton",
+    "kelowna",
+    "kingston",
+    "kitchener",
+    "laval",
+    "lethbridge",
+    "levis",
+    "london-on",
+    "longueuil",
+    "markham",
+    "milton",
+    "mississauga",
+    "moncton",
+    "montreal",
+    "nanaimo",
+    "niagara-falls",
+    "oakville",
+    "oshawa",
+    "ottawa",
+    "peterborough",
+    "quebec-city",
+    "red-deer",
+    "regina",
+    "richmond",
+    "richmond-hill",
+    "saguenay",
+    "saint-john",
+    "saskatoon",
+    "sherbrooke",
+    "st-catharines",
+    "st-johns",
+    "sudbury",
+    "surrey",
+    "thunder-bay",
+    "toronto",
+    "trois-rivieres",
+    "vancouver",
+    "vaughan",
+    "victoria",
+    "waterloo",
+    "whitby",
+    "windsor",
+    "winnipeg"
+  ],
+  "calculator": {
+    "source": "site/_next/static/chunks/0bymdcqcycet1.js",
+    "units": {
+      "standard": {
+        "en": "Standard portable toilet",
+        "fr": "Toilette portative standard",
+        "dayLow": 75,
+        "dayHigh": 175,
+        "monthLow": 125,
+        "monthHigh": 200
+      },
+      "deluxe": {
+        "en": "Deluxe flushable unit",
+        "fr": "Unité de luxe avec chasse",
+        "dayLow": 150,
+        "dayHigh": 275,
+        "monthLow": 250,
+        "monthHigh": 450
+      },
+      "accessible": {
+        "en": "Wheelchair-accessible unit",
+        "fr": "Unité accessible en fauteuil",
+        "dayLow": 125,
+        "dayHigh": 250,
+        "monthLow": 200,
+        "monthHigh": 350
+      },
+      "heated": {
+        "en": "Heated winter unit",
+        "fr": "Unité chauffée d'hiver",
+        "dayLow": 200,
+        "dayHigh": 325,
+        "monthLow": 300,
+        "monthHigh": 500
+      },
+      "trailer": {
+        "en": "Luxury restroom trailer",
+        "fr": "Remorque sanitaire de luxe",
+        "dayLow": 800,
+        "dayHigh": 2500,
+        "monthLow": 1500,
+        "monthHigh": 3000.0
+      },
+      "handwash": {
+        "en": "Hand-wash station",
+        "fr": "Station lave-mains",
+        "dayLow": 60,
+        "dayHigh": 150,
+        "monthLow": 75,
+        "monthHigh": 200
+      }
+    },
+    "durations": {
+      "day": {
+        "en": "1 day (event)",
+        "fr": "1 jour (événement)"
+      },
+      "weekend": {
+        "en": "Weekend (Fri–Sun)",
+        "fr": "Fin de semaine (ven–dim)"
+      },
+      "week": {
+        "en": "1 week",
+        "fr": "1 semaine"
+      },
+      "month": {
+        "en": "1 month",
+        "fr": "1 mois"
+      },
+      "multi-month": {
+        "en": "3+ months",
+        "fr": "3 mois+"
+      }
+    },
+    "formulaText": "switch(h){case\"day\":t=e.dayLow,a=e.dayHigh;break;case\"weekend\":t=1.4*e.dayLow,a=1.6*e.dayHigh;break;case\"week\":t=1.7*e.dayLow,a=2*e.dayHigh;break;case\"month\":t=e.monthLow,a=e.monthHigh;break;case\"multi-month\":t=.85*e.monthLow*3,a=.9*e.monthHigh*3}return t*=p,a*=p,p>=5&&(t*=.85,a*=.9),p>=20&&(t*=.92,a*=.92),x&&(t+=50*p,a+=100*p),b&&(t+=50*p,a+=200*p),{low:Math.round(t),high:Math.round(a)}"
+  },
+  "counters": {
+    "source": "site/_next/static/chunks/0iqbybfnfkbs3.js",
+    "values": [
+      {
+        "value": 49,
+        "suffix": "",
+        "en": "Cities Served",
+        "fr": "Villes Desservies"
+      },
+      {
+        "value": 9,
+        "suffix": "",
+        "en": "Unit Types",
+        "fr": "Types d'Unités"
+      },
+      {
+        "value": 24,
+        "suffix": "h",
+        "en": "Fast Delivery",
+        "fr": "Livraison Rapide"
+      },
+      {
+        "value": 98,
+        "suffix": "%",
+        "en": "Satisfaction Rate",
+        "fr": "Taux de Satisfaction"
+      }
+    ]
+  }
+}

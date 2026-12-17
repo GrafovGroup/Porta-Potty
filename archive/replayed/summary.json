@@ -1,0 +1,17 @@
+{
+  "browser": "159.0.8154.107",
+  "width": 1440,
+  "height": 960,
+  "urls": 1082,
+  "matches": {
+    "copy_match": 1082,
+    "headings_match": 1082,
+    "link_count_match": 1082
+  },
+  "unrecorded": [],
+  "page_errors": [],
+  "blocked_by_type": {
+    "script": 2158,
+    "fetch": 25921
+  }
+}

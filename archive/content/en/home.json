@@ -1,0 +1,1124 @@
+[
+  {
+    "path": "/",
+    "url": "https://porta-potty.ca/",
+    "language": "en",
+    "type": "home",
+    "source": "site/index.html",
+    "seo": {
+      "title": "Portable Toilet Rental Across Canada — Porta-Potty.ca",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Canada's portable sanitation provider. Rent porta potties for construction, events, weddings and more — from coast to coast."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "ucfL5NP9OVjhSjiaTIrWViuswoA_Hv-AgXG5sOr3Pjk"
+        },
+        {
+          "property": "og:title",
+          "content": "Portable Toilet Rental Across Canada — Porta-Potty.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Canada's portable sanitation provider. Rent porta potties for construction, events, weddings and more — from coast to coast."
+        },
+        {
+          "property": "og:url",
+          "content": "https://porta-potty.ca"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Porta-Potty.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://porta-potty.ca/images/hero.jpg"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Portable Toilet Rental Across Canada — Porta-Potty.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Portable Toilet Rental Across Canada — Porta-Potty.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Canada's portable sanitation provider. Rent porta potties for construction, events, weddings and more — from coast to coast."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://porta-potty.ca/images/hero.jpg"
+        }
+      ],
+      "canonical": "https://porta-potty.ca",
+      "alternates": {
+        "en-CA": "https://porta-potty.ca",
+        "fr-CA": "https://porta-potty.ca/fr",
+        "x-default": "https://porta-potty.ca"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Portable Toilet Rental Across Canada"
+        },
+        {
+          "level": 3,
+          "text": "Why Choose Porta-Potty.ca?"
+        },
+        {
+          "level": 2,
+          "text": "Porta Potty Rental, Portable Washroom Rental & Restroom Trailers — Coast to Coast"
+        },
+        {
+          "level": 2,
+          "text": "Portable Toilet Units for Every Need"
+        },
+        {
+          "level": 3,
+          "text": "Standard Portable Toilet"
+        },
+        {
+          "level": 3,
+          "text": "Deluxe Flushable Unit"
+        },
+        {
+          "level": 3,
+          "text": "Wheelchair Accessible Unit"
+        },
+        {
+          "level": 3,
+          "text": "Luxury Restroom Trailer"
+        },
+        {
+          "level": 3,
+          "text": "Construction Site Portable Toilet"
+        },
+        {
+          "level": 3,
+          "text": "Heated Winter Portable Toilet"
+        },
+        {
+          "level": 2,
+          "text": "How It Works"
+        },
+        {
+          "level": 3,
+          "text": "Tell Us Your Needs"
+        },
+        {
+          "level": 3,
+          "text": "Compare Options"
+        },
+        {
+          "level": 3,
+          "text": "Book & Deliver"
+        },
+        {
+          "level": 3,
+          "text": "We Handle Servicing"
+        },
+        {
+          "level": 2,
+          "text": "Tailored Solutions for Every Sector"
+        },
+        {
+          "level": 3,
+          "text": "Construction"
+        },
+        {
+          "level": 3,
+          "text": "Weddings & Special Events"
+        },
+        {
+          "level": 3,
+          "text": "Festivals & Concerts"
+        },
+        {
+          "level": 3,
+          "text": "Film & TV Production"
+        },
+        {
+          "level": 3,
+          "text": "Municipal & Government"
+        },
+        {
+          "level": 3,
+          "text": "Sports & Recreation"
+        },
+        {
+          "level": 3,
+          "text": "Agriculture & Rural Sites"
+        },
+        {
+          "level": 3,
+          "text": "Disaster Relief & Emergency Response"
+        },
+        {
+          "level": 2,
+          "text": "Canada's Trusted Sanitation Marketplace"
+        },
+        {
+          "level": 3,
+          "text": "Same-Day Delivery"
+        },
+        {
+          "level": 3,
+          "text": "Fully Compliant"
+        },
+        {
+          "level": 3,
+          "text": "Transparent Pricing"
+        },
+        {
+          "level": 3,
+          "text": "Weekly Servicing"
+        },
+        {
+          "level": 3,
+          "text": "Eco-Friendly"
+        },
+        {
+          "level": 3,
+          "text": "Dedicated Support"
+        },
+        {
+          "level": 2,
+          "text": "Porta Potty Rental Cost Calculator"
+        },
+        {
+          "level": 2,
+          "text": "What Our Customers Say"
+        },
+        {
+          "level": 2,
+          "text": "Serving 49 Canadian Cities"
+        },
+        {
+          "level": 3,
+          "text": "Toronto"
+        },
+        {
+          "level": 3,
+          "text": "Ottawa"
+        },
+        {
+          "level": 3,
+          "text": "Mississauga"
+        },
+        {
+          "level": 3,
+          "text": "Brampton"
+        },
+        {
+          "level": 3,
+          "text": "Hamilton"
+        },
+        {
+          "level": 3,
+          "text": "London"
+        },
+        {
+          "level": 3,
+          "text": "Kitchener"
+        },
+        {
+          "level": 3,
+          "text": "Windsor"
+        },
+        {
+          "level": 2,
+          "text": "Get Your Free Quote in Minutes"
+        },
+        {
+          "level": 2,
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "level": 3,
+          "text": "How much does it cost to rent a portable toilet in Canada?"
+        },
+        {
+          "level": 3,
+          "text": "How many portable toilets do I need for my event?"
+        },
+        {
+          "level": 3,
+          "text": "How often are portable toilets serviced?"
+        },
+        {
+          "level": 3,
+          "text": "Are heated portable toilets available for winter use in Canada?"
+        },
+        {
+          "level": 3,
+          "text": "What regulations govern portable toilets on construction sites in Canada?"
+        },
+        {
+          "level": 4,
+          "text": "Unit Types"
+        },
+        {
+          "level": 4,
+          "text": "Service Areas"
+        },
+        {
+          "level": 4,
+          "text": "Company"
+        },
+        {
+          "level": 4,
+          "text": "Popular Searches"
+        }
+      ],
+      "structuredData": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "Porta-Potty.ca",
+          "url": "https://porta-potty.ca",
+          "logo": "https://porta-potty.ca/favicon.svg",
+          "description": "Canada's portable sanitation provider. Rent porta potties for construction, events, weddings and more — from coast to coast.",
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+18555476889",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": [
+              "English",
+              "French"
+            ]
+          },
+          "sameAs": []
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          "name": "Porta-Potty.ca",
+          "url": "https://porta-potty.ca",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Porta-Potty.ca"
+          }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How much does it cost to rent a portable toilet in Canada?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Standard portable toilet rental in Canada typically ranges from $125 to $200 per month, with weekly servicing, delivery, and pickup included in the base price. Deluxe flushable units with foot-operated flush and hand-wash basin cost $250 to $450 per month. Luxury restroom trailers with porcelain toilets, climate control, and running water range from $800 to $3,000 or more per event depending on station count and duration. Construction site units with reinforced walls and oversized tanks run $150 to $250 monthly. Heated winter units command $300 to $500 per month including propane fuel. Prices vary by geographic location — major cities like Toronto, Vancouver, and Calgary tend toward the higher end of each range, while smaller markets and rural areas may be lower but include delivery surcharges for distances exceeding 50 kilometres from the nearest service depot. Volume discounts of 15 to 25 percent are standard for orders of 20 or more units."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How many portable toilets do I need for my event?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The Portable Sanitation Association International (PSAI) provides event guidelines that most Canadian municipalities reference in their event permit requirements. For events lasting up to 4 hours, plan one portable toilet per 50 guests. If alcohol is being served, increase the ratio to one unit per 40 guests — alcohol consumption raises restroom usage by approximately 25 percent. For events exceeding 8 hours, double the base calculation. As a practical example, a 200-person outdoor wedding with a 5-hour reception and bar service would need approximately 5 standard units plus 1 wheelchair accessible unit. A 500-person single-day festival with beer garden would need 13 to 15 units. Multi-day festivals require additional units and at minimum daily servicing. Always include at least one accessible unit per 20 standard units deployed — this is a legal requirement under AODA in Ontario and equivalent legislation across other Canadian provinces. Portable hand wash stations should also be added near any food service area."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How often are portable toilets serviced?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Standard servicing frequency is once per week for construction sites with up to 10 regular users per unit — this is the baseline included with most monthly rental agreements. High-traffic locations such as busy construction sites with more than 10 users per unit may need twice-weekly or even three-times-weekly service to maintain hygiene standards. Event deployments are serviced at least once daily for multi-day events and twice daily for large festivals exceeding 10,000 daily attendance. Each service visit by a certified vacuum truck operator includes complete waste pump-out from the holding tank, recharge of the tank with fresh biodegradable chemical treatment solution (with cold-weather antifreeze formula during winter months), interior cleaning and sanitization with hospital-grade disinfectant, restocking of toilet paper, hand sanitizer, and any other consumables, and a full condition inspection covering the door latch, ventilation chimney, tank seal, and structural integrity. Any deficiencies are reported for immediate repair or unit replacement."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are heated portable toilets available for winter use in Canada?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, heated portable toilets are specifically engineered for Canadian winters and operate reliably down to -40°C — conditions regularly encountered across the Prairies, Northern Ontario, Quebec, and the Territories from November through March. Standard heated units use propane-fired thermostat-controlled heaters consuming approximately 5 to 10 pounds of propane per week, with fuel included in the monthly rental price. Electric-heated models are available for sites with 110V power access. Insulated closed-cell foam walls provide R-6 to R-8 insulation value. For extreme northern deployments in Yukon, NWT, and Nunavut, arctic-grade units with double-wall construction, diesel heaters, and R-12 insulation maintain habitable conditions even at -50°C. Heated units prevent waste tank freezing, keep hand sanitizer dispensers flowing, and ensure the door latch and toilet seat remain functional in sub-zero conditions. Monthly rental for heated units ranges from $300 to $500, with arctic-grade units at $500 to $800. Availability tightens in late October — booking in advance is recommended."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What regulations govern portable toilets on construction sites in Canada?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Multiple layers of federal and provincial regulation govern construction site portable sanitation in Canada. The Canada Labour Code Part II, Section 9.25 requires employers to provide toilet facilities within reasonable distance of every workplace — this applies directly to federally regulated worksites including interprovincial pipelines, rail construction, and telecommunications infrastructure. Provincial occupational health and safety acts add specific requirements: Ontario's OHSA mandates one toilet per 10 workers positioned within 180 metres of work areas. Alberta's OHS Code specifies comparable worker-to-unit ratios. BC's WorkSafeBC regulations require adequate sanitation for all workers. Quebec's CNESST enforces parallel standards. Wheelchair accessible units are required under the Accessibility for Ontarians with Disabilities Act (AODA) for sites with 20 or more workers, regardless of whether any current workers have disclosed disabilities. All waste must be disposed of at licensed municipal wastewater treatment facilities per provincial environmental protection legislation. Non-compliance can result in stop-work orders from provincial inspectors, fines up to $100,000 per violation, and project delays far exceeding the cost of adequate portable sanitation."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "427195948bdd9c8a",
+      "footer": "b871b9334b50f510",
+      "skip": "d470781182df502c"
+    },
+    "switch": "/fr",
+    "copy": "Serving 49 cities coast to coast\n# Portable Toilet Rental Across Canada\nPorta potty rental, portable washroom rental and luxury restroom trailers — same-day delivery to construction sites, events, weddings and festivals near you.\nGet Your Free Quote Browse Our Units\nSame-Day Delivery\nWeekly Servicing Included\nCoast-to-Coast Coverage\n### Why Choose Porta-Potty.ca?\nSame-Day Delivery\nIn most Canadian cities\nFully Compliant\nOHSA, AODA & CSA standards\nFrom $125/month\nAll-inclusive pricing\nTrusted by construction crews, event planners & municipalities across Canada\n0\nCities Served\n0\nUnit Types\n0h\nFast Delivery\n0%\nSatisfaction Rate\n## Porta Potty Rental, Portable Washroom Rental & Restroom Trailers — Coast to Coast\nPorta-Potty.ca is Canada’s national portable toilet rental service. From same-day porta potty rental for a backyard wedding to multi-month portable restroom rental for a 200-worker construction camp, we deliver the full lineup — standard units, deluxe flushable, wheelchair-accessible, heated winter, luxury restroom trailers, and hand-wash stations — to 49 Canadian cities across all 10 provinces.\nWhether you call it a portable washroom rental (Canadian), a portable bathroom rental, or a porta-john, you get the same thing from us: transparent pricing, weekly servicing included, bilingual EN/FR booking, and same-day delivery in major markets. No hidden fees, no upsells, no surprises.\nOur Fleet\n## Portable Toilet Units for Every Need\nFrom standard construction-grade units to luxury restroom trailers — we have the right solution for your project.\n$125-$200/month\nView Details\n### Standard Portable Toilet\nThe standard portable toilet is the most widely deployed portable sanitation unit across Canada — the familiar upright p...\n$125-$200/month Get Quote\n$250-$450/month\nView Details\n### Deluxe Flushable Unit\nThe deluxe flushable portable toilet represents a significant upgrade from standard chemical units, offering a foot-oper...\n$250-$450/month Get Quote\n$200-$350/month\nView Details\n### Wheelchair Accessible Unit\nWheelchair accessible portable toilets are spacious, barrier-free units designed to accommodate users with mobility chal...\n$200-$350/month Get Quote\n$800-$3,000+/event\nView Details\n### Luxury Restroom Trailer\nLuxury restroom trailers are the premium tier of portable sanitation — fully enclosed, climate-controlled mobile restroo...\n$800-$3,000+/event Get Quote\n$150-$250/month\nView Details\n### Construction Site Portable Toilet\nConstruction site portable toilets are heavy-duty sanitation units purpose-built for the demanding conditions of buildin...\n$150-$250/month Get Quote\n$300-$500/month\nView Details\n### Heated Winter Portable Toilet\nHeated winter portable toilets address Canada's unique cold-weather sanitation challenge with integrated propane or elec...\n$300-$500/month Get Quote\nSee All Unit Types\nSimple Process\n## How It Works\nGetting portable sanitation has never been easier. Four simple steps to clean, reliable facilities.\n01\nStep 01\n### Tell Us Your Needs\nShare your project details — event type, number of guests, duration and location.\n02\nStep 02\n### Compare Options\nWe prepare a custom quote with the best portable sanitation solution for your project.\n03\nStep 03\n### Book & Deliver\nConfirm your booking — same-day delivery available in most Canadian cities.\n04\nStep 04\n### We Handle Servicing\nWeekly pump-out, cleaning and restocking included. You focus on your project.\nIndustries We Serve\n## Tailored Solutions for Every Sector\nFrom construction sites and festivals to weddings and emergency response — we provide specialized portable sanitation for your industry.\n### Construction\nConstruction sites across Canada — from residential home builds and commercial developments to highway projects and pipe...\nLearn More\n### Weddings & Special Events\nOutdoor weddings and special events across Canada increasingly rely on premium portable sanitation — from luxury restroo...\nLearn More\n### Festivals & Concerts\nCanada's vibrant festival scene — from Osheaga in Montreal and the Calgary Stampede to the Ottawa Bluesfest and Vancouve...\nLearn More\n### Film & TV Production\nFilm and television productions shooting on location across Canada — from Toronto's studio district and Vancouver's Holl...\nLearn More\n### Municipal & Government\nCanadian municipalities and government agencies procure portable sanitation services for public parks, recreation trails...\nLearn More\n### Sports & Recreation\nOutdoor sports facilities, recreational leagues, and athletic events across Canada require reliable portable sanitation ...\nLearn More\n### Agriculture & Rural Sites\nAgricultural operations across Canada's farming regions — from grain harvest in Saskatchewan to fruit picking in BC's Ok...\nLearn More\n### Disaster Relief & Emergency Response\nNatural disasters and emergencies across Canada — wildfires in BC and Alberta, flooding in Manitoba and Quebec, ice stor...\nLearn More\nWhy Porta-Potty.ca\n## Canada's Trusted Sanitation Marketplace\n### Same-Day Delivery\nAvailable in most major Canadian cities for orders placed before 10 AM.\n### Fully Compliant\nAll units meet Canada Labour Code, OHSA, AODA and provincial standards.\n### Transparent Pricing\nFrom $125/month. Delivery, setup, and weekly servicing all included.\n### Weekly Servicing\nPump-out, cleaning, sanitizing, and restocking included with every rental.\n### Eco-Friendly\nBiodegradable chemical treatment safe for municipal wastewater processing.\n### Dedicated Support\nExpert team ready to help — from unit selection to logistics planning.\n## Porta Potty Rental Cost Calculator\nEstimate your rental cost in 30 seconds\nUnit type\nStandard portable toilet\nDeluxe flushable unit\nWheelchair-accessible unit\nHeated winter unit\nLuxury restroom trailer\nHand-wash station\nRental duration\n1 day (event)\nWeekend (Fri–Sun)\n1 week\n1 month\n3+ months\nNumber of units: 1\n1 10 25 50+\nSame-day delivery (rush fee)\nRemote location (long-distance surcharge)\nEstimated total\n$125 – $200\nAll-inclusive estimate: delivery, pickup and weekly servicing included. Final pricing depends on city, dates and site access.\nGet an Exact Quote\nCustomer Reviews\n## What Our Customers Say\nWe rented luxury restroom trailers for an outdoor wedding. The units were immaculate and our guests were genuinely impressed. Smooth delivery and pickup.\nS\nSarah M.\nEvent Planner · Toronto, ON\nWe've used Porta-Potty.ca for three construction projects now. Reliable weekly servicing, heated units that actually work at -30, and fair pricing. These guys get it.\nD\nDave K.\nSite Superintendent · Calgary, AB\nCoordinating 80+ units for a three-day festival is no joke. The team handled logistics perfectly — round-the-clock servicing kept everything clean and running.\nM\nMichelle L.\nFestival Director · Montreal, QC\nOur parks department relies on portable sanitation from April through October. Consistent quality, accessible units always available, and they handle our bilingual signage requirements without being asked.\nJ\nJames T.\nMunicipal Parks Manager · Vancouver, BC\nFilm shoots need trailers that meet IATSE standards. Porta-Potty.ca delivered exactly what we specified — climate-controlled, well-maintained units that kept talent comfortable during a two-week winter shoot.\nL\nLaura P.\nProduction Coordinator · Ottawa, ON\nCoast to Coast\n## Serving 49 Canadian Cities\nSame-day delivery available in major markets. Find portable toilet rental in your city.\n### Toronto\nOntario\n### Ottawa\nOntario\n### Mississauga\nOntario\n### Brampton\nOntario\n### Hamilton\nOntario\n### London\nOntario\n### Kitchener\nOntario\n### Windsor\nOntario\nSee All Service Areas Browse by Service Type\n## Get Your Free Quote in Minutes\nTell us about your project and we'll prepare a custom quote with delivery, setup and weekly servicing included. Same-day delivery available.\nRequest Free Quote (855) 54-POTTY (547-6889)\nFAQ\n## Frequently Asked Questions\n01\n### How much does it cost to rent a portable toilet in Canada?\n02\n### How many portable toilets do I need for my event?\n03\n### How often are portable toilets serviced?\n04\n### Are heated portable toilets available for winter use in Canada?\n05\n### What regulations govern portable toilets on construction sites in Canada?",
+    "links": [
+      {
+        "href": "/contact",
+        "text": "Get Your Free Quote"
+      },
+      {
+        "href": "/products",
+        "text": "Browse Our Units"
+      },
+      {
+        "href": "/standard-portable-toilet",
+        "text": "$125-$200/monthView DetailsStandard Portable ToiletThe standard portable toilet is the most widely deployed portable sanitation unit across Canada — the familiar upright p...$125-$200/monthGet Quote"
+      },
+      {
+        "href": "/deluxe-flushable-unit",
+        "text": "$250-$450/monthView DetailsDeluxe Flushable UnitThe deluxe flushable portable toilet represents a significant upgrade from standard chemical units, offering a foot-oper...$250-$450/monthGet Quote"
+      },
+      {
+        "href": "/wheelchair-accessible-unit",
+        "text": "$200-$350/monthView DetailsWheelchair Accessible UnitWheelchair accessible portable toilets are spacious, barrier-free units designed to accommodate users with mobility chal...$200-$350/monthGet Quote"
+      },
+      {
+        "href": "/luxury-restroom-trailer",
+        "text": "$800-$3,000+/eventView DetailsLuxury Restroom TrailerLuxury restroom trailers are the premium tier of portable sanitation — fully enclosed, climate-controlled mobile restroo...$800-$3,000+/eventGet Quote"
+      },
+      {
+        "href": "/construction-portable-toilet",
+        "text": "$150-$250/monthView DetailsConstruction Site Portable ToiletConstruction site portable toilets are heavy-duty sanitation units purpose-built for the demanding conditions of buildin...$150-$250/monthGet Quote"
+      },
+      {
+        "href": "/heated-winter-portable-toilet",
+        "text": "$300-$500/monthView DetailsHeated Winter Portable ToiletHeated winter portable toilets address Canada's unique cold-weather sanitation challenge with integrated propane or elec...$300-$500/monthGet Quote"
+      },
+      {
+        "href": "/products",
+        "text": "See All Unit Types"
+      },
+      {
+        "href": "/construction",
+        "text": "ConstructionConstruction sites across Canada — from residential home builds and commercial developments to highway projects and pipe...Learn More"
+      },
+      {
+        "href": "/weddings-events",
+        "text": "Weddings & Special EventsOutdoor weddings and special events across Canada increasingly rely on premium portable sanitation — from luxury restroo...Learn More"
+      },
+      {
+        "href": "/festivals-concerts",
+        "text": "Festivals & ConcertsCanada's vibrant festival scene — from Osheaga in Montreal and the Calgary Stampede to the Ottawa Bluesfest and Vancouve...Learn More"
+      },
+      {
+        "href": "/film-tv-production",
+        "text": "Film & TV ProductionFilm and television productions shooting on location across Canada — from Toronto's studio district and Vancouver's Holl...Learn More"
+      },
+      {
+        "href": "/municipal-government",
+        "text": "Municipal & GovernmentCanadian municipalities and government agencies procure portable sanitation services for public parks, recreation trails...Learn More"
+      },
+      {
+        "href": "/sports-recreation",
+        "text": "Sports & RecreationOutdoor sports facilities, recreational leagues, and athletic events across Canada require reliable portable sanitation ...Learn More"
+      },
+      {
+        "href": "/agriculture-rural",
+        "text": "Agriculture & Rural SitesAgricultural operations across Canada's farming regions — from grain harvest in Saskatchewan to fruit picking in BC's Ok...Learn More"
+      },
+      {
+        "href": "/disaster-emergency",
+        "text": "Disaster Relief & Emergency ResponseNatural disasters and emergencies across Canada — wildfires in BC and Alberta, flooding in Manitoba and Quebec, ice stor...Learn More"
+      },
+      {
+        "href": "/contact",
+        "text": "Get an Exact Quote"
+      },
+      {
+        "href": "/toronto",
+        "text": "TorontoOntario"
+      },
+      {
+        "href": "/ottawa",
+        "text": "OttawaOntario"
+      },
+      {
+        "href": "/mississauga",
+        "text": "MississaugaOntario"
+      },
+      {
+        "href": "/brampton",
+        "text": "BramptonOntario"
+      },
+      {
+        "href": "/hamilton",
+        "text": "HamiltonOntario"
+      },
+      {
+        "href": "/london-on",
+        "text": "LondonOntario"
+      },
+      {
+        "href": "/kitchener",
+        "text": "KitchenerOntario"
+      },
+      {
+        "href": "/windsor",
+        "text": "WindsorOntario"
+      },
+      {
+        "href": "/cities",
+        "text": "See All Service Areas"
+      },
+      {
+        "href": "/locations",
+        "text": "Browse by Service Type"
+      },
+      {
+        "href": "/contact",
+        "text": "Request Free Quote"
+      },
+      {
+        "href": "tel:+18555476889",
+        "text": "(855) 54-POTTY (547-6889)"
+      }
+    ],
+    "media": [
+      {
+        "poster": "/images/hero.jpg",
+        "tag": "video",
+        "original": ""
+      },
+      {
+        "src": "/videos/hero.mp4",
+        "tag": "source",
+        "original": "/videos/hero.mp4"
+      },
+      {
+        "alt": "Portable toilet rental services across Canada",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fhero.jpg&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fhero.jpg&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fhero.jpg&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fhero.jpg&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fhero.jpg&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fhero.jpg&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fhero.jpg&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fhero.jpg&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fhero.jpg&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/hero.jpg"
+      },
+      {
+        "alt": "Standard Portable Toilet — portable toilet rental in Canada",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Fstandard-portable-toilet.jpg&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Fstandard-portable-toilet.jpg&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Fstandard-portable-toilet.jpg&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Fstandard-portable-toilet.jpg&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Fstandard-portable-toilet.jpg&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Fstandard-portable-toilet.jpg&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Fstandard-portable-toilet.jpg&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Fstandard-portable-toilet.jpg&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Fstandard-portable-toilet.jpg&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/products/standard-portable-toilet.jpg"
+      },
+      {
+        "alt": "Deluxe Flushable Unit — portable toilet rental in Canada",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Fdeluxe-flushable-unit.jpg&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Fdeluxe-flushable-unit.jpg&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Fdeluxe-flushable-unit.jpg&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Fdeluxe-flushable-unit.jpg&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Fdeluxe-flushable-unit.jpg&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Fdeluxe-flushable-unit.jpg&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Fdeluxe-flushable-unit.jpg&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Fdeluxe-flushable-unit.jpg&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Fdeluxe-flushable-unit.jpg&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/products/deluxe-flushable-unit.jpg"
+      },
+      {
+        "alt": "Wheelchair Accessible Unit — portable toilet rental in Canada",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Fwheelchair-accessible-unit.jpg&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Fwheelchair-accessible-unit.jpg&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Fwheelchair-accessible-unit.jpg&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Fwheelchair-accessible-unit.jpg&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Fwheelchair-accessible-unit.jpg&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Fwheelchair-accessible-unit.jpg&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Fwheelchair-accessible-unit.jpg&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Fwheelchair-accessible-unit.jpg&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Fwheelchair-accessible-unit.jpg&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/products/wheelchair-accessible-unit.jpg"
+      },
+      {
+        "alt": "Luxury Restroom Trailer — portable toilet rental in Canada",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Fluxury-restroom-trailer.jpg&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Fluxury-restroom-trailer.jpg&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Fluxury-restroom-trailer.jpg&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Fluxury-restroom-trailer.jpg&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Fluxury-restroom-trailer.jpg&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Fluxury-restroom-trailer.jpg&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Fluxury-restroom-trailer.jpg&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Fluxury-restroom-trailer.jpg&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Fluxury-restroom-trailer.jpg&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/products/luxury-restroom-trailer.jpg"
+      },
+      {
+        "alt": "Construction Site Portable Toilet — portable toilet rental in Canada",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Fconstruction-portable-toilet.jpg&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Fconstruction-portable-toilet.jpg&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Fconstruction-portable-toilet.jpg&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Fconstruction-portable-toilet.jpg&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Fconstruction-portable-toilet.jpg&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Fconstruction-portable-toilet.jpg&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Fconstruction-portable-toilet.jpg&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Fconstruction-portable-toilet.jpg&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Fconstruction-portable-toilet.jpg&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/products/construction-portable-toilet.jpg"
+      },
+      {
+        "alt": "Heated Winter Portable Toilet — portable toilet rental in Canada",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Fheated-winter-portable-toilet.jpg&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Fheated-winter-portable-toilet.jpg&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Fheated-winter-portable-toilet.jpg&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Fheated-winter-portable-toilet.jpg&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Fheated-winter-portable-toilet.jpg&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Fheated-winter-portable-toilet.jpg&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Fheated-winter-portable-toilet.jpg&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Fheated-winter-portable-toilet.jpg&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Fheated-winter-portable-toilet.jpg&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/products/heated-winter-portable-toilet.jpg"
+      },
+      {
+        "alt": "Portable sanitation for Construction in Canada",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Findustries%2Fconstruction.jpg&w=640&q=75 640w, /_next/image?url=%2Fimages%2Findustries%2Fconstruction.jpg&w=750&q=75 750w, /_next/image?url=%2Fimages%2Findustries%2Fconstruction.jpg&w=828&q=75 828w, /_next/image?url=%2Fimages%2Findustries%2Fconstruction.jpg&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Findustries%2Fconstruction.jpg&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Findustries%2Fconstruction.jpg&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Findustries%2Fconstruction.jpg&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Findustries%2Fconstruction.jpg&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Findustries%2Fconstruction.jpg&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/industries/construction.jpg"
+      },
+      {
+        "alt": "Portable sanitation for Weddings & Special Events in Canada",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Findustries%2Fweddings-events.jpg&w=640&q=75 640w, /_next/image?url=%2Fimages%2Findustries%2Fweddings-events.jpg&w=750&q=75 750w, /_next/image?url=%2Fimages%2Findustries%2Fweddings-events.jpg&w=828&q=75 828w, /_next/image?url=%2Fimages%2Findustries%2Fweddings-events.jpg&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Findustries%2Fweddings-events.jpg&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Findustries%2Fweddings-events.jpg&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Findustries%2Fweddings-events.jpg&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Findustries%2Fweddings-events.jpg&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Findustries%2Fweddings-events.jpg&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/industries/weddings-events.jpg"
+      },
+      {
+        "alt": "Portable sanitation for Festivals & Concerts in Canada",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Findustries%2Ffestivals-concerts.jpg&w=640&q=75 640w, /_next/image?url=%2Fimages%2Findustries%2Ffestivals-concerts.jpg&w=750&q=75 750w, /_next/image?url=%2Fimages%2Findustries%2Ffestivals-concerts.jpg&w=828&q=75 828w, /_next/image?url=%2Fimages%2Findustries%2Ffestivals-concerts.jpg&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Findustries%2Ffestivals-concerts.jpg&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Findustries%2Ffestivals-concerts.jpg&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Findustries%2Ffestivals-concerts.jpg&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Findustries%2Ffestivals-concerts.jpg&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Findustries%2Ffestivals-concerts.jpg&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/industries/festivals-concerts.jpg"
+      },
+      {
+        "alt": "Portable sanitation for Film & TV Production in Canada",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Findustries%2Ffilm-tv-production.jpg&w=640&q=75 640w, /_next/image?url=%2Fimages%2Findustries%2Ffilm-tv-production.jpg&w=750&q=75 750w, /_next/image?url=%2Fimages%2Findustries%2Ffilm-tv-production.jpg&w=828&q=75 828w, /_next/image?url=%2Fimages%2Findustries%2Ffilm-tv-production.jpg&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Findustries%2Ffilm-tv-production.jpg&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Findustries%2Ffilm-tv-production.jpg&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Findustries%2Ffilm-tv-production.jpg&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Findustries%2Ffilm-tv-production.jpg&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Findustries%2Ffilm-tv-production.jpg&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/industries/film-tv-production.jpg"
+      },
+      {
+        "alt": "Portable sanitation for Municipal & Government in Canada",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Findustries%2Fmunicipal-government.jpg&w=640&q=75 640w, /_next/image?url=%2Fimages%2Findustries%2Fmunicipal-government.jpg&w=750&q=75 750w, /_next/image?url=%2Fimages%2Findustries%2Fmunicipal-government.jpg&w=828&q=75 828w, /_next/image?url=%2Fimages%2Findustries%2Fmunicipal-government.jpg&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Findustries%2Fmunicipal-government.jpg&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Findustries%2Fmunicipal-government.jpg&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Findustries%2Fmunicipal-government.jpg&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Findustries%2Fmunicipal-government.jpg&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Findustries%2Fmunicipal-government.jpg&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/industries/municipal-government.jpg"
+      },
+      {
+        "alt": "Portable sanitation for Sports & Recreation in Canada",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Findustries%2Fsports-recreation.jpg&w=640&q=75 640w, /_next/image?url=%2Fimages%2Findustries%2Fsports-recreation.jpg&w=750&q=75 750w, /_next/image?url=%2Fimages%2Findustries%2Fsports-recreation.jpg&w=828&q=75 828w, /_next/image?url=%2Fimages%2Findustries%2Fsports-recreation.jpg&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Findustries%2Fsports-recreation.jpg&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Findustries%2Fsports-recreation.jpg&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Findustries%2Fsports-recreation.jpg&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Findustries%2Fsports-recreation.jpg&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Findustries%2Fsports-recreation.jpg&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/industries/sports-recreation.jpg"
+      },
+      {
+        "alt": "Portable sanitation for Agriculture & Rural Sites in Canada",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Findustries%2Fagriculture-rural.jpg&w=640&q=75 640w, /_next/image?url=%2Fimages%2Findustries%2Fagriculture-rural.jpg&w=750&q=75 750w, /_next/image?url=%2Fimages%2Findustries%2Fagriculture-rural.jpg&w=828&q=75 828w, /_next/image?url=%2Fimages%2Findustries%2Fagriculture-rural.jpg&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Findustries%2Fagriculture-rural.jpg&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Findustries%2Fagriculture-rural.jpg&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Findustries%2Fagriculture-rural.jpg&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Findustries%2Fagriculture-rural.jpg&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Findustries%2Fagriculture-rural.jpg&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/industries/agriculture-rural.jpg"
+      },
+      {
+        "alt": "Portable sanitation for Disaster Relief & Emergency Response in Canada",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Findustries%2Fdisaster-emergency.jpg&w=640&q=75 640w, /_next/image?url=%2Fimages%2Findustries%2Fdisaster-emergency.jpg&w=750&q=75 750w, /_next/image?url=%2Fimages%2Findustries%2Fdisaster-emergency.jpg&w=828&q=75 828w, /_next/image?url=%2Fimages%2Findustries%2Fdisaster-emergency.jpg&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Findustries%2Fdisaster-emergency.jpg&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Findustries%2Fdisaster-emergency.jpg&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Findustries%2Fdisaster-emergency.jpg&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Findustries%2Fdisaster-emergency.jpg&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Findustries%2Fdisaster-emergency.jpg&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/industries/disaster-emergency.jpg"
+      },
+      {
+        "alt": "Toronto, Ontario skyline — portable toilet rental service area",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fcities%2Ftoronto-hero.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fcities%2Ftoronto-hero.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fcities%2Ftoronto-hero.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fcities%2Ftoronto-hero.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fcities%2Ftoronto-hero.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fcities%2Ftoronto-hero.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fcities%2Ftoronto-hero.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fcities%2Ftoronto-hero.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fcities%2Ftoronto-hero.webp&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/cities/toronto-hero.webp"
+      },
+      {
+        "alt": "Ottawa, Ontario skyline — portable toilet rental service area",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fcities%2Fottawa-hero.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fcities%2Fottawa-hero.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fcities%2Fottawa-hero.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fcities%2Fottawa-hero.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fcities%2Fottawa-hero.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fcities%2Fottawa-hero.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fcities%2Fottawa-hero.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fcities%2Fottawa-hero.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fcities%2Fottawa-hero.webp&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/cities/ottawa-hero.webp"
+      },
+      {
+        "alt": "Mississauga, Ontario skyline — portable toilet rental service area",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fcities%2Fmississauga-hero.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fcities%2Fmississauga-hero.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fcities%2Fmississauga-hero.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fcities%2Fmississauga-hero.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fcities%2Fmississauga-hero.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fcities%2Fmississauga-hero.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fcities%2Fmississauga-hero.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fcities%2Fmississauga-hero.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fcities%2Fmississauga-hero.webp&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/cities/mississauga-hero.webp"
+      },
+      {
+        "alt": "Brampton, Ontario skyline — portable toilet rental service area",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fcities%2Fbrampton-hero.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fcities%2Fbrampton-hero.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fcities%2Fbrampton-hero.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fcities%2Fbrampton-hero.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fcities%2Fbrampton-hero.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fcities%2Fbrampton-hero.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fcities%2Fbrampton-hero.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fcities%2Fbrampton-hero.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fcities%2Fbrampton-hero.webp&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/cities/brampton-hero.webp"
+      },
+      {
+        "alt": "Hamilton, Ontario skyline — portable toilet rental service area",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fcities%2Fhamilton-hero.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fcities%2Fhamilton-hero.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fcities%2Fhamilton-hero.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fcities%2Fhamilton-hero.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fcities%2Fhamilton-hero.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fcities%2Fhamilton-hero.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fcities%2Fhamilton-hero.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fcities%2Fhamilton-hero.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fcities%2Fhamilton-hero.webp&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/cities/hamilton-hero.webp"
+      },
+      {
+        "alt": "London, Ontario skyline — portable toilet rental service area",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fcities%2Flondon-on-hero.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fcities%2Flondon-on-hero.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fcities%2Flondon-on-hero.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fcities%2Flondon-on-hero.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fcities%2Flondon-on-hero.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fcities%2Flondon-on-hero.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fcities%2Flondon-on-hero.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fcities%2Flondon-on-hero.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fcities%2Flondon-on-hero.webp&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/cities/london-on-hero.webp"
+      },
+      {
+        "alt": "Kitchener, Ontario skyline — portable toilet rental service area",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fcities%2Fkitchener-hero.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fcities%2Fkitchener-hero.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fcities%2Fkitchener-hero.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fcities%2Fkitchener-hero.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fcities%2Fkitchener-hero.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fcities%2Fkitchener-hero.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fcities%2Fkitchener-hero.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fcities%2Fkitchener-hero.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fcities%2Fkitchener-hero.webp&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/cities/kitchener-hero.webp"
+      },
+      {
+        "alt": "Windsor, Ontario skyline — portable toilet rental service area",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fcities%2Fwindsor-hero.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fcities%2Fwindsor-hero.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fcities%2Fwindsor-hero.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fcities%2Fwindsor-hero.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fcities%2Fwindsor-hero.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fcities%2Fwindsor-hero.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fcities%2Fwindsor-hero.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fcities%2Fwindsor-hero.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fcities%2Fwindsor-hero.webp&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/cities/windsor-hero.webp"
+      },
+      {
+        "alt": "",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fcta-bg.jpg&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fcta-bg.jpg&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fcta-bg.jpg&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fcta-bg.jpg&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fcta-bg.jpg&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fcta-bg.jpg&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fcta-bg.jpg&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fcta-bg.jpg&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fcta-bg.jpg&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/cta-bg.jpg"
+      }
+    ],
+    "controls": [
+      {
+        "tag": "form",
+        "attributes": {
+          "class": "space-y-5"
+        }
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "_R_aauuivb_-unit",
+          "class": "block text-sm font-semibold text-gray-700 mb-2"
+        },
+        "label": "Unit type"
+      },
+      {
+        "tag": "select",
+        "attributes": {
+          "id": "_R_aauuivb_-unit",
+          "class": "w-full px-4 py-3 border border-gray-300 rounded-xl focus:border-[#1B5E20] focus:outline-none"
+        },
+        "options": [
+          {
+            "text": "Standard portable toilet",
+            "value": "standard",
+            "selected": ""
+          },
+          {
+            "text": "Deluxe flushable unit",
+            "value": "deluxe"
+          },
+          {
+            "text": "Wheelchair-accessible unit",
+            "value": "accessible"
+          },
+          {
+            "text": "Heated winter unit",
+            "value": "heated"
+          },
+          {
+            "text": "Luxury restroom trailer",
+            "value": "trailer"
+          },
+          {
+            "text": "Hand-wash station",
+            "value": "handwash"
+          }
+        ]
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "_R_aauuivb_-duration",
+          "class": "block text-sm font-semibold text-gray-700 mb-2"
+        },
+        "label": "Rental duration"
+      },
+      {
+        "tag": "select",
+        "attributes": {
+          "id": "_R_aauuivb_-duration",
+          "class": "w-full px-4 py-3 border border-gray-300 rounded-xl focus:border-[#1B5E20] focus:outline-none"
+        },
+        "options": [
+          {
+            "text": "1 day (event)",
+            "value": "day"
+          },
+          {
+            "text": "Weekend (Fri–Sun)",
+            "value": "weekend"
+          },
+          {
+            "text": "1 week",
+            "value": "week"
+          },
+          {
+            "text": "1 month",
+            "value": "month",
+            "selected": ""
+          },
+          {
+            "text": "3+ months",
+            "value": "multi-month"
+          }
+        ]
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "_R_aauuivb_-units",
+          "class": "block text-sm font-semibold text-gray-700 mb-2"
+        },
+        "label": "Number of units: 1"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "id": "_R_aauuivb_-units",
+          "type": "range",
+          "min": "1",
+          "max": "50",
+          "class": "w-full",
+          "value": "1"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "class": "flex items-center gap-2 text-sm text-gray-700 cursor-pointer"
+        },
+        "label": "Same-day delivery (rush fee)"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "type": "checkbox",
+          "class": "w-4 h-4"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "class": "flex items-center gap-2 text-sm text-gray-700 cursor-pointer"
+        },
+        "label": "Remote location (long-distance surcharge)"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "type": "checkbox",
+          "class": "w-4 h-4"
+        },
+        "label": ""
+      },
+      {
+        "tag": "button",
+        "attributes": {
+          "class": "w-full flex items-center justify-between gap-4 px-6 py-5 text-left"
+        },
+        "label": "01How much does it cost to rent a portable toilet in Canada?"
+      },
+      {
+        "tag": "button",
+        "attributes": {
+          "class": "w-full flex items-center justify-between gap-4 px-6 py-5 text-left"
+        },
+        "label": "02How many portable toilets do I need for my event?"
+      },
+      {
+        "tag": "button",
+        "attributes": {
+          "class": "w-full flex items-center justify-between gap-4 px-6 py-5 text-left"
+        },
+        "label": "03How often are portable toilets serviced?"
+      },
+      {
+        "tag": "button",
+        "attributes": {
+          "class": "w-full flex items-center justify-between gap-4 px-6 py-5 text-left"
+        },
+        "label": "04Are heated portable toilets available for winter use in Canada?"
+      },
+      {
+        "tag": "button",
+        "attributes": {
+          "class": "w-full flex items-center justify-between gap-4 px-6 py-5 text-left"
+        },
+        "label": "05What regulations govern portable toilets on construction sites in Canada?"
+      }
+    ],
+    "tables": [],
+    "specifications": [],
+    "faq": [
+      {
+        "question": "How much does it cost to rent a portable toilet in Canada?",
+        "answer": "Standard portable toilet rental in Canada typically ranges from $125 to $200 per month, with weekly servicing, delivery, and pickup included in the base price. Deluxe flushable units with foot-operated flush and hand-wash basin cost $250 to $450 per month. Luxury restroom trailers with porcelain toilets, climate control, and running water range from $800 to $3,000 or more per event depending on station count and duration. Construction site units with reinforced walls and oversized tanks run $150 to $250 monthly. Heated winter units command $300 to $500 per month including propane fuel. Prices vary by geographic location — major cities like Toronto, Vancouver, and Calgary tend toward the higher end of each range, while smaller markets and rural areas may be lower but include delivery surcharges for distances exceeding 50 kilometres from the nearest service depot. Volume discounts of 15 to 25 percent are standard for orders of 20 or more units.",
+        "source": "accordion props"
+      },
+      {
+        "question": "How many portable toilets do I need for my event?",
+        "answer": "The Portable Sanitation Association International (PSAI) provides event guidelines that most Canadian municipalities reference in their event permit requirements. For events lasting up to 4 hours, plan one portable toilet per 50 guests. If alcohol is being served, increase the ratio to one unit per 40 guests — alcohol consumption raises restroom usage by approximately 25 percent. For events exceeding 8 hours, double the base calculation. As a practical example, a 200-person outdoor wedding with a 5-hour reception and bar service would need approximately 5 standard units plus 1 wheelchair accessible unit. A 500-person single-day festival with beer garden would need 13 to 15 units. Multi-day festivals require additional units and at minimum daily servicing. Always include at least one accessible unit per 20 standard units deployed — this is a legal requirement under AODA in Ontario and equivalent legislation across other Canadian provinces. Portable hand wash stations should also be added near any food service area.",
+        "source": "accordion props"
+      },
+      {
+        "question": "How often are portable toilets serviced?",
+        "answer": "Standard servicing frequency is once per week for construction sites with up to 10 regular users per unit — this is the baseline included with most monthly rental agreements. High-traffic locations such as busy construction sites with more than 10 users per unit may need twice-weekly or even three-times-weekly service to maintain hygiene standards. Event deployments are serviced at least once daily for multi-day events and twice daily for large festivals exceeding 10,000 daily attendance. Each service visit by a certified vacuum truck operator includes complete waste pump-out from the holding tank, recharge of the tank with fresh biodegradable chemical treatment solution (with cold-weather antifreeze formula during winter months), interior cleaning and sanitization with hospital-grade disinfectant, restocking of toilet paper, hand sanitizer, and any other consumables, and a full condition inspection covering the door latch, ventilation chimney, tank seal, and structural integrity. Any deficiencies are reported for immediate repair or unit replacement.",
+        "source": "accordion props"
+      },
+      {
+        "question": "Are heated portable toilets available for winter use in Canada?",
+        "answer": "Yes, heated portable toilets are specifically engineered for Canadian winters and operate reliably down to -40°C — conditions regularly encountered across the Prairies, Northern Ontario, Quebec, and the Territories from November through March. Standard heated units use propane-fired thermostat-controlled heaters consuming approximately 5 to 10 pounds of propane per week, with fuel included in the monthly rental price. Electric-heated models are available for sites with 110V power access. Insulated closed-cell foam walls provide R-6 to R-8 insulation value. For extreme northern deployments in Yukon, NWT, and Nunavut, arctic-grade units with double-wall construction, diesel heaters, and R-12 insulation maintain habitable conditions even at -50°C. Heated units prevent waste tank freezing, keep hand sanitizer dispensers flowing, and ensure the door latch and toilet seat remain functional in sub-zero conditions. Monthly rental for heated units ranges from $300 to $500, with arctic-grade units at $500 to $800. Availability tightens in late October — booking in advance is recommended.",
+        "source": "accordion props"
+      },
+      {
+        "question": "What regulations govern portable toilets on construction sites in Canada?",
+        "answer": "Multiple layers of federal and provincial regulation govern construction site portable sanitation in Canada. The Canada Labour Code Part II, Section 9.25 requires employers to provide toilet facilities within reasonable distance of every workplace — this applies directly to federally regulated worksites including interprovincial pipelines, rail construction, and telecommunications infrastructure. Provincial occupational health and safety acts add specific requirements: Ontario's OHSA mandates one toilet per 10 workers positioned within 180 metres of work areas. Alberta's OHS Code specifies comparable worker-to-unit ratios. BC's WorkSafeBC regulations require adequate sanitation for all workers. Quebec's CNESST enforces parallel standards. Wheelchair accessible units are required under the Accessibility for Ontarians with Disabilities Act (AODA) for sites with 20 or more workers, regardless of whether any current workers have disclosed disabilities. All waste must be disposed of at licensed municipal wastewater treatment facilities per provincial environmental protection legislation. Non-compliance can result in stop-work orders from provincial inspectors, fines up to $100,000 per violation, and project delays far exceeding the cost of adequate portable sanitation.",
+        "source": "accordion props"
+      }
+    ],
+    "reviews": [
+      {
+        "quote": "We rented luxury restroom trailers for an outdoor wedding. The units were immaculate and our guests were genuinely impressed. Smooth delivery and pickup.",
+        "name": "Sarah M.",
+        "byline": "Event Planner · Toronto, ON",
+        "stars": 5
+      },
+      {
+        "quote": "We've used Porta-Potty.ca for three construction projects now. Reliable weekly servicing, heated units that actually work at -30, and fair pricing. These guys get it.",
+        "name": "Dave K.",
+        "byline": "Site Superintendent · Calgary, AB",
+        "stars": 5
+      },
+      {
+        "quote": "Coordinating 80+ units for a three-day festival is no joke. The team handled logistics perfectly — round-the-clock servicing kept everything clean and running.",
+        "name": "Michelle L.",
+        "byline": "Festival Director · Montreal, QC",
+        "stars": 5
+      },
+      {
+        "quote": "Our parks department relies on portable sanitation from April through October. Consistent quality, accessible units always available, and they handle our bilingual signage requirements without being asked.",
+        "name": "James T.",
+        "byline": "Municipal Parks Manager · Vancouver, BC",
+        "stars": 4
+      },
+      {
+        "quote": "Film shoots need trailers that meet IATSE standards. Porta-Potty.ca delivered exactly what we specified — climate-controlled, well-maintained units that kept talent comfortable during a two-week winter shoot.",
+        "name": "Laura P.",
+        "byline": "Production Coordinator · Ottawa, ON",
+        "stars": 5
+      }
+    ],
+    "counters": [
+      {
+        "label": "Cities Served",
+        "value": 49,
+        "suffix": ""
+      },
+      {
+        "label": "Unit Types",
+        "value": 9,
+        "suffix": ""
+      },
+      {
+        "label": "Fast Delivery",
+        "value": 24,
+        "suffix": "h"
+      },
+      {
+        "label": "Satisfaction Rate",
+        "value": 98,
+        "suffix": "%"
+      }
+    ],
+    "cards": [
+      {
+        "name": "Standard Portable Toilet",
+        "slug": "standard-portable-toilet",
+        "description": "The standard portable toilet is the most widely deployed portable sanitation unit across Canada — the familiar upright polyethylene enclosure found at construction sites, outdoor events, parks, and roadside projects from coast to coast. These self-contained units require no external water, sewer, or electrical connections, making them deployable virtually anywhere accessible by delivery truck. Each unit features a lockable door with occupancy indicator, interior coat hook, non-splash urinal, toilet seat with lid, built-in **60-gallon** waste holding tank with chemical treatment, hand sanitizer dispenser, and ventilation chimney for odour control.\n\n## Specifications & Construction\n\nModern standard units are manufactured from UV-stabilized, high-density polyethylene (HDPE) that resists cracking, fading, and graffiti. Typical exterior dimensions measure approximately **44 inches** wide by **48 inches** deep by **90 inches** tall, with an empty weight of roughly **160 pounds**. The one-piece rotationally moulded shell eliminates seams that could leak or harbour bacteria. Interior surfaces are textured for easy cleaning, and the tank uses a formaldehyde-free, biodegradable chemical treatment that controls odour while remaining safe for municipal wastewater processing.\n\n## Canadian Regulatory Compliance\n\nUnder Canadian regulations including the Canada Labour Code Part II, Section 9.25, and provincial OHS acts, employers must provide a minimum of one toilet per **10 workers** within reasonable distance of work areas. Ontario's Occupational Health and Safety Act specifically mandates toilets within **180 metres** of work zones, while Alberta's OHS Code and BC's WorkSafeBC regulations impose comparable standards. Municipal event permits across Toronto, Vancouver, Montreal, Calgary, and other major cities reference the PSAI's recommendation of one unit per 50 guests for events lasting up to four hours.\n\n## Servicing & Maintenance\n\nWeekly servicing is included with every rental and covers complete waste pump-out via vacuum truck, tank chemical recharge, interior sanitization with hospital-grade disinfectant, restocking of toilet paper and hand sanitizer, and a full condition inspection of the door latch, ventilation, and structural integrity. High-traffic deployments — such as busy construction sites with more than 10 users per unit — may require twice-weekly servicing to maintain hygiene standards.\n\n## Pricing & Delivery\n\nStandard portable toilet rentals across Canada typically range from **$125** to **$200** per month, making them the most cost-effective portable sanitation option available. Weekend event rentals including delivery and pickup run **$150** to **$300** per unit. Volume discounts begin at five or more units, with large construction projects of 20-plus units receiving per-unit pricing reductions of 15 to **25 percent**. Delivery is available same-day in most major markets for orders placed before 10:00 AM, with rural and remote locations typically requiring 24 to 48 hours of advance notice.",
+        "priceRange": "$125-$200/month",
+        "image": "/images/products/standard-portable-toilet.jpg",
+        "index": 0,
+        "locale": "en"
+      },
+      {
+        "name": "Deluxe Flushable Unit",
+        "slug": "deluxe-flushable-unit",
+        "description": "The deluxe flushable portable toilet represents a significant upgrade from standard chemical units, offering a foot-operated flushing mechanism, freshwater hand-wash basin with soap dispenser, interior lighting, and a mirror — all within a single self-contained unit. These units bridge the gap between basic portable sanitation and full luxury restroom trailers, providing a more comfortable and hygienic experience at a moderate price point.\n\n## Specifications & Construction\n\nThe integrated foot-pump flush system uses a separate freshwater reservoir — typically 35 gallons — to rinse the bowl after each use, dramatically reducing odour and improving the user experience. A built-in hand-wash station with foot-pump operation delivers clean water, soap, and paper towels without requiring external plumbing connections. The interior lighting system runs on a rechargeable battery pack mounted in the roof cavity, illuminating the unit during evening events and early-morning construction shifts.\n\n## Canadian Regulatory Compliance\n\nConstruction of the deluxe unit follows the same UV-stabilized HDPE standards as the standard model but with added amenities. The flushing mechanism incorporates a check valve that prevents backflow, while the freshwater tank is insulated against freezing in moderate winter conditions (down to approximately **-15°C** without supplemental heating). For extreme Canadian winter deployments, heated deluxe units can be fitted with propane warming systems at additional cost.\n\n## Servicing & Maintenance\n\nDeluxe flushable units are popular choices for corporate events and galas where guest comfort matters, upscale construction projects seeking improved worker morale, film and television production base camps meeting IATSE union requirements, long-duration projects exceeding three months where user satisfaction affects retention, and outdoor wedding receptions at venues with limited permanent facilities. The foot-pump flushing mechanism means no electricity or water hookup is needed, preserving the self-contained portability that makes portable sanitation practical.\n\n## Pricing & Delivery\n\nThe enclosed sink station in these units meets Canadian food safety adjacent-area requirements, making deluxe flushable units suitable for placement near food service operations at festivals, fairs, and catered events. Provincial health inspectors in Ontario, Quebec, and BC routinely verify hand-washing availability during food-related event compliance checks.\n\nMonthly rental for deluxe flushable units ranges from **$250** to **$450** across major Canadian markets, positioning them at roughly double the standard unit cost but at a fraction of luxury trailer pricing. Event-specific rentals for weekend deployment run **$250** to **$400** including delivery and pickup. Servicing follows the same weekly schedule as standard units — pump-out, chemical recharge, cleaning, and restocking — with the added step of freshwater tank refilling and flush mechanism inspection. For construction projects exceeding three months, many providers offer long-term lease agreements with reduced monthly rates and priority servicing. Deluxe flushable units are an increasingly popular specification in corporate office construction and institutional projects where building occupants, visitors, or inspectors may use the facilities during the construction phase.",
+        "priceRange": "$250-$450/month",
+        "image": "/images/products/deluxe-flushable-unit.jpg",
+        "index": 1,
+        "locale": "en"
+      },
+      {
+        "name": "Wheelchair Accessible Unit",
+        "slug": "wheelchair-accessible-unit",
+        "description": "Wheelchair accessible portable toilets are spacious, barrier-free units designed to accommodate users with mobility challenges, wheelchairs, walkers, and service animals. These ADA/AODA-compliant units feature a 34-inch wide entry door with no threshold step, interior dimensions providing a full 60-inch wheelchair turning radius, grab bars on both sides, a lowered toilet seat height, non-slip flooring, and interior signage in both English and French with Braille.\n\n## Specifications & Construction\n\nUnder the Accessibility for Ontarians with Disabilities Act (AODA), the Accessible Canada Act (ACA), and equivalent provincial accessibility legislation, event organizers and construction site operators must provide accessible portable sanitation. The PSAI recommends a minimum of one accessible unit per 20 standard units deployed. Municipal event permit applications in Toronto, Vancouver, Montreal, Calgary, and other major Canadian cities specifically list accessible portable toilet availability as a condition of permit approval.\n\n## Canadian Regulatory Compliance\n\nThe interior of an accessible unit measures approximately 60 by **60 inches** — roughly four times the floor area of a standard portable toilet. This generous space allows a wheelchair user to enter, close the door, manoeuvre to the toilet, and exit without assistance. Grab bars are mounted at 33 to **36 inches** above the floor on both sides of the toilet, providing stable support for lateral transfer from a wheelchair. The toilet seat sits at 17 to **19 inches** — matching the standard wheelchair seat height — to facilitate the easiest possible transfer. The flooring uses a high-traction, textured surface rated for wet conditions to prevent slips.\n\n## Servicing & Maintenance\n\nBeyond legal compliance, providing accessible units demonstrates inclusivity and serves a broader population than wheelchair users alone. Elderly guests, parents with strollers, individuals recovering from surgery, and anyone with temporary mobility limitations benefit from the larger space and handrails. For construction sites with 20 or more workers, Ontario's OHSA requires at least one accessible unit regardless of whether any current workers have declared disabilities.\n\n## Pricing & Delivery\n\nAccessible portable toilets rent for **$200** to **$350** per month, slightly higher than standard units due to the larger footprint and additional accessibility features. Event rentals run **$200** to **$400** including delivery and pickup. Weekly servicing is identical to standard units — pump-out, chemical recharge, interior sanitization, and restocking — with the additional inspection of grab bar mounting integrity and door latch accessibility. Many providers offer combination packages pairing standard and accessible units at a bundled rate to help event planners and site managers meet provincial accessibility ratios efficiently. Delivery requires a wider placement area than standard units due to the larger footprint — plan for a minimum 7-by-7-foot level surface. Ramp-equipped models are available for sites where ground conditions prevent wheelchair access to the unit threshold.",
+        "priceRange": "$200-$350/month",
+        "image": "/images/products/wheelchair-accessible-unit.jpg",
+        "index": 2,
+        "locale": "en"
+      },
+      {
+        "name": "Luxury Restroom Trailer",
+        "slug": "luxury-restroom-trailer",
+        "description": "Luxury restroom trailers are the premium tier of portable sanitation — fully enclosed, climate-controlled mobile restroom facilities that provide an experience comparable to permanent indoor washrooms. These multi-station trailers feature flushing porcelain toilets, running hot and cold water with vanity sinks, interior climate control with both forced-air heating and air conditioning, hardwood-style flooring, LED interior lighting, full-length mirrors, premium hand soap dispensers, and Bluetooth speakers for ambient music.\n\n## Specifications & Construction\n\nAvailable in 2-station, 4-station, 8-station, and 10-station configurations, luxury trailers suit events ranging from intimate 80-person garden parties to 500-guest galas. The PSAI recommends one restroom station per 50 guests for events lasting four hours, so a 2-station trailer handles approximately 100 guests while a 4-station unit accommodates up to 200. Each station includes a private stall with a full locking door — not a curtain — and individual ventilation to maintain air quality across the trailer.\n\n## Canadian Regulatory Compliance\n\nClimate control systems in modern luxury trailers maintain interior temperatures between **18°C** and **24°C** regardless of exterior conditions. Heating systems operate effectively down to **-30°C**, making these trailers viable for winter weddings in Ontario cottage country, corporate holiday events in Calgary, or VIP hospitality at Quebec City's Winter Carnival. Air conditioning handles Canadian summers comfortably, including humid conditions in Southern Ontario and the Maritimes.\n\n## Servicing & Maintenance\n\nSetup requires a level surface (within 3 degrees of grade), access to 110V/20A electrical service or a generator (a 5,500-watt unit suffices for most 2-station trailers), and either freshwater hookup or use of the onboard 100-to-**200-gallon** freshwater tank. Delivery and setup are performed by certified technicians who level the trailer, connect utilities, verify all plumbing connections, and conduct a full walkthrough before departing. Breakdown and pickup follow the same protocol.\n\n## Pricing & Delivery\n\nLuxury restroom trailers are the standard expectation for outdoor weddings at farms, estates, vineyards, and lakefront properties across Canada. Wedding planners in the Niagara wine region, BC's Okanagan Valley, and Quebec's Eastern Townships routinely book 2-station trailers for receptions of 100 to 150 guests, reserving 3 to 6 months in advance during peak May-through-October season. Film and television productions in Vancouver's Hollywood North and Toronto's studio district also rely on luxury trailers for above-the-line talent facilities at location shoots.\n\nPricing ranges from **$800** to **$3,000** or more per event depending on station count, rental duration, and location within Canada. Weekend wedding packages for a 2-station trailer with generator, freshwater, and waste service typically run **$1,200** to **$1,800** in Ontario and BC markets. Multi-day festival VIP deployments are priced on a per-day basis with dedicated on-site attendant service available as an add-on.",
+        "priceRange": "$800-$3,000+/event",
+        "image": "/images/products/luxury-restroom-trailer.jpg",
+        "index": 3,
+        "locale": "en"
+      },
+      {
+        "name": "Construction Site Portable Toilet",
+        "slug": "construction-portable-toilet",
+        "description": "Construction site portable toilets are heavy-duty sanitation units purpose-built for the demanding conditions of building sites, road construction, pipeline projects, and infrastructure developments across Canada. These units feature reinforced polyethylene walls with increased wall thickness compared to standard event units, anti-tip stabilizer bars that bolt to the base frame, high-visibility exterior colours in safety orange or lime green for compliance with construction site visibility requirements, and oversized waste tanks rated at 70 gallons or more to handle high-usage demand from work crews.\n\n## Specifications & Construction\n\nUnder the Canada Labour Code Part II, Section 9.25, employers must provide toilet facilities within reasonable distance of every workplace — typically interpreted as one unit per **10 workers** with weekly servicing. Provincial regulations add specificity: Ontario's Occupational Health and Safety Act mandates toilets within **180 metres** of work areas, Alberta's OHS Code specifies matching ratios, and BC's WorkSafeBC regulations require adequate sanitation for all workers on site. For federally regulated projects — interprovincial pipelines, rail infrastructure, telecommunications towers — the federal code applies directly. Non-compliance exposes employers to stop-work orders, fines of up to **$100,000** per violation under provincial acts, and costly project delays.\n\n## Canadian Regulatory Compliance\n\nConstruction units are delivered via crane-accessible flatbed (for high-rise and restricted-access sites) or by pickup truck with hydraulic lift arm. Placement planning should account for proximity to work areas, access for servicing vehicles, distance from food consumption areas, and drainage to prevent puddling around the unit. On multi-phase projects, units can be relocated as work progresses across the site — most providers include one repositioning per month at no additional charge.\n\n## Servicing & Maintenance\n\nService frequency depends on user count and site conditions. The baseline is weekly pump-out for up to 10 users per unit. High-traffic sites — road crews, pipeline lay-down yards, multi-trade commercial buildings — may require twice-weekly or even three-times-weekly service to maintain acceptable hygiene. Each service visit includes complete waste extraction via vacuum truck, tank chemical recharge with cold-weather formula during winter months, interior cleaning with commercial-grade disinfectant, restocking of toilet paper and hand sanitizer, and inspection of the door, vent, and stabilizer integrity.\n\n## Pricing & Delivery\n\nMonthly rates for construction portable toilets range from **$150** to **$250** across Canadian markets. Major general contractors including EllisDon, PCL Construction, Pomerleau, and Aecon Group budget portable sanitation into their general conditions line item from the preconstruction phase. Multi-unit discounts are standard for large developments — projects ordering 20 or more units typically see per-unit pricing reductions of 15 to **25 percent**. Same-day delivery is available in most major cities, while remote northern construction camps and pipeline right-of-way locations require advance coordination with a minimum 48-hour lead time.",
+        "priceRange": "$150-$250/month",
+        "image": "/images/products/construction-portable-toilet.jpg",
+        "index": 4,
+        "locale": "en"
+      },
+      {
+        "name": "Heated Winter Portable Toilet",
+        "slug": "heated-winter-portable-toilet",
+        "description": "Heated winter portable toilets address Canada's unique cold-weather sanitation challenge with integrated propane or electric heating systems that prevent freezing of waste tanks, water lines, and hand-wash stations. Operating reliably down to **-40°C** — conditions regularly encountered across the Prairies, Northern Ontario, Quebec, and the Territories — these insulated units are essential for construction sites operating through winter months, ski resorts, outdoor winter festivals, and remote northern projects.\n\n## Specifications & Construction\n\nThe heating system maintains interior temperatures above **5°C** regardless of outdoor conditions, preventing the chemical treatment solution in the waste tank from crystallizing, keeping hand sanitizer dispensers flowing, and ensuring the toilet seat and door latch remain functional. Standard heated units use a propane-fired thermostat-controlled heater consuming approximately 5 to **10 pounds** of propane per week depending on ambient temperature and wind exposure. Electric-heated models are available for sites with 110V power access, drawing approximately 1,**500 watts** continuously in extreme cold.\n\n## Canadian Regulatory Compliance\n\nInsulation in heated units consists of closed-cell foam panels integrated into the wall structure, providing an R-value of approximately 6 to 8. Arctic-grade units — designed for deployment in Yukon, Northwest Territories, Nunavut, and northern resource extraction camps — use double-wall construction with diesel-fired heaters and **R-12** insulation, maintaining habitable interior conditions even at **-50°C**. These arctic-grade units are also equipped with heated waste tank blankets that prevent the **70-gallon** holding tank from freezing solid between service visits.\n\n## Servicing & Maintenance\n\nWinter construction across Canada represents a massive demand segment for heated portable toilets. Projects that cannot shut down for winter — highway construction in Alberta, condo developments in Toronto and Vancouver, LNG pipeline work in northern BC — require heated sanitation from November through March in most regions, and from October through April in the Prairies and northern zones. Ski resorts including Whistler Blackcomb, Banff Sunshine, Mont-Tremblant, and Blue Mountain deploy heated units at base areas, lift stations, and terrain park entrances throughout the ski season.\n\n## Pricing & Delivery\n\nOutdoor winter festivals generate seasonal demand peaks. Ottawa's Winterlude, Quebec City's Winter Carnival, Winnipeg's Festival du Voyageur, and Edmonton's Ice on Whyte festival all require heated portable sanitation for staff and attendees operating in sub-zero conditions for extended periods. Event-specific heated unit deployment includes trailer-mounted heated units that can be positioned for multi-day festivals and relocated as foot-traffic patterns evolve.\n\nMonthly rental for heated units ranges from **$300** to **$500,** which includes propane fuel for standard units and weekly servicing with cold-weather chemical formulation. Arctic-grade units command premium pricing of **$500** to **$800** per month reflecting the specialized equipment. Same-day delivery of heated units is available in most major markets, though availability can tighten in late October and November as seasonal demand ramps up — early booking is recommended.",
+        "priceRange": "$300-$500/month",
+        "image": "/images/products/heated-winter-portable-toilet.jpg",
+        "index": 5,
+        "locale": "en"
+      },
+      {
+        "name": "Construction",
+        "slug": "construction",
+        "description": "Construction sites across Canada — from residential home builds and commercial developments to highway projects and pipeline infrastructure — are the largest single market for portable sanitation services. Under the **Canada Labour Code** Part II, Section 9.25, and provincial occupational health and safety regulations, employers must provide adequate toilet facilities for all workers. The standard ratio is one portable toilet per **10 workers**, serviced weekly. Ontario's **OHSA** mandates toilets within **180 metres** of work areas. Alberta's OHS Code specifies similar requirements. Non-compliance can result in stop-work orders, fines up to **$100,000** per violation, and project delays that cost far more than the price of adequate sanitation.\n\n## Why This Industry Needs Portable Sanitation\n\nConstruction-grade portable toilets withstand harsh job site conditions with reinforced polyethylene walls, anti-tip stabilizer bars, and oversized **70-gallon** waste tanks designed for heavy daily use. High-visibility exterior colours in safety orange or lime green meet construction site visibility requirements. Delivery options include crane-accessible flatbed for high-rise sites, hydraulic lift trucks for standard placements, and helicopter sling-load for remote pipeline and mining operations in northern Canada.\n\n## Regulatory Requirements\n\nMajor Canadian general contractors — including EllisDon, PCL Construction, Pomerleau, Aecon Group, and Bird Construction — budget portable sanitation as a general conditions line item from the preconstruction phase. Subcontractors and trade contractors rely on the GC's sanitation provision or arrange supplemental units for phased work areas. For multi-year infrastructure projects such as the Eglinton Crosstown LRT in Toronto, the REM light metro in Montreal, and the Trans Mountain Pipeline expansion in BC, long-term rental contracts with monthly billing and flexible unit counts provide the most cost-effective approach.\n\n## Recommended Unit Types\n\nWinter construction across the Prairies, Ontario, Quebec, and the Maritimes requires heated portable toilets with propane or electric systems operating to **-40°C**. Heated units prevent waste tank freezing, maintain functional hand sanitizer dispensers, and provide usable conditions for workers during sub-zero shifts. The additional **$150** to **$300** monthly premium for heated units is a minor cost relative to the productivity loss and regulatory exposure of inadequate sanitation. Construction site portable toilet rentals typically range from **$150** to **$250** per month, with volume discounts for orders of 20 or more units. Accessible units are mandated under **AODA** in Ontario for sites with 20 or more workers, and equivalent legislation applies in other provinces. Portable **hand wash stations** positioned at break areas and near food consumption zones complement the core portable toilet deployment on modern Canadian construction sites.",
+        "image": "/images/industries/construction.jpg",
+        "index": 0,
+        "locale": "en"
+      },
+      {
+        "name": "Weddings & Special Events",
+        "slug": "weddings-events",
+        "description": "Outdoor weddings and special events across Canada increasingly rely on premium portable sanitation — from luxury restroom trailers with flushing porcelain toilets, climate control, and hardwood-style flooring for elegant vineyard ceremonies to clean, well-maintained standard units for community celebrations. The choice of portable sanitation directly affects guest experience, making it one of the most important logistical decisions for outdoor event planning.\n\n## Why This Industry Needs Portable Sanitation\n\nLuxury restroom trailers have become the standard expectation for upscale outdoor weddings at farms, estates, vineyards, and lakefront properties. A 2-station trailer with running hot and cold water, vanity mirrors, and interior climate control accommodates 100 to **150 guests** at a 4-hour reception — aligning with the **PSAI** recommendation of one restroom station per **50 guests**. For larger celebrations, 4-station trailers handle up to **200 guests**. Events serving alcohol require increased capacity: the **PSAI** guideline rises to one unit per **40 guests** when bar service is included, as alcohol consumption increases restroom usage by approximately **25 percent**.\n\n## Regulatory Requirements\n\nMost Canadian wedding venues without permanent washroom facilities — farms across Ontario, estates in the Laurentians, vineyards in Niagara and the Okanagan, lakefront properties in Muskoka and the Maritimes — require portable sanitation as part of municipal event permit requirements. Toronto's Special Events Office, Vancouver's event permits division, and Montreal's Bureau des Festivals all review sanitation plans during the permit application process. Failure to provide adequate facilities can result in permit denial or revocation.\n\n## Recommended Unit Types\n\nBeyond luxury trailers, wedding and event portable sanitation packages typically include one accessible unit per 20 standard units (required under **AODA**, ACA, and provincial legislation), portable hand wash stations near food service areas (required by provincial health regulations), and attendant service for multi-hour receptions where a dedicated staff member maintains cleanliness and restocks supplies throughout the event.\n\nPeak wedding season runs May through October across Canada, with booking lead times of 3 to 6 months for luxury trailer availability. June and September weekends are the most competitive. Pricing for a 2-station luxury trailer ranges from **$1,200** to **$1,800** for a weekend rental including delivery, setup, generator, freshwater, and one waste service. Standard event unit packages for community celebrations, reunions, and outdoor parties start at **$150** per unit for weekend delivery and pickup.",
+        "image": "/images/industries/weddings-events.jpg",
+        "index": 1,
+        "locale": "en"
+      },
+      {
+        "name": "Festivals & Concerts",
+        "slug": "festivals-concerts",
+        "description": "Canada's vibrant festival scene — from Osheaga in Montreal and the Calgary Stampede to the Ottawa Bluesfest and Vancouver Folk Festival — requires large-scale portable sanitation deployments that demand careful planning, rapid logistics, and round-the-clock servicing. A single-day festival drawing **10,000 attendees** typically needs 50 to 100 or more portable toilets, serviced twice daily during the event. Multi-day festivals such as the Calgary Stampede (**10 days**, 1.2 million visitors) require hundreds of units with overnight pump-out rotations.\n\n## Why This Industry Needs Portable Sanitation\n\nMunicipal event permits mandate minimum toilet-to-attendee ratios, and health inspectors conduct on-site compliance checks during events. The **PSAI**'s guidelines recommend one unit per **50 attendees** for events of **4 hours** without alcohol, increasing to one per 40 when alcohol is served and one per 35 for all-day events exceeding **8 hours**. Accessible units must be deployed at a ratio of approximately one accessible unit per 20 standard units — a requirement enforced through **AODA** in Ontario and equivalent provincial legislation elsewhere.\n\n## Regulatory Requirements\n\nFestival deployment requires strategic placement planning well in advance. Units should be distributed across the event footprint rather than clustered in one area — typically positioned near stage areas, food vendor zones, entrance/exit points, and VIP sections. Units must be placed downwind of food preparation areas per provincial health regulations and on level ground accessible to vacuum truck servicing vehicles. Dedicated servicing crews for large festivals operate on 12-hour rotations, with overnight pump-out schedules ensuring all units are clean and fully stocked by opening time each morning.\n\n## Recommended Unit Types\n\nHand wash stations must be co-located with portable toilet clusters and positioned adjacent to food vendor areas per Ontario's Health Protection and Promotion Act, BC's Food Safety Act, and Quebec's MAPAQ regulations. For festivals with beer and wine gardens, additional units and hand wash stations are required within the licensed service area.\n\nCanada Day celebrations across the country, provincial exhibition fairs in every province, music festivals from Halifax Pop Explosion to Victoria's Rifflandia, food festivals, cultural celebrations, and beer/wine festivals all generate seasonal demand peaks from May through September. Booking lead times of 3 to 6 months are recommended for large festivals, with established events securing contracts 12 months in advance. Pricing for festival-scale deployments is typically negotiated as a package based on unit count, servicing frequency, duration, and logistical complexity.",
+        "image": "/images/industries/festivals-concerts.jpg",
+        "index": 2,
+        "locale": "en"
+      },
+      {
+        "name": "Film & TV Production",
+        "slug": "film-tv-production",
+        "description": "Film and television productions shooting on location across Canada — from Toronto's studio district and Vancouver's Hollywood North to Montreal's booming VFX industry — require portable sanitation as a core component of their base camp infrastructure. Unlike construction or event deployments, film production portable sanitation must meet specific union requirements and differentiate between crew-level and talent-level facilities.\n\n## Why This Industry Needs Portable Sanitation\n\nIATSE (International Alliance of Theatrical Stage Employees) collective agreements, which govern the majority of professional film and television production in Canada, specify minimum sanitation requirements for crew facilities. These agreements typically require deluxe flushable units or luxury trailers rather than standard chemical portable toilets. The rationale is both practical — shooting days run 12 to **14 hours**, making comfortable facilities important for crew welfare — and contractual, with specific provisions for hygiene standards at base camp locations.\n\n## Regulatory Requirements\n\nThe typical film production base camp configuration includes two to four deluxe flushable units for general crew use (camera, grip, electric, art department, production assistants), one luxury restroom trailer designated for above-the-line talent (actors, director, producers, showrunner), one wheelchair accessible unit meeting **AODA** and ACA requirements, and one to two portable hand wash stations positioned near craft services and catering areas. For large-scale feature film productions with 150-plus crew, unit counts increase proportionally.\n\n## Recommended Unit Types\n\nProductions shooting in remote locations — wilderness scenes in northern Ontario, rural period pieces in the Maritimes, mountain locations in BC's interior, northern resource industry settings in Alberta — need self-contained units with onboard freshwater tanks since municipal water hookups are unavailable. Delivery logistics for remote shoots may require advance staging at nearby towns with final delivery by off-road capable vehicles.\n\nProvincial film commissions in Ontario (Ontario Creates), BC (Creative BC), and Quebec (SODEC) include portable sanitation logistics in their production support resources. Toronto Film Office, Vancouver Film Commission, and Montreal Film Bureau can assist with permit coordination for base camp locations including portable toilet placement approvals on public land.\n\nLong-running television series on multi-month shoots require monthly rental contracts with **weekly servicing**. Feature films with 6 to 12-week shooting schedules typically negotiate flat-rate production packages that include all unit types, delivery, servicing, and pickup. Pricing is project-dependent, but a typical independent film base camp package runs **$2,000** to **$5,000** per month, while major studio productions with larger base camps can exceed **$10,000** monthly.",
+        "image": "/images/industries/film-tv-production.jpg",
+        "index": 3,
+        "locale": "en"
+      },
+      {
+        "name": "Municipal & Government",
+        "slug": "municipal-government",
+        "description": "Canadian municipalities and government agencies procure portable sanitation services for public parks, recreation trails, disaster relief operations, election polling stations, and civic events. Municipal procurement follows competitive RFP (Request for Proposal) processes governed by provincial procurement acts and CETA (Comprehensive Economic and Trade Agreement) thresholds that require open procurement for contracts exceeding approximately **$350,000** CAD.\n\n## Why This Industry Needs Portable Sanitation\n\nParks Canada deploys portable toilets at trailheads, campgrounds, day-use areas, and visitor centres across the national park system — from Banff and Jasper in the Rockies to Cape Breton Highlands in Nova Scotia and Gros Morne in Newfoundland. Provincial parks agencies in every province maintain **seasonal contracts** for portable sanitation at recreation sites, with units deployed from May through October in most regions and year-round at high-traffic locations.\n\n## Regulatory Requirements\n\nEmergency management represents a critical government application. Natural disasters across Canada — wildfires in BC and Alberta, flooding along the Red River in Manitoba and the St. Lawrence in Quebec, ice storms in Ontario and the Maritimes, and extreme weather events in the Territories — create urgent demand for rapid-deployment portable sanitation at evacuation centres, relief camps, temporary housing sites, and emergency operations centres. Emergency Management BC, Alberta Emergency Management Agency, Ontario's Office of the Fire Marshal and Emergency Management, and Quebec's Ministère de la Sécurité publique all maintain pre-positioned contracts with portable sanitation providers guaranteeing deployment within 24 to **48 hours** of activation.\n\n## Recommended Unit Types\n\nElection periods generate predictable demand for portable toilets at outdoor polling stations, campaign events, and vote-counting facilities. Municipal elections, provincial general elections, and federal elections all require temporary sanitation at locations that lack permanent washroom facilities.\n\nThe federal government's Public Services and Procurement Canada (PSPC) maintains standing offers for portable sanitation services available to all federal departments and agencies. Municipal contracts typically run one to three years with renewal options, and require WSIB or provincial WCB certification, minimum **$5** million commercial general liability insurance, licensed waste hauler certification from the applicable province, and demonstrated compliance with environmental waste disposal regulations. Response time guarantees — typically 4 to **24 hours** for emergency deployment and 24 to **48 hours** for standard requests — are standard contract provisions.",
+        "image": "/images/industries/municipal-government.jpg",
+        "index": 4,
+        "locale": "en"
+      },
+      {
+        "name": "Sports & Recreation",
+        "slug": "sports-recreation",
+        "description": "Outdoor sports facilities, recreational leagues, and athletic events across Canada require reliable portable sanitation — from **Little League** baseball diamonds and community soccer fields to **marathon routes** and **triathlon transitions**. The demand is both seasonal (spring through fall for most regions) and event-driven, with major athletic competitions creating concentrated high-traffic usage periods.\n\n## Why This Industry Needs Portable Sanitation\n\nMarathon and running events require units positioned at regular intervals along the course. The standard calculation is one portable toilet per 75 runners at the start area to handle pre-race demand, plus units positioned every 3 to 5 kilometres along the route. Large Canadian running events — including the Scotiabank Toronto Waterfront Marathon (30,000 runners), the BMO Vancouver Marathon (15,000 runners), and the Marathon de Montréal — deploy 200 to **500 units** across start zones, course checkpoints, and finish areas. Triathlon events add complexity with separate swim, bike, and run transition zones each requiring sanitation access.\n\n## Regulatory Requirements\n\nCommunity sports leagues represent steady seasonal demand. Municipal parks departments across Canada maintain seasonal portable toilet contracts for public sports fields used by soccer, baseball, softball, cricket, and rugby leagues. Typical deployment is one to two units per field complex, serviced weekly from April through October. Many recreation departments bundle portable sanitation into their annual facility maintenance contracts, issuing multi-year RFPs that cover all municipal outdoor recreation sites.\n\n## Recommended Unit Types\n\nGolf tournaments, from local club championships to PGA Tour Canada events, require portable toilets positioned at intervals along the course — typically at every third or fourth hole and at the clubhouse overflow area. Ski competitions, including FIS World Cup events at resorts in BC and Quebec, deploy heated portable toilets at start houses, finish areas, and spectator zones. Outdoor curling bonspiels, rowing regattas on the Welland Canal and Halifax Harbour, and cycling events along dedicated routes all generate temporary sanitation demand.\n\nSports venue portable toilets must withstand concentrated high-traffic usage during compressed time periods. Halftime at a 5,000-person outdoor soccer match generates a surge that standard servicing schedules cannot anticipate — event-specific units with enhanced pre-event cleaning and mid-event checks are recommended for large athletic competitions. We offer sports event packages with units strategically pre-positioned, mid-event cleaning crews, and post-event breakdown.",
+        "image": "/images/industries/sports-recreation.jpg",
+        "index": 5,
+        "locale": "en"
+      },
+      {
+        "name": "Agriculture & Rural Sites",
+        "slug": "agriculture-rural",
+        "description": "Agricultural operations across Canada's farming regions — from grain harvest in Saskatchewan to fruit picking in BC's Okanagan Valley and maple syrup production in Quebec — require portable sanitation for seasonal workers and farm visitors. Regulatory requirements, worker welfare obligations, and agritourism visitor expectations all drive demand for portable toilets in rural settings where permanent washroom infrastructure is impractical or unavailable.\n\n## Why This Industry Needs Portable Sanitation\n\nUnder federal and provincial agricultural worker protection acts, employers must provide sanitation facilities for all workers including the approximately 60,000 temporary foreign workers who arrive annually under the Seasonal Agricultural Worker Program (SAWP) and the Temporary Foreign Worker Program (TFWP). Employment and Social Development Canada (ESDC) housing inspections for SAWP-approved farm worker accommodation specifically verify portable toilet availability, cleanliness, and service frequency as a condition of program participation. Farms found non-compliant risk loss of their Labour Market Impact Assessment (LMIA) approval and program access.\n\n## Regulatory Requirements\n\nFarmgate retail operations, u-pick berry farms, corn mazes, pumpkin patches, and agritourism venues need portable toilets to serve customers in areas without permanent washroom infrastructure. BC's Okanagan wine country, Ontario's Prince Edward County, Quebec's Laurentian sugar shacks, PEI's potato operations, and Nova Scotia's Annapolis Valley orchards all deploy portable toilets during peak visitor seasons. The Abbotsford Berry Festival, Niagara's Wine and Grape Festival, and countless fall harvest events across the Prairies all require event-level portable sanitation.\n\n## Recommended Unit Types\n\nRemote rural locations present delivery and servicing challenges unique to agricultural deployments. Many providers charge distance premiums beyond 50 kilometres from their service depot — typically **$2** to **$4** per kilometre for delivery — and may limit servicing frequency to bi-weekly rather than weekly for locations beyond 100 kilometres. Satellite depots in agricultural regions help reduce these costs: providers with depots in Abbotsford, Kelowna, Niagara-on-the-Lake, and similar agricultural hubs can service surrounding farm areas more efficiently.\n\nLarge-scale agricultural operations — feedlots in Alberta, grain elevator construction in Saskatchewan, greenhouse complexes in Leamington Ontario — require multiple units positioned across expansive properties where workers may be spread over hundreds of acres. Monthly rental ranges from **$125** to **$250** per unit depending on location, with rural delivery surcharges of **$50** to **$200** depending on distance from the nearest service depot.",
+        "image": "/images/industries/agriculture-rural.jpg",
+        "index": 6,
+        "locale": "en"
+      },
+      {
+        "name": "Disaster Relief & Emergency Response",
+        "slug": "disaster-emergency",
+        "description": "Natural disasters and emergencies across Canada — wildfires in BC and Alberta, flooding in Manitoba and Quebec, ice storms in Ontario and the Maritimes, and Arctic weather events in the Territories — create urgent demand for portable sanitation at evacuation centres, relief camps, temporary housing sites, and emergency operations centres. The speed and reliability of portable sanitation deployment during emergencies directly affects the health, dignity, and morale of displaced populations and emergency responders.\n\n## Why This Industry Needs Portable Sanitation\n\nEmergency Management BC, Alberta Emergency Management Agency, Ontario's Office of the Fire Marshal and Emergency Management, Quebec's Ministère de la Sécurité publique, and their counterparts in other provinces maintain pre-positioned standing offer agreements with portable sanitation providers. These contracts guarantee deployment within **24 hours** of activation — and in some cases within **12 hours** for high-priority evacuations. Standing offer terms specify unit types (standard, accessible, heated), servicing frequency (daily for active evacuation centres), and geographic coverage zones.\n\n## Regulatory Requirements\n\nThe Canadian Red Cross includes portable sanitation in their disaster response logistics frameworks, coordinating with provincial emergency management agencies and local portable sanitation providers. During the 2023 BC wildfire season, which displaced over 30,000 residents, emergency portable sanitation deployments exceeded **500 units** across multiple evacuation centres in the Okanagan and Shuswap regions. The 2024 Calgary-area flooding triggered similar rapid deployments across southern Alberta evacuation sites.\n\n## Recommended Unit Types\n\nDisaster deployments have unique requirements compared to construction or event applications. Units must be delivered and operational within hours, not days. Servicing frequency must be daily or twice-daily due to high per-unit usage at crowded evacuation centres. Accessible units are critical — displaced populations include elderly residents, people with disabilities, and individuals with medical conditions requiring barrier-free facilities. Heated units are essential for winter evacuations across most Canadian provinces.\n\nPost-disaster cleanup operations also require portable sanitation. Flood damage remediation crews, wildfire cleanup teams, and ice storm restoration workers need on-site facilities during multi-week recovery operations. Utility restoration crews from power companies and telecommunications providers similarly require portable sanitation at staging areas and work zones.\n\nEmergency portable sanitation contracts typically include rapid-response pricing premiums of 25 to **50 percent** above standard rates, reflecting the logistics of immediate deployment, extended servicing hours, and the mobilization of reserve inventory. Government agencies fund emergency sanitation through provincial disaster financial assistance programs and the federal Disaster Financial Assistance Arrangements (DFAA) program, which reimburses provincial governments for eligible disaster response costs exceeding per-capita thresholds.",
+        "image": "/images/industries/disaster-emergency.jpg",
+        "index": 7,
+        "locale": "en"
+      }
+    ]
+  }
+]

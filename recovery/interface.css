@@ -1,0 +1,45 @@
+/* Effects rendered by the original client. Utility classes come from the archived CSS. */
+header.scrolled {
+  background: #fff;
+  border-color: #f3f4f6;
+  box-shadow: 0 10px 15px -3px #0000000d, 0 4px 6px -4px #0000000d;
+  backdrop-filter: none;
+}
+header.scrolled nav a[href^="tel"] { color: #6b7280 }
+header.scrolled nav :is(button, .flex-1 a:not([role="menu"] a)) { color: #374151 }
+header.scrolled nav .border-2 { color: #1b5e20; border-color: #1b5e204d }
+header.scrolled nav :is(a[href^="tel"], .flex-1 a, button):hover { color: #1b5e20 }
+header.scrolled nav :is(.border-2, .flex-1 > a, .dropdown > div:first-child):hover { background: #1b5e200d }
+header.scrolled nav .group span:first-child { color: #1b5e20 }
+header.scrolled nav .group:hover span:first-child { color: #2e7d32 }
+#mobile-menu { max-height: calc(100dvh - 65px); overflow-y: auto }
+.faq-answer { overflow: hidden }
+button[aria-controls^="answer-"] > :last-child { transition: transform 300ms }
+button[aria-controls^="answer-"][aria-expanded="true"] > :last-child { transform: rotate(180deg) }
+#calculator, #main, form input, form textarea { scroll-margin-top: 85px }
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-in, .animate-fade-in-up { animation-duration: 1ms; animation-delay: 0s !important }
+}
+
+/* The original fixed header clips the quote link on intermediate widths.
+   Fold the existing phone line first, then use its own mobile navigation. */
+@media (min-width: 64rem) and (max-width: 78.5rem) {
+  header.fixed nav a[href^="tel"] { display: none }
+}
+@media (min-width: 64rem) and (max-width: 86.5rem) {
+  :lang(fr) header.fixed nav a[href^="tel"] { display: none }
+}
+@media (min-width: 64rem) and (max-width: 67rem) {
+  header.fixed nav > div > :is(:nth-child(2), :nth-child(3)) { display: none }
+  header.fixed nav > div > button, header.fixed #mobile-menu { display: block }
+  header.fixed #mobile-menu { max-height: calc(100dvh - 81px) }
+}
+@media (min-width: 64rem) and (max-width: 75rem) {
+  :lang(fr) header.fixed nav > div > :is(:nth-child(2), :nth-child(3)) { display: none }
+  :lang(fr) header.fixed nav > div > button, :lang(fr) header.fixed #mobile-menu { display: block }
+  :lang(fr) header.fixed #mobile-menu { max-height: calc(100dvh - 81px) }
+}
+@media (max-width: 24rem) {
+  article a[rel~="nofollow"] { overflow-wrap: anywhere; min-width: 0 }
+}
+p.mt-2.text-4xl { overflow-wrap: anywhere }

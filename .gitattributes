@@ -1,0 +1,7 @@
+* -text
+site/** -diff
+archive/** -diff
+*.jpg binary
+*.png binary
+*.webp binary
+*.gz binary

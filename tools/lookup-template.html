@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en-CA">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Porta-Potty.ca | Preservation catalogue</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#123822;--line:#d4dce1;--blue:#16632a;--muted:#4d6171}
+body{margin:0;font:16px/1.5 system-ui,sans-serif;color:var(--ink);background:#f5f7f9}
+header{background:var(--ink);color:#fff;border-top:5px solid #ffd047}
+.wrap{max-width:1180px;padding:1.45rem 3.5%;margin:auto}
+h1{font:700 clamp(1.55rem,4.5vw,2.45rem)/1.2 Georgia,serif;margin:0}
+header p{margin:.5rem 0 0;color:#d8e5ed}
+h1 span{color:#ffd047}
+a{color:var(--blue);text-underline-offset:3px}
+header a{color:inherit}
+label{display:grid;gap:.35rem;font-weight:650;font-size:.9rem}
+.grid{display:grid;gap:.8rem;grid-template-columns:3fr 1.3fr 1.1fr 1.25fr;margin-bottom:.9rem}
+input,button,select{font:inherit;padding:.65rem .75rem;min-height:44px;border-radius:5px;border:1px solid #a0b0bf;background:white;color:inherit;min-width:0;max-width:100%}
+button{cursor:pointer;font-weight:600}
+button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+button:disabled{cursor:default;opacity:.45}
+nav,.paging,.resultfoot{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap}
+nav{margin-bottom:1rem}
+nav button:last-child{margin-left:auto}
+.paging{margin:1.1rem 0 .8rem}
+.paging span:first-child{margin-right:auto;font-size:.95rem;font-weight:650}
+article{background:white;border:1px solid var(--line);padding:1rem 1.25rem;overflow-wrap:anywhere;border-radius:6px;margin-bottom:.75rem}
+h2{font-size:1.13rem;line-height:1.35;margin:.22rem 0}
+p{margin:.45rem 0}
+.extra{font-size:.87rem;color:var(--muted)}
+.path{font: .9rem ui-monospace,monospace;color:var(--blue)}
+.resultfoot{font-size:.9rem;margin-top:.8rem}
+.resultfoot a{margin-right:.5rem}
+details{margin-top:.8rem;border-top:1px solid var(--line);padding-top:.55rem}
+summary{cursor:pointer;font-weight:600;font-size:.95rem}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;max-width:82ch}
+footer{font-size:.9rem;color:var(--muted)}
+[hidden]{display:none}
+@media(max-width:920px){.grid{grid-template-columns:1fr 1fr}.grid>*{min-width:0}}
+@media(max-width:520px){.grid{grid-template-columns:1fr 1fr}.grid label:first-child,.grid label:last-child{grid-column:1/-1}.wrap{padding-block:1rem}header p{font-size:.92rem}article{padding:.8rem}nav{gap:.35rem}nav button{font-size:.9rem}.paging span:first-child{width:100%}}
+</style>
+<header><div class="wrap">
+<h1>Porta-Potty<span>.</span>ca &nbsp; / &nbsp; Preservation catalogue</h1>
+<p>Search the saved English and French pages and HTTP responses. Page links use the <a href="RESTORE.md">local preview</a> on port 8796.</p>
+</div></header>
+<main class="wrap">
+<nav aria-label="Search collections">
+<button id="pageMode" aria-pressed="true">Pages</button><button id="queryMode" aria-pressed="false">Query variants</button><button id="assetMode" aria-pressed="false">Resources</button><button id="clear">Reset</button>
+</nav>
+<div class="grid">
+<label>Search<input id="search" type="search" placeholder="Try Toronto, toilettes, trailer…" autocomplete="off"></label>
+<label><span id="kindLabel">Page type</span><select id="kind"></select></label>
+<label><span id="languageLabel">Language</span><select id="language"></select></label>
+<label><span id="stateLabel">Visibility</span><select id="state"></select></label>
+</div>
+<div class="paging"><span id="count" role="status"></span><button id="prev">Previous</button><button id="next">Next</button></div>
+<section id="results" aria-label="Matches"></section>
+<footer>
+<p>The main copy omits shared navigation. The supplementary text includes dynamic text and structured answers. Search ignores accents and case. Resource matches include host, URL, file type, status and archive path. Open originals only in a network-isolated environment.</p>
+<p><a href="pages.csv">Page inventory</a> · <a href="SEO-AEO.md">Search audit</a> · <a href="../archive/content/README.md">Content guide</a> · <a href="language-pairs.csv">Language pairs</a> · <a href="migration.csv">Migration plan</a></p>
+</footer>
+</main>
+<script>
+'use strict'
+const [allPages,files]=/*INVENTORY*/
+const pages=allPages.filter(r=>!r[0].includes('?')),queries=allPages.filter(r=>r[0].includes('?'))
+const q=id=>document.getElementById(id)
+const fold=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
+const preview='http://127.0.0.1:8796'
+let mode='pages',offset=0,found=[],delay
+const step=24
+const el=(tag,str,cls)=>{const n=document.createElement(tag); n.textContent=str; if(cls)n.className=cls; return n}
+function anchor(label,url){
+ const a=el('a',label);a.href=url;return a
+}
+function options(id,all,choices){
+ q(id).replaceChildren(new Option(all,''))
+ for(const s of choices)q(id).add(new Option(s,s))
+}
+function unique(set){return [...new Set(set)].sort()}
+for(const row of allPages)row.text=fold([row[0],row[1],row[3],row[10],row[11],row[12]].join(' '))
+for(const row of files){row.host=new URL(row[0]).hostname;row.text=fold(row.join(' '))}
+function change(collection){
+ mode=collection;const p=mode!=='resources'
+ q('pageMode').setAttribute('aria-pressed',String(mode==='pages'))
+ q('queryMode').setAttribute('aria-pressed',String(mode==='variants'))
+ q('assetMode').setAttribute('aria-pressed',String(!p))
+ q('kindLabel').textContent=p?'Page type':'Media type'
+ q('languageLabel').textContent=p?'Language':'Host'
+ q('stateLabel').textContent=p?'Visibility':'HTTP status'
+ options('kind','All types',unique((mode==='variants'?queries:p?pages:files).map(r=>r[p?3:2]).filter(Boolean)))
+ options('language',p?'Both languages':'All hosts',p?['en','fr']:unique(files.map(r=>r.host)))
+ options('state','All',p?['In sitemap','Outside sitemap','Noindex','Unreachable']:unique(files.map(r=>String(r[1]))))
+ search()
+}
+function search(){
+ offset=0
+ const words=fold(q('search').value).trim().split(/\s+/).filter(Boolean)
+ const kind=q('kind').value,lang=q('language').value,state=q('state').value
+ const p=mode!=='resources'
+ found=(mode==='variants'?queries:p?pages:files).filter(r=>{
+   if(kind&&r[p?3:2]!==kind)return false
+   if(lang&&(p?r[2]:r.host)!==lang)return false
+   if(state&&!(p?{'In sitemap':r[4],'Outside sitemap':!r[4],Noindex:r[5],Unreachable:r[6]===''}[state]:state===String(r[1])))return false
+   return words.every(w=>r.text.includes(w))
+ })
+ render()
+}
+function render(){
+ const results=q('results')
+ results.replaceChildren()
+ q('count').textContent=found.length?(offset+1)+'–'+Math.min(offset+step,found.length)+' of '+found.length.toLocaleString('en-CA')+' '+mode:'No matches'
+ q('prev').disabled=!offset
+ q('next').disabled=offset+step>=found.length
+ for(const row of found.slice(offset,offset+step)){
+  const card=document.createElement('article')
+  if(mode!=='resources'){
+   const [path,title,lang,kind,listed,hidden,depth,other,file,index,description,copy,supplement]=row
+   const tags=[lang.toUpperCase(),kind,listed?'In sitemap':'Outside sitemap',hidden?'Noindex':'',depth===''?'Unreachable via anchors':depth+' clicks from a home'].filter(Boolean)
+   card.append(el('div',tags.join('   ·   '),'extra'),el('h2',title),el('div',path,'path'),el('p',description))
+   const foot=el('div','','resultfoot')
+   foot.append(anchor('Open preview',preview+path))
+   if(other)foot.append(anchor('Other language',preview+other))
+   foot.append(anchor('JSON · entry '+index,'../archive/content/'+file))
+   card.append(foot)
+   const d=el('details','')
+   d.append(el('summary','Read saved text'),el('pre',copy))
+   if(supplement)d.append(el('h3','Additional text and answers'),el('pre',supplement))
+   card.append(d)
+  }else{
+   const [url,status,mime,path,size,category]=row
+   card.append(el('div','HTTP '+status+'   ·   '+category+'   ·   '+(mime||'No media type')+'   ·   '+size.toLocaleString('en-CA')+' bytes','extra'),el('h2',url),el('div',path,'path'))
+  }
+  results.append(card)
+ }
+}
+q('pageMode').onclick=()=>change('pages')
+q('queryMode').onclick=()=>change('variants')
+q('assetMode').onclick=()=>change('resources')
+q('clear').onclick=()=>{q('search').value='';change(mode)}
+q('next').onclick=()=>{offset+=step;render()}
+q('prev').onclick=()=>{offset=Math.max(0,offset-step);render()}
+q('search').oninput=()=>{clearTimeout(delay);delay=setTimeout(search,100)}
+for(const id of ['kind','language','state'])q(id).onchange=search
+change('pages')
+</script>
+</html>

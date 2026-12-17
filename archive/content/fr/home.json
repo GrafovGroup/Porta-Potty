@@ -1,0 +1,1060 @@
+[
+  {
+    "path": "/fr",
+    "url": "https://porta-potty.ca/fr",
+    "language": "fr",
+    "type": "home",
+    "source": "site/fr/index.html",
+    "seo": {
+      "title": "Location de Toilettes Portatives & Chimiques au Canada",
+      "htmlLang": "fr-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Location de toilettes portatives et toilettes chimiques pour la construction, les événements et les mariages partout au Canada."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "ucfL5NP9OVjhSjiaTIrWViuswoA_Hv-AgXG5sOr3Pjk"
+        },
+        {
+          "property": "og:title",
+          "content": "Location de Toilettes Portatives & Chimiques au Canada"
+        },
+        {
+          "property": "og:description",
+          "content": "Location de toilettes portatives et toilettes chimiques pour la construction, les événements et les mariages partout au Canada."
+        },
+        {
+          "property": "og:url",
+          "content": "https://porta-potty.ca/fr"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Porta-Potty.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "fr_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://porta-potty.ca/images/hero.jpg"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Location de Toilettes Portatives & Chimiques au Canada"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Location de Toilettes Portatives & Chimiques au Canada"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Location de toilettes portatives et toilettes chimiques pour la construction, les événements et les mariages partout au Canada."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://porta-potty.ca/images/hero.jpg"
+        }
+      ],
+      "canonical": "https://porta-potty.ca/fr",
+      "alternates": {
+        "en-CA": "https://porta-potty.ca",
+        "fr-CA": "https://porta-potty.ca/fr",
+        "x-default": "https://porta-potty.ca"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Location de Toilettes Portatives Partout au Canada"
+        },
+        {
+          "level": 3,
+          "text": "Pourquoi Porta-Potty.ca?"
+        },
+        {
+          "level": 2,
+          "text": "Location de Toilettes Chimiques, Toilettes Portatives et Remorques Sanitaires — Partout au Canada"
+        },
+        {
+          "level": 2,
+          "text": "Unités de Toilettes Portatives pour Chaque Besoin"
+        },
+        {
+          "level": 3,
+          "text": "Toilette Portative Standard"
+        },
+        {
+          "level": 3,
+          "text": "Unité de Luxe à Chasse d'Eau"
+        },
+        {
+          "level": 3,
+          "text": "Unité Accessible en Fauteuil Roulant"
+        },
+        {
+          "level": 3,
+          "text": "Remorque de Toilettes de Luxe"
+        },
+        {
+          "level": 3,
+          "text": "Toilette Portative de Chantier"
+        },
+        {
+          "level": 3,
+          "text": "Toilette Portative Chauffée d'Hiver"
+        },
+        {
+          "level": 2,
+          "text": "Comment Ça Fonctionne"
+        },
+        {
+          "level": 3,
+          "text": "Décrivez Vos Besoins"
+        },
+        {
+          "level": 3,
+          "text": "Comparez les Options"
+        },
+        {
+          "level": 3,
+          "text": "Réservez et Livraison"
+        },
+        {
+          "level": 3,
+          "text": "Nous Gérons l'Entretien"
+        },
+        {
+          "level": 2,
+          "text": "Solutions Adaptées à Chaque Secteur"
+        },
+        {
+          "level": 3,
+          "text": "Construction"
+        },
+        {
+          "level": 3,
+          "text": "Mariages et Événements Spéciaux"
+        },
+        {
+          "level": 3,
+          "text": "Festivals et Concerts"
+        },
+        {
+          "level": 3,
+          "text": "Production Cinématographique et Télévisuelle"
+        },
+        {
+          "level": 3,
+          "text": "Municipal et Gouvernemental"
+        },
+        {
+          "level": 3,
+          "text": "Sports et Loisirs"
+        },
+        {
+          "level": 3,
+          "text": "Agriculture et Sites Ruraux"
+        },
+        {
+          "level": 3,
+          "text": "Secours en Cas de Catastrophe et Intervention d'Urgence"
+        },
+        {
+          "level": 2,
+          "text": "Le Marché Sanitaire de Confiance au Canada"
+        },
+        {
+          "level": 3,
+          "text": "Livraison le Jour Même"
+        },
+        {
+          "level": 3,
+          "text": "Entièrement Conforme"
+        },
+        {
+          "level": 3,
+          "text": "Tarification Transparente"
+        },
+        {
+          "level": 3,
+          "text": "Entretien Hebdomadaire"
+        },
+        {
+          "level": 3,
+          "text": "Écologique"
+        },
+        {
+          "level": 3,
+          "text": "Support Dédié"
+        },
+        {
+          "level": 2,
+          "text": "Calculateur de Coût de Location"
+        },
+        {
+          "level": 2,
+          "text": "Ce Que Disent Nos Clients"
+        },
+        {
+          "level": 2,
+          "text": "Desservant 49 Villes Canadiennes"
+        },
+        {
+          "level": 3,
+          "text": "Toronto"
+        },
+        {
+          "level": 3,
+          "text": "Ottawa"
+        },
+        {
+          "level": 3,
+          "text": "Mississauga"
+        },
+        {
+          "level": 3,
+          "text": "Brampton"
+        },
+        {
+          "level": 3,
+          "text": "Hamilton"
+        },
+        {
+          "level": 3,
+          "text": "London"
+        },
+        {
+          "level": 3,
+          "text": "Kitchener"
+        },
+        {
+          "level": 3,
+          "text": "Windsor"
+        },
+        {
+          "level": 2,
+          "text": "Obtenez Votre Soumission en Quelques Minutes"
+        },
+        {
+          "level": 2,
+          "text": "Questions Fréquemment Posées"
+        },
+        {
+          "level": 3,
+          "text": "Combien coûte la location d'une toilette portative au Canada?"
+        },
+        {
+          "level": 3,
+          "text": "Combien de toilettes portatives ai-je besoin pour mon événement?"
+        },
+        {
+          "level": 3,
+          "text": "À quelle fréquence les toilettes portatives sont-elles entretenues?"
+        },
+        {
+          "level": 3,
+          "text": "Des toilettes portatives chauffées sont-elles disponibles pour l'hiver au Canada?"
+        },
+        {
+          "level": 3,
+          "text": "Quelles réglementations régissent les toilettes portatives sur les chantiers au Canada?"
+        },
+        {
+          "level": 4,
+          "text": "Types d'Unités"
+        },
+        {
+          "level": 4,
+          "text": "Zones de Service"
+        },
+        {
+          "level": 4,
+          "text": "Entreprise"
+        },
+        {
+          "level": 4,
+          "text": "Recherches populaires"
+        }
+      ],
+      "structuredData": []
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "ac31f1ea32ea86fd",
+      "footer": "a8f1acd87a11635d",
+      "skip": "3c3904c8b75ba635"
+    },
+    "switch": "/",
+    "copy": "Desservant 49 villes d'un océan à l'autre\n# Location de Toilettes Portatives Partout au Canada\nLocation de toilettes portatives, de toilettes chimiques et de remorques sanitaires de luxe — livraison le jour même pour chantiers, événements, mariages et festivals près de chez vous.\nObtenir Votre Soumission Gratuite Parcourir Nos Unités\nLivraison le Jour Même\nEntretien Hebdomadaire Inclus\nCouverture d'un Océan à l'Autre\n### Pourquoi Porta-Potty.ca?\nLivraison le Jour Même\nDans la plupart des villes\nEntièrement Conforme\nNormes SST et CSA\nÀ partir de 125$/mois\nPrix tout inclus\nLa confiance des équipes de construction, planificateurs d'événements et municipalités au Canada\n0\nVilles Desservies\n0\nTypes d'Unités\n0h\nLivraison Rapide\n0%\nTaux de Satisfaction\n## Location de Toilettes Chimiques, Toilettes Portatives et Remorques Sanitaires — Partout au Canada\nPorta-Potty.ca est le service national de location de toilette chimique au Canada. De la location de toilette portative le jour même pour un mariage en arrière-cour à la location de toilette de chantier pour un camp de construction de 200 travailleurs, nous livrons la gamme complète — unités standard, de luxe avec chasse, accessibles, chauffées, remorques sanitaires de luxe et stations lave-mains — dans 49 villes canadiennes dans les 10 provinces, dont Montréal, Québec, Gatineau et Sherbrooke.\nQue vous l’appeliez toilette chimique, toilette portative, ou cabinet sanitaire portable, vous obtenez la même chose chez nous : prix transparents, entretien hebdomadaire inclus, réservation bilingue FR/EN et livraison le jour même dans les grands marchés. Aucun frais caché, aucune vente additionnelle.\nNotre Flotte\n## Unités de Toilettes Portatives pour Chaque Besoin\nDes unités standard de chantier aux remorques de luxe — nous avons la solution pour votre projet.\n$125-$200/month\nVoir Détails\n### Toilette Portative Standard\nLa toilette portative standard est l'unité sanitaire portable la plus déployée au Canada — l'enceinte verticale en polyé...\n$125-$200/month Soumission\n$250-$450/month\nVoir Détails\n### Unité de Luxe à Chasse d'Eau\nLa toilette portative de luxe à chasse d'eau représente une amélioration significative par rapport aux unités chimiques ...\n$250-$450/month Soumission\n$200-$350/month\nVoir Détails\n### Unité Accessible en Fauteuil Roulant\nLes toilettes portatives accessibles en fauteuil roulant sont des unités spacieuses et sans obstacle conçues pour accuei...\n$200-$350/month Soumission\n$800-$3,000+/event\nVoir Détails\n### Remorque de Toilettes de Luxe\nLes remorques de toilettes de luxe sont le niveau premium de l'assainissement portable — des installations sanitaires mo...\n$800-$3,000+/event Soumission\n$150-$250/month\nVoir Détails\n### Toilette Portative de Chantier\nLes toilettes portatives de chantier sont des unités sanitaires robustes conçues pour les conditions exigeantes des site...\n$150-$250/month Soumission\n$300-$500/month\nVoir Détails\n### Toilette Portative Chauffée d'Hiver\nLes toilettes portatives chauffées d'hiver répondent au défi unique de l'assainissement par temps froid au Canada avec d...\n$300-$500/month Soumission\nVoir Tous les Types d'Unités\nProcessus Simple\n## Comment Ça Fonctionne\nObtenir de l'assainissement portable n'a jamais été aussi simple. Quatre étapes simples.\n01\nÉtape 01\n### Décrivez Vos Besoins\nPartagez les détails de votre projet — type d'événement, nombre d'invités, durée et lieu.\n02\nÉtape 02\n### Comparez les Options\nNous vous connectons aux meilleures solutions d'assainissement portable et fournisseurs locaux.\n03\nÉtape 03\n### Réservez et Livraison\nConfirmez votre réservation — livraison le jour même dans la plupart des villes.\n04\nÉtape 04\n### Nous Gérons l'Entretien\nPompage hebdomadaire, nettoyage et réapprovisionnement inclus. Concentrez-vous sur votre projet.\nIndustries Desservies\n## Solutions Adaptées à Chaque Secteur\nDes chantiers de construction et festivals aux mariages et interventions d'urgence — nous offrons de l'assainissement portable spécialisé.\n### Construction\nLes chantiers de construction au Canada — des constructions résidentielles et développements commerciaux aux projets rou...\nEn Savoir Plus\n### Mariages et Événements Spéciaux\nLes mariages et événements spéciaux extérieurs au Canada comptent de plus en plus sur l'assainissement portable premium ...\nEn Savoir Plus\n### Festivals et Concerts\nLa scène festivalière vibrante du Canada — d'Osheaga à Montréal et du Stampede de Calgary au Bluesfest d'Ottawa et au Fo...\nEn Savoir Plus\n### Production Cinématographique et Télévisuelle\nLes productions cinématographiques et télévisuelles tournant en extérieur au Canada — du quartier des studios de Toronto...\nEn Savoir Plus\n### Municipal et Gouvernemental\nLes municipalités et agences gouvernementales canadiennes s'approvisionnent en services sanitaires portables pour les pa...\nEn Savoir Plus\n### Sports et Loisirs\nLes installations sportives extérieures, ligues récréatives et événements athlétiques au Canada nécessitent un assainiss...\nEn Savoir Plus\n### Agriculture et Sites Ruraux\nLes opérations agricoles à travers les régions agricoles du Canada — de la récolte de céréales en Saskatchewan à la cuei...\nEn Savoir Plus\n### Secours en Cas de Catastrophe et Intervention d'Urgence\nLes catastrophes naturelles et urgences au Canada — feux de forêt en C.-B. et en Alberta, inondations au Manitoba et au ...\nEn Savoir Plus\nPourquoi Porta-Potty.ca\n## Le Marché Sanitaire de Confiance au Canada\n### Livraison le Jour Même\nDisponible dans la plupart des grandes villes pour les commandes avant 10 h.\n### Entièrement Conforme\nToutes les unités respectent le Code canadien du travail et les normes provinciales.\n### Tarification Transparente\nÀ partir de 125 $/mois. Livraison, installation et entretien hebdomadaire inclus.\n### Entretien Hebdomadaire\nPompage, nettoyage, désinfection et réapprovisionnement inclus avec chaque location.\n### Écologique\nTraitement chimique biodégradable sécuritaire pour le traitement des eaux usées.\n### Support Dédié\nÉquipe d'experts prête à aider — de la sélection d'unité à la planification.\n## Calculateur de Coût de Location\nEstimation en 30 secondes\nType d'unité\nToilette portative standard\nUnité de luxe avec chasse\nUnité accessible en fauteuil\nUnité chauffée d'hiver\nRemorque sanitaire de luxe\nStation lave-mains\nDurée de location\n1 jour (événement)\nFin de semaine (ven–dim)\n1 semaine\n1 mois\n3 mois+\nNombre d'unités: 1\n1 10 25 50+\nLivraison le jour même (frais d'urgence)\nLieu éloigné (surcharge longue distance)\nTotal estimé\n125 $ – 200 $\nEstimation tout-inclus : livraison, ramassage et entretien hebdomadaire inclus. Prix final selon la ville, les dates et l'accès au site.\nObtenir un Prix Exact\nAvis de Clients\n## Ce Que Disent Nos Clients\nNous avons loué des remorques de luxe pour un mariage extérieur. Les unités étaient impeccables et nos invités ont été véritablement impressionnés.\nS\nSarah M.\nPlanificatrice d'événements · Toronto, ON\nNous avons utilisé Porta-Potty.ca pour trois projets de construction. Entretien hebdomadaire fiable, unités chauffées qui fonctionnent vraiment à -30, et tarifs équitables.\nD\nDave K.\nSurintendant de chantier · Calgary, AB\nCoordonner 80+ unités pour un festival de trois jours n'est pas une mince affaire. L'équipe a géré la logistique parfaitement — entretien 24h/24.\nM\nMichelle L.\nDirectrice de festival · Montreal, QC\nNotre département des parcs compte sur l'assainissement portable d'avril à octobre. Qualité constante, unités accessibles toujours disponibles, et ils gèrent nos exigences de signalisation bilingue sans qu'on ait besoin de le demander.\nJ\nJames T.\nGestionnaire de parcs municipaux · Vancouver, BC\nLes tournages de films nécessitent des remorques conformes aux normes de l'IATSE. Porta-Potty.ca a livré exactement ce que nous avions spécifié — des unités climatisées et bien entretenues durant un tournage hivernal de deux semaines.\nL\nLaura P.\nCoordonnatrice de production · Ottawa, ON\nD'un Océan à l'Autre\n## Desservant 49 Villes Canadiennes\nLivraison le jour même disponible dans les grands marchés. Trouvez la location de toilettes portatives dans votre ville.\n### Toronto\nOntario\n### Ottawa\nOntario\n### Mississauga\nOntario\n### Brampton\nOntario\n### Hamilton\nOntario\n### London\nOntario\n### Kitchener\nOntario\n### Windsor\nOntario\nVoir Toutes les Zones de Service\n## Obtenez Votre Soumission en Quelques Minutes\nDécrivez votre projet et nous vous mettrons en contact avec les meilleurs fournisseurs de votre région. Livraison le jour même disponible.\nDemander une Soumission (855) 54-POTTY (547-6889)\nFAQ\n## Questions Fréquemment Posées\n01\n### Combien coûte la location d'une toilette portative au Canada?\n02\n### Combien de toilettes portatives ai-je besoin pour mon événement?\n03\n### À quelle fréquence les toilettes portatives sont-elles entretenues?\n04\n### Des toilettes portatives chauffées sont-elles disponibles pour l'hiver au Canada?\n05\n### Quelles réglementations régissent les toilettes portatives sur les chantiers au Canada?",
+    "links": [
+      {
+        "href": "/fr/contact",
+        "text": "Obtenir Votre Soumission Gratuite"
+      },
+      {
+        "href": "/fr/produits",
+        "text": "Parcourir Nos Unités"
+      },
+      {
+        "href": "/fr/montreal",
+        "text": "Montréal"
+      },
+      {
+        "href": "/fr/quebec-city",
+        "text": "Québec"
+      },
+      {
+        "href": "/fr/gatineau",
+        "text": "Gatineau"
+      },
+      {
+        "href": "/fr/sherbrooke",
+        "text": "Sherbrooke"
+      },
+      {
+        "href": "/fr/toilette-portative-standard",
+        "text": "$125-$200/monthVoir DétailsToilette Portative StandardLa toilette portative standard est l'unité sanitaire portable la plus déployée au Canada — l'enceinte verticale en polyé...$125-$200/monthSoumission"
+      },
+      {
+        "href": "/fr/unite-luxe-chasse-eau",
+        "text": "$250-$450/monthVoir DétailsUnité de Luxe à Chasse d'EauLa toilette portative de luxe à chasse d'eau représente une amélioration significative par rapport aux unités chimiques ...$250-$450/monthSoumission"
+      },
+      {
+        "href": "/fr/unite-accessible-fauteuil-roulant",
+        "text": "$200-$350/monthVoir DétailsUnité Accessible en Fauteuil RoulantLes toilettes portatives accessibles en fauteuil roulant sont des unités spacieuses et sans obstacle conçues pour accuei...$200-$350/monthSoumission"
+      },
+      {
+        "href": "/fr/remorque-toilettes-luxe",
+        "text": "$800-$3,000+/eventVoir DétailsRemorque de Toilettes de LuxeLes remorques de toilettes de luxe sont le niveau premium de l'assainissement portable — des installations sanitaires mo...$800-$3,000+/eventSoumission"
+      },
+      {
+        "href": "/fr/toilette-portative-chantier",
+        "text": "$150-$250/monthVoir DétailsToilette Portative de ChantierLes toilettes portatives de chantier sont des unités sanitaires robustes conçues pour les conditions exigeantes des site...$150-$250/monthSoumission"
+      },
+      {
+        "href": "/fr/toilette-portative-chauffee-hiver",
+        "text": "$300-$500/monthVoir DétailsToilette Portative Chauffée d'HiverLes toilettes portatives chauffées d'hiver répondent au défi unique de l'assainissement par temps froid au Canada avec d...$300-$500/monthSoumission"
+      },
+      {
+        "href": "/fr/produits",
+        "text": "Voir Tous les Types d'Unités"
+      },
+      {
+        "href": "/fr/construction",
+        "text": "ConstructionLes chantiers de construction au Canada — des constructions résidentielles et développements commerciaux aux projets rou...En Savoir Plus"
+      },
+      {
+        "href": "/fr/mariages-evenements",
+        "text": "Mariages et Événements SpéciauxLes mariages et événements spéciaux extérieurs au Canada comptent de plus en plus sur l'assainissement portable premium ...En Savoir Plus"
+      },
+      {
+        "href": "/fr/festivals-concerts",
+        "text": "Festivals et ConcertsLa scène festivalière vibrante du Canada — d'Osheaga à Montréal et du Stampede de Calgary au Bluesfest d'Ottawa et au Fo...En Savoir Plus"
+      },
+      {
+        "href": "/fr/production-cine-tele",
+        "text": "Production Cinématographique et TélévisuelleLes productions cinématographiques et télévisuelles tournant en extérieur au Canada — du quartier des studios de Toronto...En Savoir Plus"
+      },
+      {
+        "href": "/fr/municipal-gouvernement",
+        "text": "Municipal et GouvernementalLes municipalités et agences gouvernementales canadiennes s'approvisionnent en services sanitaires portables pour les pa...En Savoir Plus"
+      },
+      {
+        "href": "/fr/sports-loisirs",
+        "text": "Sports et LoisirsLes installations sportives extérieures, ligues récréatives et événements athlétiques au Canada nécessitent un assainiss...En Savoir Plus"
+      },
+      {
+        "href": "/fr/agriculture-rural",
+        "text": "Agriculture et Sites RurauxLes opérations agricoles à travers les régions agricoles du Canada — de la récolte de céréales en Saskatchewan à la cuei...En Savoir Plus"
+      },
+      {
+        "href": "/fr/urgence-catastrophe",
+        "text": "Secours en Cas de Catastrophe et Intervention d'UrgenceLes catastrophes naturelles et urgences au Canada — feux de forêt en C.-B. et en Alberta, inondations au Manitoba et au ...En Savoir Plus"
+      },
+      {
+        "href": "/fr/contact",
+        "text": "Obtenir un Prix Exact"
+      },
+      {
+        "href": "/fr/toronto",
+        "text": "TorontoOntario"
+      },
+      {
+        "href": "/fr/ottawa",
+        "text": "OttawaOntario"
+      },
+      {
+        "href": "/fr/mississauga",
+        "text": "MississaugaOntario"
+      },
+      {
+        "href": "/fr/brampton",
+        "text": "BramptonOntario"
+      },
+      {
+        "href": "/fr/hamilton",
+        "text": "HamiltonOntario"
+      },
+      {
+        "href": "/fr/london-on",
+        "text": "LondonOntario"
+      },
+      {
+        "href": "/fr/kitchener",
+        "text": "KitchenerOntario"
+      },
+      {
+        "href": "/fr/windsor",
+        "text": "WindsorOntario"
+      },
+      {
+        "href": "/fr/villes",
+        "text": "Voir Toutes les Zones de Service"
+      },
+      {
+        "href": "/fr/contact",
+        "text": "Demander une Soumission"
+      },
+      {
+        "href": "tel:+18555476889",
+        "text": "(855) 54-POTTY (547-6889)"
+      }
+    ],
+    "media": [
+      {
+        "poster": "/images/hero.jpg",
+        "tag": "video",
+        "original": ""
+      },
+      {
+        "src": "/videos/hero.mp4",
+        "tag": "source",
+        "original": "/videos/hero.mp4"
+      },
+      {
+        "alt": "Services de location de toilettes portatives au Canada",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fhero.jpg&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fhero.jpg&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fhero.jpg&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fhero.jpg&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fhero.jpg&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fhero.jpg&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fhero.jpg&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fhero.jpg&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fhero.jpg&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/hero.jpg"
+      },
+      {
+        "alt": "Toilette Portative Standard — portable toilet rental in Canada",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Fstandard-portable-toilet.jpg&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Fstandard-portable-toilet.jpg&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Fstandard-portable-toilet.jpg&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Fstandard-portable-toilet.jpg&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Fstandard-portable-toilet.jpg&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Fstandard-portable-toilet.jpg&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Fstandard-portable-toilet.jpg&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Fstandard-portable-toilet.jpg&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Fstandard-portable-toilet.jpg&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/products/standard-portable-toilet.jpg"
+      },
+      {
+        "alt": "Unité de Luxe à Chasse d'Eau — portable toilet rental in Canada",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Fdeluxe-flushable-unit.jpg&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Fdeluxe-flushable-unit.jpg&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Fdeluxe-flushable-unit.jpg&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Fdeluxe-flushable-unit.jpg&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Fdeluxe-flushable-unit.jpg&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Fdeluxe-flushable-unit.jpg&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Fdeluxe-flushable-unit.jpg&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Fdeluxe-flushable-unit.jpg&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Fdeluxe-flushable-unit.jpg&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/products/deluxe-flushable-unit.jpg"
+      },
+      {
+        "alt": "Unité Accessible en Fauteuil Roulant — portable toilet rental in Canada",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Fwheelchair-accessible-unit.jpg&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Fwheelchair-accessible-unit.jpg&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Fwheelchair-accessible-unit.jpg&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Fwheelchair-accessible-unit.jpg&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Fwheelchair-accessible-unit.jpg&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Fwheelchair-accessible-unit.jpg&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Fwheelchair-accessible-unit.jpg&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Fwheelchair-accessible-unit.jpg&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Fwheelchair-accessible-unit.jpg&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/products/wheelchair-accessible-unit.jpg"
+      },
+      {
+        "alt": "Remorque de Toilettes de Luxe — portable toilet rental in Canada",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Fluxury-restroom-trailer.jpg&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Fluxury-restroom-trailer.jpg&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Fluxury-restroom-trailer.jpg&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Fluxury-restroom-trailer.jpg&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Fluxury-restroom-trailer.jpg&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Fluxury-restroom-trailer.jpg&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Fluxury-restroom-trailer.jpg&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Fluxury-restroom-trailer.jpg&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Fluxury-restroom-trailer.jpg&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/products/luxury-restroom-trailer.jpg"
+      },
+      {
+        "alt": "Toilette Portative de Chantier — portable toilet rental in Canada",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Fconstruction-portable-toilet.jpg&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Fconstruction-portable-toilet.jpg&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Fconstruction-portable-toilet.jpg&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Fconstruction-portable-toilet.jpg&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Fconstruction-portable-toilet.jpg&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Fconstruction-portable-toilet.jpg&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Fconstruction-portable-toilet.jpg&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Fconstruction-portable-toilet.jpg&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Fconstruction-portable-toilet.jpg&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/products/construction-portable-toilet.jpg"
+      },
+      {
+        "alt": "Toilette Portative Chauffée d'Hiver — portable toilet rental in Canada",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Fheated-winter-portable-toilet.jpg&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Fheated-winter-portable-toilet.jpg&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Fheated-winter-portable-toilet.jpg&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Fheated-winter-portable-toilet.jpg&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Fheated-winter-portable-toilet.jpg&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Fheated-winter-portable-toilet.jpg&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Fheated-winter-portable-toilet.jpg&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Fheated-winter-portable-toilet.jpg&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Fheated-winter-portable-toilet.jpg&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/products/heated-winter-portable-toilet.jpg"
+      },
+      {
+        "alt": "Portable sanitation for Construction in Canada",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Findustries%2Fconstruction.jpg&w=640&q=75 640w, /_next/image?url=%2Fimages%2Findustries%2Fconstruction.jpg&w=750&q=75 750w, /_next/image?url=%2Fimages%2Findustries%2Fconstruction.jpg&w=828&q=75 828w, /_next/image?url=%2Fimages%2Findustries%2Fconstruction.jpg&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Findustries%2Fconstruction.jpg&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Findustries%2Fconstruction.jpg&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Findustries%2Fconstruction.jpg&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Findustries%2Fconstruction.jpg&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Findustries%2Fconstruction.jpg&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/industries/construction.jpg"
+      },
+      {
+        "alt": "Portable sanitation for Mariages et Événements Spéciaux in Canada",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Findustries%2Fweddings-events.jpg&w=640&q=75 640w, /_next/image?url=%2Fimages%2Findustries%2Fweddings-events.jpg&w=750&q=75 750w, /_next/image?url=%2Fimages%2Findustries%2Fweddings-events.jpg&w=828&q=75 828w, /_next/image?url=%2Fimages%2Findustries%2Fweddings-events.jpg&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Findustries%2Fweddings-events.jpg&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Findustries%2Fweddings-events.jpg&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Findustries%2Fweddings-events.jpg&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Findustries%2Fweddings-events.jpg&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Findustries%2Fweddings-events.jpg&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/industries/weddings-events.jpg"
+      },
+      {
+        "alt": "Portable sanitation for Festivals et Concerts in Canada",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Findustries%2Ffestivals-concerts.jpg&w=640&q=75 640w, /_next/image?url=%2Fimages%2Findustries%2Ffestivals-concerts.jpg&w=750&q=75 750w, /_next/image?url=%2Fimages%2Findustries%2Ffestivals-concerts.jpg&w=828&q=75 828w, /_next/image?url=%2Fimages%2Findustries%2Ffestivals-concerts.jpg&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Findustries%2Ffestivals-concerts.jpg&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Findustries%2Ffestivals-concerts.jpg&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Findustries%2Ffestivals-concerts.jpg&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Findustries%2Ffestivals-concerts.jpg&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Findustries%2Ffestivals-concerts.jpg&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/industries/festivals-concerts.jpg"
+      },
+      {
+        "alt": "Portable sanitation for Production Cinématographique et Télévisuelle in Canada",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Findustries%2Ffilm-tv-production.jpg&w=640&q=75 640w, /_next/image?url=%2Fimages%2Findustries%2Ffilm-tv-production.jpg&w=750&q=75 750w, /_next/image?url=%2Fimages%2Findustries%2Ffilm-tv-production.jpg&w=828&q=75 828w, /_next/image?url=%2Fimages%2Findustries%2Ffilm-tv-production.jpg&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Findustries%2Ffilm-tv-production.jpg&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Findustries%2Ffilm-tv-production.jpg&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Findustries%2Ffilm-tv-production.jpg&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Findustries%2Ffilm-tv-production.jpg&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Findustries%2Ffilm-tv-production.jpg&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/industries/film-tv-production.jpg"
+      },
+      {
+        "alt": "Portable sanitation for Municipal et Gouvernemental in Canada",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Findustries%2Fmunicipal-government.jpg&w=640&q=75 640w, /_next/image?url=%2Fimages%2Findustries%2Fmunicipal-government.jpg&w=750&q=75 750w, /_next/image?url=%2Fimages%2Findustries%2Fmunicipal-government.jpg&w=828&q=75 828w, /_next/image?url=%2Fimages%2Findustries%2Fmunicipal-government.jpg&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Findustries%2Fmunicipal-government.jpg&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Findustries%2Fmunicipal-government.jpg&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Findustries%2Fmunicipal-government.jpg&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Findustries%2Fmunicipal-government.jpg&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Findustries%2Fmunicipal-government.jpg&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/industries/municipal-government.jpg"
+      },
+      {
+        "alt": "Portable sanitation for Sports et Loisirs in Canada",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Findustries%2Fsports-recreation.jpg&w=640&q=75 640w, /_next/image?url=%2Fimages%2Findustries%2Fsports-recreation.jpg&w=750&q=75 750w, /_next/image?url=%2Fimages%2Findustries%2Fsports-recreation.jpg&w=828&q=75 828w, /_next/image?url=%2Fimages%2Findustries%2Fsports-recreation.jpg&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Findustries%2Fsports-recreation.jpg&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Findustries%2Fsports-recreation.jpg&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Findustries%2Fsports-recreation.jpg&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Findustries%2Fsports-recreation.jpg&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Findustries%2Fsports-recreation.jpg&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/industries/sports-recreation.jpg"
+      },
+      {
+        "alt": "Portable sanitation for Agriculture et Sites Ruraux in Canada",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Findustries%2Fagriculture-rural.jpg&w=640&q=75 640w, /_next/image?url=%2Fimages%2Findustries%2Fagriculture-rural.jpg&w=750&q=75 750w, /_next/image?url=%2Fimages%2Findustries%2Fagriculture-rural.jpg&w=828&q=75 828w, /_next/image?url=%2Fimages%2Findustries%2Fagriculture-rural.jpg&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Findustries%2Fagriculture-rural.jpg&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Findustries%2Fagriculture-rural.jpg&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Findustries%2Fagriculture-rural.jpg&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Findustries%2Fagriculture-rural.jpg&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Findustries%2Fagriculture-rural.jpg&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/industries/agriculture-rural.jpg"
+      },
+      {
+        "alt": "Portable sanitation for Secours en Cas de Catastrophe et Intervention d'Urgence in Canada",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Findustries%2Fdisaster-emergency.jpg&w=640&q=75 640w, /_next/image?url=%2Fimages%2Findustries%2Fdisaster-emergency.jpg&w=750&q=75 750w, /_next/image?url=%2Fimages%2Findustries%2Fdisaster-emergency.jpg&w=828&q=75 828w, /_next/image?url=%2Fimages%2Findustries%2Fdisaster-emergency.jpg&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Findustries%2Fdisaster-emergency.jpg&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Findustries%2Fdisaster-emergency.jpg&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Findustries%2Fdisaster-emergency.jpg&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Findustries%2Fdisaster-emergency.jpg&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Findustries%2Fdisaster-emergency.jpg&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/industries/disaster-emergency.jpg"
+      },
+      {
+        "alt": "Toronto, Ontario skyline — portable toilet rental service area",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fcities%2Ftoronto-hero.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fcities%2Ftoronto-hero.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fcities%2Ftoronto-hero.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fcities%2Ftoronto-hero.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fcities%2Ftoronto-hero.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fcities%2Ftoronto-hero.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fcities%2Ftoronto-hero.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fcities%2Ftoronto-hero.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fcities%2Ftoronto-hero.webp&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/cities/toronto-hero.webp"
+      },
+      {
+        "alt": "Ottawa, Ontario skyline — portable toilet rental service area",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fcities%2Fottawa-hero.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fcities%2Fottawa-hero.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fcities%2Fottawa-hero.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fcities%2Fottawa-hero.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fcities%2Fottawa-hero.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fcities%2Fottawa-hero.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fcities%2Fottawa-hero.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fcities%2Fottawa-hero.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fcities%2Fottawa-hero.webp&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/cities/ottawa-hero.webp"
+      },
+      {
+        "alt": "Mississauga, Ontario skyline — portable toilet rental service area",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fcities%2Fmississauga-hero.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fcities%2Fmississauga-hero.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fcities%2Fmississauga-hero.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fcities%2Fmississauga-hero.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fcities%2Fmississauga-hero.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fcities%2Fmississauga-hero.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fcities%2Fmississauga-hero.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fcities%2Fmississauga-hero.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fcities%2Fmississauga-hero.webp&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/cities/mississauga-hero.webp"
+      },
+      {
+        "alt": "Brampton, Ontario skyline — portable toilet rental service area",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fcities%2Fbrampton-hero.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fcities%2Fbrampton-hero.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fcities%2Fbrampton-hero.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fcities%2Fbrampton-hero.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fcities%2Fbrampton-hero.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fcities%2Fbrampton-hero.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fcities%2Fbrampton-hero.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fcities%2Fbrampton-hero.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fcities%2Fbrampton-hero.webp&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/cities/brampton-hero.webp"
+      },
+      {
+        "alt": "Hamilton, Ontario skyline — portable toilet rental service area",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fcities%2Fhamilton-hero.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fcities%2Fhamilton-hero.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fcities%2Fhamilton-hero.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fcities%2Fhamilton-hero.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fcities%2Fhamilton-hero.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fcities%2Fhamilton-hero.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fcities%2Fhamilton-hero.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fcities%2Fhamilton-hero.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fcities%2Fhamilton-hero.webp&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/cities/hamilton-hero.webp"
+      },
+      {
+        "alt": "London, Ontario skyline — portable toilet rental service area",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fcities%2Flondon-on-hero.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fcities%2Flondon-on-hero.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fcities%2Flondon-on-hero.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fcities%2Flondon-on-hero.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fcities%2Flondon-on-hero.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fcities%2Flondon-on-hero.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fcities%2Flondon-on-hero.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fcities%2Flondon-on-hero.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fcities%2Flondon-on-hero.webp&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/cities/london-on-hero.webp"
+      },
+      {
+        "alt": "Kitchener, Ontario skyline — portable toilet rental service area",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fcities%2Fkitchener-hero.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fcities%2Fkitchener-hero.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fcities%2Fkitchener-hero.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fcities%2Fkitchener-hero.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fcities%2Fkitchener-hero.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fcities%2Fkitchener-hero.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fcities%2Fkitchener-hero.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fcities%2Fkitchener-hero.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fcities%2Fkitchener-hero.webp&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/cities/kitchener-hero.webp"
+      },
+      {
+        "alt": "Windsor, Ontario skyline — portable toilet rental service area",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fcities%2Fwindsor-hero.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fcities%2Fwindsor-hero.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fcities%2Fwindsor-hero.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fcities%2Fwindsor-hero.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fcities%2Fwindsor-hero.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fcities%2Fwindsor-hero.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fcities%2Fwindsor-hero.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fcities%2Fwindsor-hero.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fcities%2Fwindsor-hero.webp&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/cities/windsor-hero.webp"
+      },
+      {
+        "alt": "",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fcta-bg.jpg&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fcta-bg.jpg&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fcta-bg.jpg&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fcta-bg.jpg&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fcta-bg.jpg&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fcta-bg.jpg&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fcta-bg.jpg&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fcta-bg.jpg&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fcta-bg.jpg&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/cta-bg.jpg"
+      }
+    ],
+    "controls": [
+      {
+        "tag": "form",
+        "attributes": {
+          "class": "space-y-5"
+        }
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "_R_8auuivb_-unit",
+          "class": "block text-sm font-semibold text-gray-700 mb-2"
+        },
+        "label": "Type d'unité"
+      },
+      {
+        "tag": "select",
+        "attributes": {
+          "id": "_R_8auuivb_-unit",
+          "class": "w-full px-4 py-3 border border-gray-300 rounded-xl focus:border-[#1B5E20] focus:outline-none"
+        },
+        "options": [
+          {
+            "text": "Toilette portative standard",
+            "value": "standard",
+            "selected": ""
+          },
+          {
+            "text": "Unité de luxe avec chasse",
+            "value": "deluxe"
+          },
+          {
+            "text": "Unité accessible en fauteuil",
+            "value": "accessible"
+          },
+          {
+            "text": "Unité chauffée d'hiver",
+            "value": "heated"
+          },
+          {
+            "text": "Remorque sanitaire de luxe",
+            "value": "trailer"
+          },
+          {
+            "text": "Station lave-mains",
+            "value": "handwash"
+          }
+        ]
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "_R_8auuivb_-duration",
+          "class": "block text-sm font-semibold text-gray-700 mb-2"
+        },
+        "label": "Durée de location"
+      },
+      {
+        "tag": "select",
+        "attributes": {
+          "id": "_R_8auuivb_-duration",
+          "class": "w-full px-4 py-3 border border-gray-300 rounded-xl focus:border-[#1B5E20] focus:outline-none"
+        },
+        "options": [
+          {
+            "text": "1 jour (événement)",
+            "value": "day"
+          },
+          {
+            "text": "Fin de semaine (ven–dim)",
+            "value": "weekend"
+          },
+          {
+            "text": "1 semaine",
+            "value": "week"
+          },
+          {
+            "text": "1 mois",
+            "value": "month",
+            "selected": ""
+          },
+          {
+            "text": "3 mois+",
+            "value": "multi-month"
+          }
+        ]
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "_R_8auuivb_-units",
+          "class": "block text-sm font-semibold text-gray-700 mb-2"
+        },
+        "label": "Nombre d'unités: 1"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "id": "_R_8auuivb_-units",
+          "type": "range",
+          "min": "1",
+          "max": "50",
+          "class": "w-full",
+          "value": "1"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "class": "flex items-center gap-2 text-sm text-gray-700 cursor-pointer"
+        },
+        "label": "Livraison le jour même (frais d'urgence)"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "type": "checkbox",
+          "class": "w-4 h-4"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "class": "flex items-center gap-2 text-sm text-gray-700 cursor-pointer"
+        },
+        "label": "Lieu éloigné (surcharge longue distance)"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "type": "checkbox",
+          "class": "w-4 h-4"
+        },
+        "label": ""
+      },
+      {
+        "tag": "button",
+        "attributes": {
+          "class": "w-full flex items-center justify-between gap-4 px-6 py-5 text-left"
+        },
+        "label": "01Combien coûte la location d'une toilette portative au Canada?"
+      },
+      {
+        "tag": "button",
+        "attributes": {
+          "class": "w-full flex items-center justify-between gap-4 px-6 py-5 text-left"
+        },
+        "label": "02Combien de toilettes portatives ai-je besoin pour mon événement?"
+      },
+      {
+        "tag": "button",
+        "attributes": {
+          "class": "w-full flex items-center justify-between gap-4 px-6 py-5 text-left"
+        },
+        "label": "03À quelle fréquence les toilettes portatives sont-elles entretenues?"
+      },
+      {
+        "tag": "button",
+        "attributes": {
+          "class": "w-full flex items-center justify-between gap-4 px-6 py-5 text-left"
+        },
+        "label": "04Des toilettes portatives chauffées sont-elles disponibles pour l'hiver au Canada?"
+      },
+      {
+        "tag": "button",
+        "attributes": {
+          "class": "w-full flex items-center justify-between gap-4 px-6 py-5 text-left"
+        },
+        "label": "05Quelles réglementations régissent les toilettes portatives sur les chantiers au Canada?"
+      }
+    ],
+    "tables": [],
+    "specifications": [],
+    "faq": [
+      {
+        "question": "Combien coûte la location d'une toilette portative au Canada?",
+        "answer": "La location standard de toilettes portatives au Canada varie généralement de 125 $ à 200 $ par mois, incluant l'entretien hebdomadaire, la livraison et le ramassage dans le prix de base. Les unités de luxe à chasse d'eau avec lavabo coûtent de 250 $ à 450 $ par mois. Les remorques de toilettes de luxe avec toilettes en porcelaine et climatisation varient de 800 $ à 3 000 $+ par événement selon le nombre de stations. Les unités de chantier renforcées coûtent 150 $ à 250 $ mensuellement. Les unités chauffées d'hiver commandent 300 $ à 500 $ par mois incluant le propane. Les prix varient selon l'emplacement géographique — les grandes villes comme Toronto, Vancouver et Calgary tendent vers le haut de la fourchette, tandis que les marchés plus petits peuvent être plus bas mais incluent des suppléments de livraison. Les rabais sur volume de 15 à 25 pour cent sont standards pour les commandes de 20 unités et plus.",
+        "source": "accordion props"
+      },
+      {
+        "question": "Combien de toilettes portatives ai-je besoin pour mon événement?",
+        "answer": "La Portable Sanitation Association International (PSAI) fournit des lignes directrices que la plupart des municipalités canadiennes référencent dans leurs exigences de permis d'événements. Pour les événements de moins de 4 heures, prévoyez une toilette portative par 50 invités. Si de l'alcool est servi, augmentez le ratio à une unité par 40 invités — la consommation d'alcool augmente l'utilisation des toilettes d'environ 25 pour cent. Pour les événements de plus de 8 heures, doublez le calcul de base. Exemple pratique : un mariage extérieur de 200 personnes avec réception de 5 heures et service de bar nécessiterait environ 5 unités standard plus 1 unité accessible. Incluez toujours au moins une unité accessible par 20 unités standard — c'est une exigence légale en vertu de la LAPHO en Ontario et des législations équivalentes dans les autres provinces. Des stations de lavage des mains portatives devraient aussi être ajoutées près des zones de service alimentaire.",
+        "source": "accordion props"
+      },
+      {
+        "question": "À quelle fréquence les toilettes portatives sont-elles entretenues?",
+        "answer": "La fréquence d'entretien standard est une fois par semaine pour les chantiers de construction avec jusqu'à 10 utilisateurs réguliers par unité — c'est la base incluse dans la plupart des ententes de location mensuelle. Les emplacements à fort achalandage comme les chantiers occupés avec plus de 10 utilisateurs par unité peuvent nécessiter un entretien bihebdomadaire ou même trisebdomadaire. Les déploiements événementiels sont entretenus au moins une fois par jour pour les événements de plusieurs jours et deux fois par jour pour les grands festivals de plus de 10 000 participants quotidiens. Chaque visite d'entretien par un opérateur de camion aspirateur certifié comprend le pompage complet des déchets, la recharge du réservoir avec une solution de traitement chimique biodégradable fraîche (formule antigel durant les mois d'hiver), le nettoyage et la désinfection intérieurs avec un désinfectant de grade hospitalier, le réapprovisionnement en papier hygiénique et désinfectant, et une inspection complète de l'état couvrant le loquet de porte, la cheminée de ventilation, l'étanchéité du réservoir et l'intégrité structurelle.",
+        "source": "accordion props"
+      },
+      {
+        "question": "Des toilettes portatives chauffées sont-elles disponibles pour l'hiver au Canada?",
+        "answer": "Oui, les toilettes portatives chauffées sont spécifiquement conçues pour les hivers canadiens et fonctionnent de manière fiable jusqu'à -40 °C — des conditions régulièrement rencontrées dans les Prairies, le nord de l'Ontario, le Québec et les Territoires de novembre à mars. Les unités chauffées standard utilisent des radiateurs au propane contrôlés par thermostat consommant environ 5 à 10 livres de propane par semaine, le combustible étant inclus dans le prix de location mensuel. Les parois isolées en mousse à cellules fermées fournissent une valeur d'isolation R-6 à R-8. Pour les déploiements nordiques extrêmes au Yukon, aux T.N.-O. et au Nunavut, les unités de grade arctique avec construction à double paroi, radiateurs au diesel et isolation R-12 maintiennent des conditions habitables même à -50 °C. La location mensuelle varie de 300 $ à 500 $, les unités arctiques de 500 $ à 800 $. La disponibilité se resserre fin octobre — la réservation à l'avance est recommandée.",
+        "source": "accordion props"
+      },
+      {
+        "question": "Quelles réglementations régissent les toilettes portatives sur les chantiers au Canada?",
+        "answer": "Plusieurs niveaux de réglementation fédérale et provinciale régissent l'assainissement portable des chantiers de construction au Canada. Le Code canadien du travail, partie II, article 9.25, exige que les employeurs fournissent des installations sanitaires à distance raisonnable de chaque lieu de travail — ceci s'applique directement aux chantiers sous réglementation fédérale incluant les pipelines interprovinciaux et la construction ferroviaire. Les lois provinciales ajoutent des exigences spécifiques : la LSST de l'Ontario impose une toilette par 10 travailleurs à 180 mètres des zones de travail. Le Code SST de l'Alberta spécifie des ratios comparables. Les réglementations WorkSafeBC de la C.-B. exigent un assainissement adéquat. La CNESST du Québec applique des normes parallèles. Les unités accessibles sont requises en vertu de la LAPHO pour les sites de 20 travailleurs et plus. Tous les déchets doivent être éliminés dans des installations municipales autorisées. La non-conformité peut entraîner des ordres d'arrêt de travail, des amendes pouvant atteindre 100 000 $ par infraction et des retards de projet.",
+        "source": "accordion props"
+      }
+    ],
+    "reviews": [
+      {
+        "quote": "Nous avons loué des remorques de luxe pour un mariage extérieur. Les unités étaient impeccables et nos invités ont été véritablement impressionnés.",
+        "name": "Sarah M.",
+        "byline": "Planificatrice d'événements · Toronto, ON",
+        "stars": 5
+      },
+      {
+        "quote": "Nous avons utilisé Porta-Potty.ca pour trois projets de construction. Entretien hebdomadaire fiable, unités chauffées qui fonctionnent vraiment à -30, et tarifs équitables.",
+        "name": "Dave K.",
+        "byline": "Surintendant de chantier · Calgary, AB",
+        "stars": 5
+      },
+      {
+        "quote": "Coordonner 80+ unités pour un festival de trois jours n'est pas une mince affaire. L'équipe a géré la logistique parfaitement — entretien 24h/24.",
+        "name": "Michelle L.",
+        "byline": "Directrice de festival · Montreal, QC",
+        "stars": 5
+      },
+      {
+        "quote": "Notre département des parcs compte sur l'assainissement portable d'avril à octobre. Qualité constante, unités accessibles toujours disponibles, et ils gèrent nos exigences de signalisation bilingue sans qu'on ait besoin de le demander.",
+        "name": "James T.",
+        "byline": "Gestionnaire de parcs municipaux · Vancouver, BC",
+        "stars": 4
+      },
+      {
+        "quote": "Les tournages de films nécessitent des remorques conformes aux normes de l'IATSE. Porta-Potty.ca a livré exactement ce que nous avions spécifié — des unités climatisées et bien entretenues durant un tournage hivernal de deux semaines.",
+        "name": "Laura P.",
+        "byline": "Coordonnatrice de production · Ottawa, ON",
+        "stars": 5
+      }
+    ],
+    "counters": [
+      {
+        "label": "Villes Desservies",
+        "value": 49,
+        "suffix": ""
+      },
+      {
+        "label": "Types d'Unités",
+        "value": 9,
+        "suffix": ""
+      },
+      {
+        "label": "Livraison Rapide",
+        "value": 24,
+        "suffix": "h"
+      },
+      {
+        "label": "Taux de Satisfaction",
+        "value": 98,
+        "suffix": "%"
+      }
+    ],
+    "cards": [
+      {
+        "name": "Toilette Portative Standard",
+        "slug": "toilette-portative-standard",
+        "description": "La toilette portative standard est l'unité sanitaire portable la plus déployée au Canada — l'enceinte verticale en polyéthylène que l'on retrouve sur les chantiers de construction, les événements extérieurs, les parcs et les projets routiers d'un océan à l'autre. Ces unités autonomes ne nécessitent aucune connexion externe à l'eau, aux égouts ou à l'électricité, ce qui les rend déployables pratiquement partout où un camion de livraison peut accéder.\n\n## Spécifications et construction\n\nChaque unité comprend une porte verrouillable avec indicateur d'occupation, un crochet intérieur, un urinoir anti-éclaboussures, un siège de toilette avec couvercle, un réservoir de rétention de **60 gallons** avec traitement chimique, un distributeur de désinfectant pour les mains et une cheminée de ventilation pour le contrôle des odeurs. Les dimensions extérieures typiques sont d'environ **44 pouces** de largeur par **48 pouces** de profondeur par **90 pouces** de hauteur, avec un poids à vide d'environ **160 livres**.\n\n## Conformité réglementaire canadienne\n\nLes unités modernes sont fabriquées en polyéthylène haute densité (PEHD) stabilisé aux UV, résistant aux fissures, à la décoloration et aux graffitis. La coque moulée par rotation en une seule pièce élimine les joints susceptibles de fuir ou d'abriter des bactéries. Le réservoir utilise un traitement chimique biodégradable sans formaldéhyde qui contrôle les odeurs tout en demeurant sécuritaire pour le traitement des eaux usées municipales.\n\n## Entretien et maintenance\n\nEn vertu du Code canadien du travail, partie II, article 9.25, les employeurs doivent fournir un minimum d'une toilette par **10 travailleurs** à distance raisonnable des zones de travail. La Loi sur la santé et la sécurité au travail de l'Ontario exige spécifiquement des toilettes à **180 mètres** des zones de travail, tandis que le Code SST de l'Alberta et les réglementations WorkSafeBC de la Colombie-Britannique imposent des normes comparables. Les permis d'événements municipaux à Toronto, Vancouver, Montréal et Calgary font référence à la recommandation de la PSAI d'une unité par 50 invités pour les événements de moins de quatre heures.\n\n## Tarification et livraison\n\nL'entretien hebdomadaire est inclus avec chaque location et comprend le pompage complet des déchets par camion aspirateur, la recharge chimique du réservoir, la désinfection intérieure avec un désinfectant de grade hospitalier, le réapprovisionnement en papier hygiénique et désinfectant, ainsi qu'une inspection complète de l'état de la serrure, de la ventilation et de l'intégrité structurelle. Les locations de toilettes portatives standard au Canada varient généralement de **125 $** à **200 $** par mois. Les rabais sur volume commencent à partir de cinq unités, et la livraison le jour même est offerte dans la plupart des grands marchés pour les commandes passées avant 10 h.",
+        "priceRange": "$125-$200/month",
+        "image": "/images/products/standard-portable-toilet.jpg",
+        "index": 0,
+        "locale": "fr"
+      },
+      {
+        "name": "Unité de Luxe à Chasse d'Eau",
+        "slug": "unite-luxe-chasse-eau",
+        "description": "La toilette portative de luxe à chasse d'eau représente une amélioration significative par rapport aux unités chimiques standard, offrant un mécanisme de chasse d'eau actionné au pied, un lavabo d'eau douce avec distributeur de savon, un éclairage intérieur et un miroir — le tout dans une seule unité autonome. Ces unités comblent le fossé entre l'assainissement portable de base et les remorques de toilettes de luxe complètes, offrant une expérience plus confortable et hygiénique à un prix modéré.\n\n## Spécifications et construction\n\nLe système de chasse d'eau intégré à pompe à pied utilise un réservoir d'eau douce séparé — généralement 35 gallons — pour rincer la cuvette après chaque utilisation, réduisant considérablement les odeurs et améliorant l'expérience utilisateur. Un poste de lavage des mains intégré avec opération à pompe à pied fournit de l'eau propre, du savon et des serviettes en papier sans nécessiter de raccordement de plomberie externe. Le système d'éclairage intérieur fonctionne sur une batterie rechargeable intégrée dans la cavité du toit, illuminant l'unité lors des événements en soirée et des quarts de travail matinaux.\n\n## Conformité réglementaire canadienne\n\nLa construction de l'unité de luxe suit les mêmes normes PEHD stabilisé aux UV que le modèle standard, mais avec des commodités supplémentaires. Le mécanisme de chasse d'eau intègre un clapet anti-retour qui empêche le refoulement, tandis que le réservoir d'eau douce est isolé contre le gel dans des conditions hivernales modérées (jusqu'à environ **-15°C** sans chauffage supplémentaire). Pour les déploiements hivernaux canadiens extrêmes, les unités de luxe chauffées peuvent être équipées de systèmes de chauffage au propane à coût additionnel.\n\n## Entretien et maintenance\n\nLes unités de luxe à chasse d'eau sont des choix populaires pour les événements corporatifs et galas, les projets de construction haut de gamme, les campements de base de productions cinématographiques et télévisuelles répondant aux exigences syndicales de l'IATSE, et les mariages extérieurs. Le poste de lavage fermé respecte les exigences canadiennes de sécurité alimentaire pour les zones adjacentes, rendant ces unités appropriées près des opérations de service alimentaire lors de festivals et événements traiteur. Les inspecteurs sanitaires provinciaux en Ontario, au Québec et en C.-B. vérifient régulièrement la disponibilité du lavage des mains lors des contrôles de conformité.\n\n## Tarification et livraison\n\nLa location mensuelle des unités de luxe à chasse d'eau varie de **250 $** à **450 $** dans les principaux marchés canadiens, les positionnant à environ le double du coût d'une unité standard mais à une fraction du prix des remorques de luxe. Les locations événementielles pour le weekend varient de **250 $** à **400 $**, livraison et ramassage inclus. L'entretien hebdomadaire comprend le pompage des déchets, la recharge chimique, le nettoyage, le réapprovisionnement et le remplissage du réservoir d'eau douce.",
+        "priceRange": "$250-$450/month",
+        "image": "/images/products/deluxe-flushable-unit.jpg",
+        "index": 1,
+        "locale": "fr"
+      },
+      {
+        "name": "Unité Accessible en Fauteuil Roulant",
+        "slug": "unite-accessible-fauteuil-roulant",
+        "description": "Les toilettes portatives accessibles en fauteuil roulant sont des unités spacieuses et sans obstacle conçues pour accueillir les utilisateurs à mobilité réduite, les fauteuils roulants, les marchettes et les animaux d'assistance. Ces unités conformes à la LAPHO et à la Loi canadienne sur l'accessibilité (LCA) comprennent une porte d'entrée de 34 pouces sans seuil, des dimensions intérieures offrant un rayon de virage complet de **60 pouces** pour fauteuil roulant, des barres d'appui des deux côtés, une hauteur de siège abaissée, un plancher antidérapant et une signalisation intérieure en anglais et en français avec braille.\n\n## Spécifications et construction\n\nEn vertu de la LAPHO, de la LCA et des législations provinciales équivalentes en matière d'accessibilité, les organisateurs d'événements et les exploitants de chantiers de construction doivent fournir des installations sanitaires portables accessibles. La PSAI recommande un minimum d'une unité accessible par 20 unités standard déployées. Les demandes de permis d'événements municipaux à Toronto, Vancouver, Montréal et Calgary exigent spécifiquement la disponibilité de toilettes portatives accessibles comme condition d'approbation.\n\n## Conformité réglementaire canadienne\n\nL'intérieur d'une unité accessible mesure environ 60 par 60 pouces — approximativement quatre fois la surface au sol d'une toilette portative standard. Cet espace généreux permet à un utilisateur de fauteuil roulant d'entrer, de fermer la porte, de se positionner aux toilettes et de sortir sans aide. Les barres d'appui sont montées de 33 à **36 pouces** au-dessus du plancher, et le siège de toilette se situe à 17-**19 pouces** — correspondant à la hauteur standard d'un fauteuil roulant — pour faciliter le transfert le plus aisé possible. Le plancher utilise une surface texturée à haute adhérence, cotée pour les conditions humides.\n\n## Entretien et maintenance\n\nAu-delà de la conformité légale, fournir des unités accessibles démontre l'inclusivité et dessert une population plus large que les seuls utilisateurs de fauteuils roulants : personnes âgées, parents avec poussettes, individus en convalescence postopératoire et toute personne ayant des limitations temporaires de mobilité. Pour les chantiers de 20 travailleurs et plus, la LSST de l'Ontario exige au moins une unité accessible, indépendamment de la présence ou non de travailleurs ayant déclaré un handicap.\n\n## Tarification et livraison\n\nLes toilettes portatives accessibles se louent de **200 $** à **350 $** par mois. L'entretien hebdomadaire est identique aux unités standard, avec l'inspection additionnelle de l'intégrité des fixations des barres d'appui et de l'accessibilité du loquet de porte. Plusieurs fournisseurs offrent des forfaits combinés jumelant unités standard et accessibles à un tarif groupé pour aider les planificateurs d'événements à respecter les ratios d'accessibilité provinciaux.",
+        "priceRange": "$200-$350/month",
+        "image": "/images/products/wheelchair-accessible-unit.jpg",
+        "index": 2,
+        "locale": "fr"
+      },
+      {
+        "name": "Remorque de Toilettes de Luxe",
+        "slug": "remorque-toilettes-luxe",
+        "description": "Les remorques de toilettes de luxe sont le niveau premium de l'assainissement portable — des installations sanitaires mobiles entièrement fermées et climatisées qui offrent une expérience comparable aux toilettes intérieures permanentes. Ces remorques multi-stations comprennent des toilettes en porcelaine à chasse d'eau, de l'eau chaude et froide courante avec lavabos de courtoisie, climatisation intérieure avec chauffage à air pulsé et climatisation, plancher de style bois franc, éclairage LED, miroirs pleine longueur, distributeurs de savon premium et haut-parleurs Bluetooth pour la musique d'ambiance.\n\n## Spécifications et construction\n\nDisponibles en configurations de 2, 4, 8 et 10 stations, les remorques de luxe conviennent aux événements allant de fêtes de jardin intimes de 80 personnes aux galas de 500 invités. La PSAI recommande une station de toilettes par 50 invités pour les événements de quatre heures, donc une remorque de 2 stations accueille environ 100 invités, tandis qu'une unité de 4 stations peut servir jusqu'à 200 personnes. Chaque station comprend une cabine privée avec une porte verrouillable complète et une ventilation individuelle.\n\n## Conformité réglementaire canadienne\n\nLes systèmes de climatisation des remorques de luxe modernes maintiennent les températures intérieures entre **18°C** et **24°C**, indépendamment des conditions extérieures. Les systèmes de chauffage fonctionnent efficacement jusqu'à **-30°C**, rendant ces remorques viables pour les mariages d'hiver dans les chalets de l'Ontario, les événements corporatifs des fêtes à Calgary ou l'hospitalité VIP au Carnaval de Québec.\n\n## Entretien et maintenance\n\nL'installation nécessite une surface plane, un accès électrique 110V/20A ou un générateur, et un raccordement d'eau douce ou l'utilisation du réservoir embarqué de 100 à **200 gallons**. La livraison et l'installation sont effectuées par des techniciens certifiés qui nivellent la remorque, raccordent les services publics, vérifient toutes les connexions de plomberie et effectuent une visite complète avant de partir.\n\n## Tarification et livraison\n\nLes remorques de toilettes de luxe sont l'attente standard pour les mariages extérieurs aux fermes, domaines, vignobles et propriétés riveraines au Canada. Les planificateurs de mariages dans la région vinicole du Niagara, la vallée de l'Okanagan en C.-B. et les Cantons-de-l'Est du Québec réservent régulièrement des remorques de 2 stations pour les réceptions de 100 à 150 invités, réservant 3 à 6 mois à l'avance durant la haute saison de mai à octobre. Les productions cinématographiques à Vancouver et Toronto comptent également sur les remorques de luxe pour les installations des talents.\n\nLes prix varient de **800 $** à **3 000 $**+ par événement selon le nombre de stations, la durée de location et l'emplacement. Les forfaits de mariage de fin de semaine pour une remorque de 2 stations avec générateur, eau douce et service de vidange varient généralement de **1 200 $** à **1 800 $** dans les marchés de l'Ontario et de la C.-B.",
+        "priceRange": "$800-$3,000+/event",
+        "image": "/images/products/luxury-restroom-trailer.jpg",
+        "index": 3,
+        "locale": "fr"
+      },
+      {
+        "name": "Toilette Portative de Chantier",
+        "slug": "toilette-portative-chantier",
+        "description": "Les toilettes portatives de chantier sont des unités sanitaires robustes conçues pour les conditions exigeantes des sites de construction, travaux routiers, projets de pipeline et développements d'infrastructure au Canada. Ces unités présentent des parois en polyéthylène renforcé avec une épaisseur de paroi augmentée par rapport aux unités événementielles standard, des barres stabilisatrices anti-basculement boulonnées au cadre de base, des couleurs extérieures haute visibilité en orange de sécurité ou vert lime, et des réservoirs de déchets surdimensionnés de 70 gallons et plus pour gérer la demande élevée des équipes de travail.\n\n## Spécifications et construction\n\nEn vertu du Code canadien du travail, partie II, article 9.25, les employeurs doivent fournir des installations sanitaires à distance raisonnable de chaque lieu de travail — généralement interprété comme une unité par **10 travailleurs** avec entretien hebdomadaire. Les réglementations provinciales ajoutent des précisions : la Loi sur la santé et la sécurité au travail de l'Ontario exige des toilettes à **180 mètres** des zones de travail, le Code SST de l'Alberta spécifie des ratios correspondants, et les réglementations WorkSafeBC de la C.-B. exigent un assainissement adéquat pour tous les travailleurs sur le site. La non-conformité expose les employeurs à des ordres d'arrêt de travail, des amendes pouvant atteindre **100 000 $** par infraction, et des retards de projet coûteux.\n\n## Conformité réglementaire canadienne\n\nLes unités de chantier sont livrées par plateau accessible par grue (pour les chantiers en hauteur et à accès restreint) ou par camionnette avec bras de levage hydraulique. La planification du placement doit tenir compte de la proximité des zones de travail, de l'accès pour les véhicules d'entretien, de la distance des zones de repas et du drainage. Sur les projets multi-phases, les unités peuvent être déplacées à mesure que les travaux progressent — la plupart des fournisseurs incluent un repositionnement par mois sans frais additionnels.\n\n## Entretien et maintenance\n\nLa fréquence d'entretien dépend du nombre d'utilisateurs et des conditions du site. La base est un pompage hebdomadaire pour jusqu'à 10 utilisateurs par unité. Les sites à fort achalandage peuvent nécessiter un entretien bihebdomadaire ou même trisebdomadaire. Chaque visite comprend l'extraction complète des déchets par camion aspirateur, la recharge chimique avec formule pour temps froid durant les mois d'hiver, le nettoyage intérieur avec désinfectant de grade commercial, le réapprovisionnement et l'inspection de la porte, de la ventilation et des stabilisateurs.\n\n## Tarification et livraison\n\nLes tarifs mensuels varient de **150 $** à **250 $** dans les marchés canadiens. Les grands entrepreneurs généraux, incluant EllisDon, PCL Construction, Pomerleau et le Groupe Aecon, budgètent l'assainissement portable dans leur poste de conditions générales dès la phase de préconstruction. Les rabais multi-unités sont standards pour les grands développements, et la livraison le jour même est disponible dans la plupart des grandes villes.",
+        "priceRange": "$150-$250/month",
+        "image": "/images/products/construction-portable-toilet.jpg",
+        "index": 4,
+        "locale": "fr"
+      },
+      {
+        "name": "Toilette Portative Chauffée d'Hiver",
+        "slug": "toilette-portative-chauffee-hiver",
+        "description": "Les toilettes portatives chauffées d'hiver répondent au défi unique de l'assainissement par temps froid au Canada avec des systèmes de chauffage intégrés au propane ou électriques qui empêchent le gel des réservoirs de déchets, des conduites d'eau et des postes de lavage des mains. Fonctionnant de manière fiable jusqu'à **-40°C** — des conditions régulièrement rencontrées dans les Prairies, le nord de l'Ontario, le Québec et les Territoires — ces unités isolées sont essentielles pour les chantiers de construction hivernaux, les stations de ski, les festivals d'hiver extérieurs et les projets nordiques éloignés.\n\n## Spécifications et construction\n\nLe système de chauffage maintient les températures intérieures au-dessus de **5°C**, indépendamment des conditions extérieures, empêchant la solution de traitement chimique dans le réservoir de cristalliser, gardant les distributeurs de désinfectant fonctionnels et assurant que le siège et le loquet de porte restent opérationnels. Les unités chauffées standard utilisent un radiateur au propane contrôlé par thermostat consommant environ 5 à **10 livres** de propane par semaine, selon la température ambiante et l'exposition au vent. Les modèles chauffés électriquement sont disponibles pour les sites avec accès électrique 110V.\n\n## Conformité réglementaire canadienne\n\nL'isolation des unités chauffées consiste en des panneaux de mousse à cellules fermées intégrés dans la structure des parois, fournissant une valeur R d'environ 6 à 8. Les unités de grade arctique — conçues pour le déploiement au Yukon, aux Territoires du Nord-Ouest, au Nunavut et dans les camps d'extraction de ressources nordiques — utilisent une construction à double paroi avec des radiateurs au diesel et une isolation **R-12**, maintenant des conditions intérieures habitables même à **-50°C**. Ces unités sont également équipées de couvertures chauffantes pour le réservoir de déchets.\n\n## Entretien et maintenance\n\nLa construction hivernale au Canada représente un segment de demande massif. Les projets qui ne peuvent s'arrêter pour l'hiver — construction routière en Alberta, développements de condos à Toronto et Vancouver, travaux de pipeline de GNL dans le nord de la C.-B. — nécessitent un assainissement chauffé de novembre à mars dans la plupart des régions. Les stations de ski, incluant Whistler Blackcomb, Banff Sunshine, Mont-Tremblant et Blue Mountain, déploient des unités chauffées aux zones de base et aux entrées des parcs à neige tout au long de la saison.\n\n## Tarification et livraison\n\nLes festivals d'hiver extérieurs génèrent des pics de demande saisonniers. Le Bal de Neige d'Ottawa, le Carnaval d'hiver de Québec, le Festival du Voyageur de Winnipeg et le festival Ice on Whyte d'Edmonton nécessitent tous des installations sanitaires portatives chauffées pour le personnel et les participants opérant dans des conditions sous zéro pendant des périodes prolongées.\n\nLa location mensuelle des unités chauffées varie de **300 $** à **500 $**, incluant le combustible propane et l'entretien hebdomadaire avec formulation chimique pour temps froid. Les unités de grade arctique commandent un prix premium de **500 $** à **800 $** par mois. La livraison le jour même est disponible dans la plupart des grands marchés, bien que la disponibilité puisse se resserrer fin octobre et en novembre — la réservation anticipée est recommandée.",
+        "priceRange": "$300-$500/month",
+        "image": "/images/products/heated-winter-portable-toilet.jpg",
+        "index": 5,
+        "locale": "fr"
+      },
+      {
+        "name": "Construction",
+        "slug": "construction",
+        "description": "Les chantiers de construction au Canada — des constructions résidentielles et développements commerciaux aux projets routiers et infrastructures de pipeline — constituent le plus grand marché unique pour les services d'assainissement portable. En vertu du Code canadien du travail, partie II, article 9.25, et des réglementations provinciales en matière de santé et sécurité au travail, les employeurs doivent fournir des installations sanitaires adéquates pour tous les travailleurs. Le ratio standard est d'une toilette portative par **10 travailleurs**, entretenue hebdomadairement.\n\n## Pourquoi cette industrie a besoin d'assainissement portable\n\nLa Loi sur la santé et la sécurité au travail de l'Ontario exige des toilettes à **180 mètres** des zones de travail. Le Code SST de l'Alberta spécifie des exigences similaires. La non-conformité peut entraîner des ordres d'arrêt de travail, des amendes pouvant atteindre **100 000 $** par infraction et des retards de projet qui coûtent bien plus que le prix d'un assainissement adéquat. Les toilettes portatives de grade construction résistent aux conditions difficiles des chantiers avec des parois en polyéthylène renforcé, des barres stabilisatrices anti-basculement et des réservoirs surdimensionnés de **70 gallons**.\n\n## Exigences réglementaires\n\nLes grands entrepreneurs généraux canadiens — incluant EllisDon, PCL Construction, Pomerleau, le Groupe Aecon et Bird Construction — budgètent l'assainissement portable comme poste de conditions générales dès la phase de préconstruction. Pour les projets d'infrastructure pluriannuels tels que l'Eglinton Crosstown LRT à Toronto, le REM à Montréal et l'expansion du pipeline Trans Mountain en C.-B., les contrats de location à long terme avec facturation mensuelle et nombre d'unités flexible offrent l'approche la plus rentable.\n\n## Types d'unités recommandés\n\nLa construction hivernale dans les Prairies, en Ontario, au Québec et dans les Maritimes nécessite des toilettes portatives chauffées fonctionnant jusqu'à **-40°C**. Les unités chauffées empêchent le gel du réservoir, maintiennent les distributeurs de désinfectant fonctionnels et fournissent des conditions utilisables pour les travailleurs durant les quarts sous zéro. Les locations de toilettes portatives de chantier varient généralement de **150 $** à **250 $** par mois, avec des rabais sur volume pour les commandes de 20 unités et plus.",
+        "image": "/images/industries/construction.jpg",
+        "index": 0,
+        "locale": "fr"
+      },
+      {
+        "name": "Mariages et Événements Spéciaux",
+        "slug": "mariages-evenements",
+        "description": "Les mariages et événements spéciaux extérieurs au Canada comptent de plus en plus sur l'assainissement portable premium — des remorques de toilettes de luxe avec toilettes en porcelaine à chasse d'eau, climatisation et plancher de style bois franc pour les cérémonies élégantes aux vignobles, aux unités standard bien entretenues pour les célébrations communautaires. Le choix de l'assainissement portable affecte directement l'expérience des invités, en faisant l'une des décisions logistiques les plus importantes de la planification d'événements extérieurs.\n\n## Pourquoi cette industrie a besoin d'assainissement portable\n\nLes remorques de toilettes de luxe sont devenues l'attente standard pour les mariages extérieurs haut de gamme aux fermes, domaines, vignobles et propriétés riveraines. Une remorque de **2 stations** avec eau chaude et froide courante, miroirs de courtoisie et climatisation intérieure accueille 100 à 150 invités à une réception de 4 heures — conformément à la recommandation de la **PSAI** d'une station par 50 invités. Les événements avec service d'alcool nécessitent une capacité accrue : la recommandation monte à une unité par 40 invités lorsque le service de bar est inclus, car la consommation d'alcool augmente l'utilisation des toilettes d'environ **25 pour cent**.\n\n## Exigences réglementaires\n\nLa plupart des lieux de mariage canadiens sans installations sanitaires permanentes — fermes de l'Ontario, domaines des Laurentides, vignobles du Niagara et de l'Okanagan, propriétés riveraines de Muskoka et des Maritimes — exigent un assainissement portable dans le cadre des exigences municipales de permis d'événements. Le Bureau des événements spéciaux de Toronto, la division des permis de Vancouver et le Bureau des Festivals de Montréal examinent tous les plans sanitaires durant le processus de demande.\n\n## Types d'unités recommandés\n\nAu-delà des remorques de luxe, les forfaits sanitaires pour mariages incluent typiquement une unité accessible par 20 unités standard (exigée par la LAPHO et la LCA), des stations de lavage des mains portatives près des zones de service alimentaire et un service de préposé pour les réceptions de plusieurs heures. La haute saison de mariage s'étend de mai à octobre, avec des délais de réservation de 3 à 6 mois pour la disponibilité des remorques de luxe. Les prix pour une remorque de **2 stations** varient de **1 200 $** à **1 800 $** pour une location de fin de semaine incluant livraison, installation, générateur, eau douce et un service de vidange.",
+        "image": "/images/industries/weddings-events.jpg",
+        "index": 1,
+        "locale": "fr"
+      },
+      {
+        "name": "Festivals et Concerts",
+        "slug": "festivals-concerts",
+        "description": "La scène festivalière vibrante du Canada — d'Osheaga à Montréal et du Stampede de Calgary au Bluesfest d'Ottawa et au Folk Festival de Vancouver — nécessite des déploiements sanitaires portables à grande échelle qui exigent une planification minutieuse, une logistique rapide et un entretien continu. Un festival d'une journée attirant **10 000 participants** nécessite typiquement 50 à 100 toilettes portatives et plus, entretenues deux fois par jour. Les festivals de plusieurs jours comme le Stampede de Calgary (**10 jours**, 1,2 million de visiteurs) nécessitent des centaines d'unités avec des rotations de pompage nocturnes.\n\n## Pourquoi cette industrie a besoin d'assainissement portable\n\nLes permis d'événements municipaux imposent des ratios minimum toilettes-participants, et les inspecteurs sanitaires effectuent des vérifications de conformité sur place. Les lignes directrices de la **PSAI** recommandent une unité par **50 participants** pour les événements de **4 heures** sans alcool, augmentant à une par 40 avec service d'alcool et une par 35 pour les événements de toute la journée de plus de **8 heures**. Les unités accessibles doivent être déployées au ratio d'environ une unité accessible par 20 unités standard.\n\n## Exigences réglementaires\n\nLe déploiement de festival nécessite une planification stratégique du placement bien à l'avance. Les unités doivent être distribuées à travers le site — typiquement positionnées près des zones de scène, des vendeurs alimentaires, des entrées/sorties et des sections VIP. Les stations de lavage des mains doivent être co-localisées avec les groupes de toilettes portatives et positionnées adjacentes aux zones de vendeurs alimentaires, conformément à la Loi sur la protection et la promotion de la santé de l'Ontario, la Food Safety Act de la C.-B. et les réglementations du MAPAQ au Québec.\n\n## Types d'unités recommandés\n\nLes célébrations de la fête du Canada à travers le pays, les foires d'exposition provinciales, les festivals de musique du Halifax Pop Explosion au Rifflandia de Victoria, les festivals gastronomiques et culturels génèrent tous des pics de demande saisonniers de mai à septembre. Les délais de réservation de 3 à 6 mois sont recommandés pour les grands festivals, les événements établis sécurisant leurs contrats 12 mois à l'avance. La tarification des déploiements à l'échelle des festivals est généralement négociée comme forfait basé sur le nombre d'unités, la fréquence d'entretien, la durée et la complexité logistique.",
+        "image": "/images/industries/festivals-concerts.jpg",
+        "index": 2,
+        "locale": "fr"
+      },
+      {
+        "name": "Production Cinématographique et Télévisuelle",
+        "slug": "production-cine-tele",
+        "description": "Les productions cinématographiques et télévisuelles tournant en extérieur au Canada — du quartier des studios de Toronto au Hollywood du Nord de Vancouver en passant par l'industrie VFX en plein essor de Montréal — nécessitent des installations sanitaires portatives comme composante essentielle de leur infrastructure de campement de base. Contrairement aux déploiements de construction ou événementiels, l'assainissement portable pour les productions cinématographiques doit respecter des exigences syndicales spécifiques et différencier les installations pour l'équipe et les talents.\n\n## Pourquoi cette industrie a besoin d'assainissement portable\n\nLes ententes collectives de l'IATSE, qui régissent la majorité de la production professionnelle de films et de télévision au Canada, spécifient des exigences sanitaires minimales pour les installations de l'équipe. Ces ententes exigent généralement des unités de luxe à chasse d'eau ou des remorques de luxe plutôt que des toilettes portatives chimiques standard. Les journées de tournage de 12 à **14 heures** rendent des installations confortables importantes pour le bien-être de l'équipe.\n\n## Exigences réglementaires\n\nLa configuration typique de campement de base comprend deux à quatre unités de luxe à chasse d'eau pour l'équipe générale, une remorque de toilettes de luxe désignée pour les talents (acteurs, réalisateur, producteurs), une unité accessible conforme à la LAPHO et à la LCA, et une à deux stations de lavage des mains positionnées près des services de restauration et de traiteur. Pour les productions de longs métrages à grande échelle avec plus de 150 membres d'équipe, le nombre d'unités augmente proportionnellement.\n\n## Types d'unités recommandés\n\nLes productions tournant dans des lieux éloignés — scènes de nature dans le nord de l'Ontario, pièces d'époque rurales dans les Maritimes, emplacements montagneux dans l'intérieur de la C.-B. — nécessitent des unités autonomes avec réservoirs d'eau douce embarqués. Les commissions du cinéma provinciales en Ontario (Ontario Creates), en C.-B. (Creative BC) et au Québec (SODEC) incluent la logistique d'assainissement portable dans leurs ressources de soutien à la production. Le Bureau du cinéma de Toronto, la Commission du film de Vancouver et le Bureau du cinéma de Montréal peuvent aider à la coordination des permis.\n\nLes séries télévisées à long tournage nécessitent des contrats de location mensuels avec entretien hebdomadaire. Les longs métrages avec des calendriers de tournage de 6 à 12 semaines négocient généralement des forfaits de production à tarif fixe. Un forfait typique de campement de base pour un film indépendant coûte de **2 000 $** à **5 000 $** par mois, tandis que les productions de grands studios peuvent dépasser **10 000 $** mensuellement.",
+        "image": "/images/industries/film-tv-production.jpg",
+        "index": 3,
+        "locale": "fr"
+      },
+      {
+        "name": "Municipal et Gouvernemental",
+        "slug": "municipal-gouvernement",
+        "description": "Les municipalités et agences gouvernementales canadiennes s'approvisionnent en services sanitaires portables pour les parcs publics, sentiers récréatifs, opérations de secours en cas de catastrophe, bureaux de vote et événements civiques. L'approvisionnement municipal suit des processus compétitifs de **demandes de propositions** (DP) régis par les lois provinciales sur l'approvisionnement et les seuils de l'AECG exigeant un approvisionnement ouvert pour les contrats dépassant environ **350 000 $** CAD.\n\n## Pourquoi cette industrie a besoin d'assainissement portable\n\nParcs Canada déploie des toilettes portatives aux points de départ des sentiers, terrains de camping, aires de jour et centres de visiteurs à travers le réseau de parcs nationaux — de Banff et Jasper dans les Rocheuses aux Hautes-Terres du Cap-Breton en Nouvelle-Écosse et Gros Morne à Terre-Neuve. Les agences de parcs provinciaux dans chaque province maintiennent des contrats saisonniers d'assainissement portable, avec des unités déployées de mai à octobre dans la plupart des régions.\n\n## Exigences réglementaires\n\nLa gestion des urgences représente une application gouvernementale critique. Les catastrophes naturelles au Canada — feux de forêt en C.-B. et en Alberta, inondations le long de la rivière Rouge au Manitoba et du Saint-Laurent au Québec, tempêtes de verglas en Ontario et dans les Maritimes — créent une demande urgente d'assainissement portable à déploiement rapide dans les centres d'évacuation, camps de secours et sites d'hébergement temporaire. Gestion des urgences C.-B., l'Agence de gestion des urgences de l'Alberta, le Bureau du commissaire aux incendies et de la gestion des situations d'urgence de l'Ontario et le Ministère de la Sécurité publique du Québec maintiennent tous des contrats préétablis garantissant un déploiement dans les 24 à **48 heures**.\n\n## Types d'unités recommandés\n\nLes élections génèrent une demande prévisible pour les toilettes portatives aux bureaux de vote, événements de campagne et installations de dépouillement. Services publics et Approvisionnement Canada (SPAC) maintient des offres à commandes pour les services d'assainissement portable disponibles à tous les ministères fédéraux. Les contrats municipaux durent généralement de **un à trois ans** avec options de renouvellement, et exigent la certification **CNESST** ou WCB provinciale, une assurance responsabilité minimale de 5 M$, la certification de transporteur de déchets autorisé et la conformité aux réglementations environnementales.",
+        "image": "/images/industries/municipal-government.jpg",
+        "index": 4,
+        "locale": "fr"
+      },
+      {
+        "name": "Sports et Loisirs",
+        "slug": "sports-loisirs",
+        "description": "Les installations sportives extérieures, ligues récréatives et événements athlétiques au Canada nécessitent un assainissement portable fiable — des terrains de baseball pour les jeunes et terrains de soccer communautaires aux parcours de marathon et transitions de triathlon. La demande est à la fois saisonnière (printemps à automne) et événementielle, avec des compétitions athlétiques majeures créant des périodes d'utilisation concentrée à fort achalandage.\n\n## Pourquoi cette industrie a besoin d'assainissement portable\n\nLes marathons et événements de course nécessitent des unités positionnées à intervalles réguliers le long du parcours. Le calcul standard est une toilette portative par **75 coureurs** à la zone de départ, plus des unités tous les **3 à 5 kilomètres**. Les grands événements de course canadiens — incluant le Marathon Scotiabank de Toronto (**30 000 coureurs**), le Marathon BMO de Vancouver (15 000 coureurs) et le Marathon de Montréal — déploient 200 à **500 unités** à travers les zones de départ, les points de contrôle et les zones d'arrivée.\n\n## Exigences réglementaires\n\nLes ligues sportives communautaires représentent une demande saisonnière stable. Les départements de parcs municipaux maintiennent des contrats saisonniers de toilettes portatives pour les terrains sportifs publics utilisés par les ligues de soccer, baseball, balle molle, cricket et rugby. Le déploiement typique est d'une à deux unités par complexe de terrains, entretenu hebdomadairement d'avril à octobre. Plusieurs départements de loisirs regroupent l'assainissement portable dans leurs contrats annuels de maintenance.\n\n## Types d'unités recommandés\n\nLes tournois de golf, les compétitions de ski FIS aux stations de la C.-B. et du Québec, les bonspiels de curling extérieurs, les régates d'aviron et les événements cyclistes génèrent tous une demande temporaire. Les toilettes portatives de sites sportifs doivent résister à une utilisation concentrée durant des périodes comprimées — la mi-temps d'un match de soccer de 5 000 personnes génère un achalandage que les calendriers d'entretien standard ne peuvent anticiper. Des unités spécifiques aux événements avec nettoyage pré-événement amélioré et vérifications en cours d'événement sont recommandées pour les grandes compétitions. Plusieurs fournisseurs offrent des forfaits pour événements sportifs avec unités pré-positionnées stratégiquement, équipes de nettoyage en cours d'événement et démontage post-événement.",
+        "image": "/images/industries/sports-recreation.jpg",
+        "index": 5,
+        "locale": "fr"
+      },
+      {
+        "name": "Agriculture et Sites Ruraux",
+        "slug": "agriculture-rural",
+        "description": "Les opérations agricoles à travers les régions agricoles du Canada — de la récolte de céréales en Saskatchewan à la cueillette de fruits dans la vallée de l'Okanagan en C.-B. et la production de sirop d'érable au Québec — nécessitent un assainissement portable pour les travailleurs saisonniers et les visiteurs de fermes. Les exigences réglementaires, les obligations de bien-être des travailleurs et les attentes des visiteurs d'agritourisme alimentent la demande.\n\n## Pourquoi cette industrie a besoin d'assainissement portable\n\nEn vertu des lois fédérales et provinciales de protection des travailleurs agricoles, les employeurs doivent fournir des installations sanitaires pour tous les travailleurs, incluant les quelque 60 000 travailleurs étrangers temporaires qui arrivent annuellement dans le cadre du Programme des travailleurs agricoles saisonniers (PTAS) et du Programme des travailleurs étrangers temporaires (PTET). Les inspections de logement d'Emploi et Développement social Canada (EDSC) pour les fermes approuvées vérifient spécifiquement la disponibilité, la propreté et la fréquence d'entretien des toilettes portatives comme condition de participation au programme.\n\n## Exigences réglementaires\n\nLes opérations de vente à la ferme, les fermes d'autocueillette, les labyrinthes de maïs, les champs de citrouilles et les sites d'agritourisme nécessitent des toilettes portatives pour servir les clients. Le pays vinicole de l'Okanagan en C.-B., le comté de Prince Edward en Ontario, les cabanes à sucre des Laurentides au Québec et les vergers de la vallée d'Annapolis en Nouvelle-Écosse déploient tous des toilettes portatives durant les saisons de pointe. Le Festival des baies d'Abbotsford, le Festival du vin et du raisin du Niagara et d'innombrables événements de récolte d'automne nécessitent un assainissement portable de niveau événementiel.\n\n## Types d'unités recommandés\n\nLes emplacements ruraux éloignés présentent des défis de livraison et d'entretien uniques. Plusieurs fournisseurs facturent des suppléments de distance au-delà de 50 kilomètres de leur dépôt — typiquement **2 $** à **4 $** par kilomètre — et peuvent limiter la fréquence d'entretien à bihebdomadaire pour les emplacements au-delà de 100 kilomètres. Les dépôts satellites dans les régions agricoles aident à réduire ces coûts.\n\nLes opérations agricoles à grande échelle — parcs d'engraissement en Alberta, construction d'élévateurs à grain en Saskatchewan, complexes de serres à Leamington en Ontario — nécessitent de multiples unités positionnées à travers des propriétés vastes. La location mensuelle varie de **125 $** à **250 $** par unité, avec des suppléments de livraison rurale de **50 $** à **200 $** selon la distance.",
+        "image": "/images/industries/agriculture-rural.jpg",
+        "index": 6,
+        "locale": "fr"
+      },
+      {
+        "name": "Secours en Cas de Catastrophe et Intervention d'Urgence",
+        "slug": "urgence-catastrophe",
+        "description": "Les catastrophes naturelles et urgences au Canada — feux de forêt en C.-B. et en Alberta, inondations au Manitoba et au Québec, tempêtes de verglas en Ontario et dans les Maritimes, et événements météorologiques arctiques dans les Territoires — créent une demande urgente d'assainissement portable dans les centres d'évacuation, camps de secours, sites d'hébergement temporaire et centres d'opérations d'urgence. La rapidité et la fiabilité du déploiement affectent directement la santé, la dignité et le moral des populations déplacées et des intervenants d'urgence.\n\n## Pourquoi cette industrie a besoin d'assainissement portable\n\nGestion des urgences C.-B., l'Agence de gestion des urgences de l'Alberta, le Bureau du commissaire aux incendies et de la gestion des situations d'urgence de l'Ontario et le Ministère de la Sécurité publique du Québec maintiennent des offres à commandes préétablies avec des fournisseurs d'assainissement portable. Ces contrats garantissent un déploiement dans les **24 heures** suivant l'activation — et dans certains cas dans les **12 heures** pour les évacuations prioritaires.\n\n## Exigences réglementaires\n\nLa Croix-Rouge canadienne inclut l'assainissement portable dans ses cadres logistiques d'intervention en cas de catastrophe. Durant la saison des feux de forêt de 2023 en C.-B., qui a déplacé plus de 30 000 résidents, les déploiements d'urgence ont dépassé **500 unités** à travers plusieurs centres d'évacuation dans les régions de l'Okanagan et de Shuswap. Les inondations de 2024 dans la région de Calgary ont déclenché des déploiements rapides similaires.\n\n## Types d'unités recommandés\n\nLes déploiements de catastrophe ont des exigences uniques. Les unités doivent être livrées et opérationnelles en heures, pas en jours. L'entretien doit être quotidien ou biquotidien en raison de l'utilisation élevée par unité. Les unités accessibles sont critiques — les populations déplacées incluent des personnes âgées, des personnes handicapées et des individus avec des conditions médicales. Les unités chauffées sont essentielles pour les évacuations hivernales.\n\nLes opérations de nettoyage post-catastrophe nécessitent également un assainissement portable pour les équipes de remédiation des dommages. Les contrats d'urgence incluent typiquement des primes de réponse rapide de 25 à **50 pour cent** au-dessus des tarifs standard. Les agences gouvernementales financent l'assainissement d'urgence par les programmes provinciaux d'aide financière en cas de catastrophe et le programme fédéral des Accords d'aide financière en cas de catastrophe (AAFCC).",
+        "image": "/images/industries/disaster-emergency.jpg",
+        "index": 7,
+        "locale": "fr"
+      }
+    ]
+  }
+]

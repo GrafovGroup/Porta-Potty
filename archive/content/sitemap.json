@@ -1,0 +1,798 @@
+{
+  "/": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/contact": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/contact": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/free-cost-calculator": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/faq": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/faq": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/privacy": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/confidentialite": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/terms": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/conditions": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/products": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/industries": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/cities": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/produits": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/industries": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/villes": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/about": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/a-propos": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/best-porta-potty-rental-companies-canada": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/meilleures-compagnies-toilettes-portatives-canada": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/buy-portable-toilet-canada": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/acheter-toilette-portative-canada": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/blog": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/blogue": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/blog/how-many-portable-toilets-for-event": {
+    "lastmod": "2026-04-19T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/blogue/combien-toilettes-portatives-evenement": {
+    "lastmod": "2026-04-19T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/blog/construction-portable-toilet-regulations-canada": {
+    "lastmod": "2026-04-19T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/blogue/reglementations-toilettes-portatives-chantier-canada": {
+    "lastmod": "2026-04-19T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/blog/heated-portable-toilets-winter-guide": {
+    "lastmod": "2026-04-19T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/blogue/toilettes-portatives-chauffees-guide-hiver": {
+    "lastmod": "2026-04-19T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/blog/accessible-portable-toilet-requirements-canada": {
+    "lastmod": "2025-11-08T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/blogue/exigences-toilettes-portatives-accessibles-canada": {
+    "lastmod": "2025-11-08T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/portable-toilet-rental-cost": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/cout-location-toilette-portative": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/luxury-restroom-trailer-rental": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/location-remorque-toilettes-luxe": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/construction-toilet-rental": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/location-toilette-chantier": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/event-portable-toilet-rental": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/location-toilette-portative-evenement": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/wedding-portable-toilet": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/toilette-portative-mariage": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/heated-portable-toilet-rental": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/location-toilette-portative-chauffee": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/portable-hand-wash-station-rental": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/location-station-lavage-mains": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/accessible-portable-toilet": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/toilette-portative-accessible": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/restroom-trailer-rental": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/location-remorque-sanitaire": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/porta-potty-rental-near-me": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/location-toilette-portative-pres-de-moi": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/porta-potty-rental-companies": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/compagnies-location-toilette-portative": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/porta-potty-rental-cost-per-day": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/cout-toilette-portative-par-jour": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/monthly-porta-potty-rental-cost": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/cout-mensuel-toilette-portative": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/same-day-porta-potty-rental": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/location-toilette-portative-jour-meme": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/porta-potty-with-shower-rental": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/location-toilette-portative-avec-douche": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/affordable-porta-potty-rental": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/location-toilette-portative-abordable": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/chemical-toilet-rental-quebec": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/location-toilette-chimique": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/chemical-toilet-rental-prices-quebec": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/prix-location-toilette-chimique": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/standard-portable-toilet": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/toilette-portative-standard": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/deluxe-flushable-unit": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/unite-luxe-chasse-eau": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/wheelchair-accessible-unit": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/unite-accessible-fauteuil-roulant": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/luxury-restroom-trailer": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/remorque-toilettes-luxe": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/construction-portable-toilet": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/toilette-portative-chantier": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/heated-winter-portable-toilet": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/toilette-portative-chauffee-hiver": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/hand-wash-station": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/station-lavage-mains": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/event-portable-toilet": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/toilette-portative-evenementielle": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/septic-pumping-service": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/service-pompage-septique": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/construction": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/construction": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/weddings-events": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/mariages-evenements": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/festivals-concerts": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/festivals-concerts": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/film-tv-production": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/production-cine-tele": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/municipal-government": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/municipal-gouvernement": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/sports-recreation": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/sports-loisirs": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/agriculture-rural": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/agriculture-rural": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/disaster-emergency": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/urgence-catastrophe": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/toronto": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/toronto": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/ottawa": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/ottawa": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/mississauga": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/mississauga": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/brampton": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/brampton": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/hamilton": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/hamilton": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/london-on": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/london-on": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/kitchener": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/kitchener": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/windsor": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/windsor": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/niagara-falls": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/niagara-falls": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/barrie": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/barrie": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/guelph": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/guelph": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/kingston": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/kingston": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/oakville": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/oakville": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/markham": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/markham": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/vaughan": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/vaughan": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/vancouver": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/vancouver": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/surrey": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/surrey": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/burnaby": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/burnaby": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/victoria": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/victoria": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/kelowna": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/kelowna": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/calgary": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/calgary": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/edmonton": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/edmonton": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/red-deer": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/red-deer": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/montreal": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/montreal": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/quebec-city": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/quebec-city": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/laval": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/laval": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/gatineau": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/gatineau": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/winnipeg": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/winnipeg": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/saskatoon": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/saskatoon": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/regina": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/regina": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/halifax": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/halifax": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/saint-john": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/saint-john": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/moncton": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/moncton": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/st-johns": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/st-johns": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/charlottetown": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/charlottetown": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/oshawa": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/oshawa": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/st-catharines": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/st-catharines": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/cambridge": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/cambridge": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/thunder-bay": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/thunder-bay": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/sudbury": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/sudbury": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/abbotsford": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/abbotsford": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/nanaimo": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/nanaimo": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/lethbridge": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/lethbridge": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/sherbrooke": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/sherbrooke": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/trois-rivieres": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/trois-rivieres": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fredericton": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/fredericton": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/peterborough": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/peterborough": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/brantford": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  },
+  "/fr/brantford": {
+    "lastmod": "2026-07-01T00:00:00.000Z",
+    "alternates": {}
+  }
+}

@@ -1,0 +1,408 @@
+[
+  {
+    "path": "/privacy",
+    "url": "https://porta-potty.ca/privacy",
+    "language": "en",
+    "type": "legal",
+    "source": "site/privacy/index.html",
+    "seo": {
+      "title": "Privacy Policy",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Privacy policy for Porta-Potty.ca. How we collect, use, and protect your personal information."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "ucfL5NP9OVjhSjiaTIrWViuswoA_Hv-AgXG5sOr3Pjk"
+        },
+        {
+          "property": "og:title",
+          "content": "Privacy Policy"
+        },
+        {
+          "property": "og:description",
+          "content": "Privacy policy for Porta-Potty.ca. How we collect, use, and protect your personal information."
+        },
+        {
+          "property": "og:url",
+          "content": "https://porta-potty.ca/privacy"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Porta-Potty.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://porta-potty.ca/images/hero.jpg"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Privacy Policy"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Privacy Policy"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Privacy policy for Porta-Potty.ca. How we collect, use, and protect your personal information."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://porta-potty.ca/images/hero.jpg"
+        }
+      ],
+      "canonical": "https://porta-potty.ca/privacy",
+      "alternates": {
+        "en-CA": "https://porta-potty.ca/privacy",
+        "fr-CA": "https://porta-potty.ca/fr/confidentialite",
+        "x-default": "https://porta-potty.ca/privacy"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Privacy Policy"
+        },
+        {
+          "level": 2,
+          "text": "Information We Collect"
+        },
+        {
+          "level": 2,
+          "text": "How We Use Your Information"
+        },
+        {
+          "level": 2,
+          "text": "Data Protection"
+        },
+        {
+          "level": 2,
+          "text": "Third-Party Sharing"
+        },
+        {
+          "level": 2,
+          "text": "Your Rights"
+        },
+        {
+          "level": 2,
+          "text": "Contact"
+        },
+        {
+          "level": 2,
+          "text": "Get Your Free Quote in Minutes"
+        },
+        {
+          "level": 4,
+          "text": "Unit Types"
+        },
+        {
+          "level": 4,
+          "text": "Service Areas"
+        },
+        {
+          "level": 4,
+          "text": "Company"
+        },
+        {
+          "level": 4,
+          "text": "Popular Searches"
+        }
+      ],
+      "structuredData": []
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "427195948bdd9c8a",
+      "footer": "b871b9334b50f510",
+      "skip": "d470781182df502c"
+    },
+    "switch": "/fr/confidentialite",
+    "copy": "Home Privacy Policy\n# Privacy Policy\nGet a Free Quote (855) 54-POTTY (547-6889)\nLast updated: 2026-12-16\nPorta-Potty.ca is committed to protecting your privacy. This policy describes how we collect, use, and safeguard your personal information when you use our website and services.\n## Information We Collect\nWe collect information you provide through our quote request forms, including name, email, phone number, city, and project details. We also automatically collect certain data such as IP addresses, browser type, and pages visited through cookies and analytics tools.\n## How We Use Your Information\nWe use your information to:\n- Connect you with local portable sanitation providers\n- Process and respond to your quote requests\n- Improve our website and services\n- Send relevant communications about our services\n- Comply with legal obligations\n## Data Protection\nWe employ industry-standard security measures to protect your personal information. Your data is encrypted in transit and at rest, and access is limited to authorized personnel only.\n## Third-Party Sharing\nWe share your quote request information with relevant local portable sanitation providers to fulfill your request. We do not sell your personal information to third parties for marketing purposes.\n## Your Rights\nUnder Canadian privacy legislation (PIPEDA), you have the right to access, correct, and request deletion of your personal information. You may also opt out of marketing communications at any time.\n## Contact\nFor privacy inquiries, contact us at info@porta-potty.ca or call (855) 54-POTTY (547-6889).\n## Get Your Free Quote in Minutes\nTell us about your project and we'll prepare a custom quote with delivery, setup and weekly servicing included. Same-day delivery available.\nRequest Free Quote (855) 54-POTTY (547-6889)",
+    "links": [
+      {
+        "href": "/",
+        "text": "Home"
+      },
+      {
+        "href": "/contact",
+        "text": "Get a Free Quote"
+      },
+      {
+        "href": "tel:+18555476889",
+        "text": "(855) 54-POTTY (547-6889)"
+      },
+      {
+        "href": "mailto:info@porta-potty.ca",
+        "text": "info@porta-potty.ca"
+      },
+      {
+        "href": "tel:+18555476889",
+        "text": "(855) 54-POTTY (547-6889)"
+      },
+      {
+        "href": "/contact",
+        "text": "Request Free Quote"
+      },
+      {
+        "href": "tel:+18555476889",
+        "text": "(855) 54-POTTY (547-6889)"
+      }
+    ],
+    "media": [
+      {
+        "alt": "",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fcta-bg.jpg&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fcta-bg.jpg&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fcta-bg.jpg&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fcta-bg.jpg&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fcta-bg.jpg&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fcta-bg.jpg&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fcta-bg.jpg&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fcta-bg.jpg&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fcta-bg.jpg&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/cta-bg.jpg"
+      }
+    ],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": []
+  },
+  {
+    "path": "/terms",
+    "url": "https://porta-potty.ca/terms",
+    "language": "en",
+    "type": "legal",
+    "source": "site/terms/index.html",
+    "seo": {
+      "title": "Terms of Service",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Terms of service for Porta-Potty.ca. Terms and conditions for our portable sanitation services."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "ucfL5NP9OVjhSjiaTIrWViuswoA_Hv-AgXG5sOr3Pjk"
+        },
+        {
+          "property": "og:title",
+          "content": "Terms of Service"
+        },
+        {
+          "property": "og:description",
+          "content": "Terms of service for Porta-Potty.ca. Terms and conditions for our portable sanitation services."
+        },
+        {
+          "property": "og:url",
+          "content": "https://porta-potty.ca/terms"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Porta-Potty.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://porta-potty.ca/images/hero.jpg"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Terms of Service"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Terms of Service"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Terms of service for Porta-Potty.ca. Terms and conditions for our portable sanitation services."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://porta-potty.ca/images/hero.jpg"
+        }
+      ],
+      "canonical": "https://porta-potty.ca/terms",
+      "alternates": {
+        "en-CA": "https://porta-potty.ca/terms",
+        "fr-CA": "https://porta-potty.ca/fr/conditions",
+        "x-default": "https://porta-potty.ca/terms"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Terms of Service"
+        },
+        {
+          "level": 2,
+          "text": "Service Description"
+        },
+        {
+          "level": 2,
+          "text": "User Responsibilities"
+        },
+        {
+          "level": 2,
+          "text": "Provider Relationships"
+        },
+        {
+          "level": 2,
+          "text": "Limitation of Liability"
+        },
+        {
+          "level": 2,
+          "text": "Modifications"
+        },
+        {
+          "level": 2,
+          "text": "Contact"
+        },
+        {
+          "level": 2,
+          "text": "Get Your Free Quote in Minutes"
+        },
+        {
+          "level": 4,
+          "text": "Unit Types"
+        },
+        {
+          "level": 4,
+          "text": "Service Areas"
+        },
+        {
+          "level": 4,
+          "text": "Company"
+        },
+        {
+          "level": 4,
+          "text": "Popular Searches"
+        }
+      ],
+      "structuredData": []
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "427195948bdd9c8a",
+      "footer": "b871b9334b50f510",
+      "skip": "d470781182df502c"
+    },
+    "switch": "/fr/conditions",
+    "copy": "Home Terms of Service\n# Terms of Service\nGet a Free Quote (855) 54-POTTY (547-6889)\nLast updated: 2026-12-16\nBy using Porta-Potty.ca, you agree to these terms of service. Please read them carefully before using our platform.\n## Service Description\nPorta-Potty.ca provides portable sanitation rental services across Canada including delivery, setup, weekly servicing, and pickup.\n## User Responsibilities\nUsers must:\n- Provide accurate information when requesting quotes\n- Comply with all applicable laws and regulations\n- Be at least 18 years of age to use our services\n- Not misuse or attempt to disrupt our platform\n## Provider Relationships\nPorta-Potty.ca provides portable sanitation rental services directly. We are responsible for the quality, timeliness, and condition of all units and servicing delivered under our rental agreements.\n## Limitation of Liability\nPorta-Potty.ca provides its services on an “as-is” basis. We are not liable for any direct, indirect, incidental, or consequential damages arising from the use of our services.\n## Modifications\nWe reserve the right to modify these terms at any time. Continued use of our platform after changes constitutes acceptance of the modified terms.\n## Contact\nFor questions about these terms, contact us at info@porta-potty.ca or call (855) 54-POTTY (547-6889).\n## Get Your Free Quote in Minutes\nTell us about your project and we'll prepare a custom quote with delivery, setup and weekly servicing included. Same-day delivery available.\nRequest Free Quote (855) 54-POTTY (547-6889)",
+    "links": [
+      {
+        "href": "/",
+        "text": "Home"
+      },
+      {
+        "href": "/contact",
+        "text": "Get a Free Quote"
+      },
+      {
+        "href": "tel:+18555476889",
+        "text": "(855) 54-POTTY (547-6889)"
+      },
+      {
+        "href": "mailto:info@porta-potty.ca",
+        "text": "info@porta-potty.ca"
+      },
+      {
+        "href": "tel:+18555476889",
+        "text": "(855) 54-POTTY (547-6889)"
+      },
+      {
+        "href": "/contact",
+        "text": "Request Free Quote"
+      },
+      {
+        "href": "tel:+18555476889",
+        "text": "(855) 54-POTTY (547-6889)"
+      }
+    ],
+    "media": [
+      {
+        "alt": "",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fcta-bg.jpg&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fcta-bg.jpg&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fcta-bg.jpg&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fcta-bg.jpg&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fcta-bg.jpg&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fcta-bg.jpg&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fcta-bg.jpg&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fcta-bg.jpg&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fcta-bg.jpg&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/cta-bg.jpg"
+      }
+    ],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": []
+  }
+]

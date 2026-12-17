@@ -1,0 +1,240 @@
+[
+  {
+    "path": "/fr/a-propos",
+    "url": "https://porta-potty.ca/fr/a-propos",
+    "language": "fr",
+    "type": "company",
+    "source": "site/fr/a-propos/index.html",
+    "seo": {
+      "title": "À propos — Location de Toilettes Chimiques Canada",
+      "htmlLang": "fr-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Porta-Potty.ca fournit la location de toilettes portatives et toilettes chimiques dans 49 villes canadiennes — toutes les 10 provinces."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "ucfL5NP9OVjhSjiaTIrWViuswoA_Hv-AgXG5sOr3Pjk"
+        },
+        {
+          "property": "og:title",
+          "content": "À propos — Location de Toilettes Chimiques Canada"
+        },
+        {
+          "property": "og:description",
+          "content": "Porta-Potty.ca fournit la location de toilettes portatives et toilettes chimiques dans 49 villes canadiennes — toutes les 10 provinces."
+        },
+        {
+          "property": "og:url",
+          "content": "https://porta-potty.ca/fr/a-propos"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Porta-Potty.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "fr_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://porta-potty.ca/images/hero.jpg"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "À propos — Location de Toilettes Chimiques Canada"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "À propos — Location de Toilettes Chimiques Canada"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Porta-Potty.ca fournit la location de toilettes portatives et toilettes chimiques dans 49 villes canadiennes — toutes les 10 provinces."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://porta-potty.ca/images/hero.jpg"
+        }
+      ],
+      "canonical": "https://porta-potty.ca/fr/a-propos",
+      "alternates": {
+        "en-CA": "https://porta-potty.ca/about",
+        "fr-CA": "https://porta-potty.ca/fr/a-propos",
+        "x-default": "https://porta-potty.ca/about"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "À propos de Porta-Potty.ca"
+        },
+        {
+          "level": 2,
+          "text": "Notre mission"
+        },
+        {
+          "level": 2,
+          "text": "Une expertise de l'industrie digne de confiance"
+        },
+        {
+          "level": 2,
+          "text": "Pourquoi choisir Porta-Potty.ca"
+        },
+        {
+          "level": 3,
+          "text": "Couverture d'un océan à l'autre"
+        },
+        {
+          "level": 3,
+          "text": "Conformité réglementaire"
+        },
+        {
+          "level": 3,
+          "text": "Service fiable"
+        },
+        {
+          "level": 3,
+          "text": "Conseils d'experts"
+        },
+        {
+          "level": 3,
+          "text": "Équipement de qualité"
+        },
+        {
+          "level": 3,
+          "text": "Tarification transparente"
+        },
+        {
+          "level": 2,
+          "text": "Service bilingue"
+        },
+        {
+          "level": 2,
+          "text": "Obtenez Votre Soumission en Quelques Minutes"
+        },
+        {
+          "level": 4,
+          "text": "Types d'Unités"
+        },
+        {
+          "level": 4,
+          "text": "Zones de Service"
+        },
+        {
+          "level": 4,
+          "text": "Entreprise"
+        },
+        {
+          "level": 4,
+          "text": "Recherches populaires"
+        }
+      ],
+      "structuredData": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://porta-potty.ca/fr"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "À propos",
+              "item": "https://porta-potty.ca/fr/a-propos"
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "ac31f1ea32ea86fd",
+      "footer": "a8f1acd87a11635d",
+      "skip": "3c3904c8b75ba635"
+    },
+    "switch": "/about",
+    "copy": "Accueil À propos\n# À propos de Porta-Potty.ca\nLe fournisseur canadien d'assainissement portable — un service fiable d'un océan à l'autre.\nSoumission gratuite (855) 54-POTTY (547-6889)\n## Notre mission\nPorta-Potty.ca a été créé pour résoudre un problème simple : trouver une location fiable de toilettes portatives au Canada ne devrait pas être compliqué. Que vous soyez un entrepreneur général gérant un chantier de 200 travailleurs, un planificateur d'événements coordonnant l'assainissement pour un festival de 10 000 personnes, ou un propriétaire organisant un mariage extérieur — vous méritez des soumissions rapides, une tarification transparente et un service fiable.\nNous fournissons des services d'assainissement portable dans plus de 48 villes canadiennes dans les 10 provinces. Nous maintenons une élimination des déchets autorisée, une assurance responsabilité commerciale et des camions aspirateurs entretenus selon les normes environnementales provinciales.\nDe unités standard de chantier à 125 $/mois aux remorques de toilettes de luxe avec toilettes en porcelaine et climatisation de 800 $ à 3 000 $/événement, notre flotte couvre tous les besoins. Nous offrons des unités chauffées cotées à -40 °C, des unités accessibles conformes à la LAPHO et la Loi canadienne sur l'accessibilité, et des stations de lavage des mains conformes aux exigences de sécurité alimentaire de Santé Canada.\n## Une expertise de l'industrie digne de confiance\nNotre équipe comprend les réglementations canadiennes en matière d'assainissement portable. Nous suivons les exigences de conformité dans toutes les provinces — de la LSST de l'Ontario (1 toilette par 10 travailleurs à 180 mètres) aux normes de la CNESST du Québec, au Code SST de l'Alberta et aux réglementations WorkSafeBC de la Colombie-Britannique.\nToute l'élimination des déchets dans notre réseau respecte la législation provinciale de protection de l'environnement. Les transporteurs autorisés maintiennent des manifestes de transport et les dossiers sont conservés pendant le minimum de 5 ans exigé par la province.\n## Pourquoi choisir Porta-Potty.ca\n### Couverture d'un océan à l'autre\nNous desservons 49 villes canadiennes dans les 10 provinces, de Victoria à St. John's. Livraison le jour même dans les grands marchés.\n### Conformité réglementaire\nChaque unité respecte le Code canadien du travail, les lois SST provinciales, la LAPHO/LCA et les normes de la PSAI.\n### Service fiable\nEntretien hebdomadaire par des opérateurs de camions aspirateurs autorisés. Formule chimique pour temps froid en hiver. Déploiement d'urgence en quelques heures.\n### Conseils d'experts\nNotre équipe vous aide à calculer le nombre d'unités selon les lignes directrices de la PSAI et à planifier le placement et l'entretien.\n### Équipement de qualité\nUnités en PEHD stabilisé aux UV, remorques de luxe climatisées, toilettes chauffées de grade arctique cotées à -40 °C.\n### Tarification transparente\nAucuns frais cachés. Livraison, ramassage et entretien hebdomadaire inclus. Rabais sur volume à partir de 5 unités.\n## Service bilingue\nEn tant qu'entreprise canadienne, nous offrons un service complet en anglais et en français. Notre site web, nos soumissions, nos contrats et la signalisation sur les unités sont disponibles dans les deux langues officielles.\nContactez-nous au (855) 54-POTTY (547-6889) ou à info@porta-potty.ca. Nous répondons à toutes les demandes de soumission dans un délai de 2 heures ouvrables.\n## Obtenez Votre Soumission en Quelques Minutes\nDécrivez votre projet et nous vous mettrons en contact avec les meilleurs fournisseurs de votre région. Livraison le jour même disponible.\nDemander une Soumission (855) 54-POTTY (547-6889)",
+    "links": [
+      {
+        "href": "/fr",
+        "text": "Accueil"
+      },
+      {
+        "href": "/fr/contact",
+        "text": "Soumission gratuite"
+      },
+      {
+        "href": "tel:+18555476889",
+        "text": "(855) 54-POTTY (547-6889)"
+      },
+      {
+        "href": "tel:+18555476889",
+        "text": "(855) 54-POTTY (547-6889)"
+      },
+      {
+        "href": "mailto:info@porta-potty.ca",
+        "text": "info@porta-potty.ca"
+      },
+      {
+        "href": "/fr/contact",
+        "text": "Demander une Soumission"
+      },
+      {
+        "href": "tel:+18555476889",
+        "text": "(855) 54-POTTY (547-6889)"
+      }
+    ],
+    "media": [
+      {
+        "alt": "",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fcta-bg.jpg&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fcta-bg.jpg&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fcta-bg.jpg&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fcta-bg.jpg&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fcta-bg.jpg&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fcta-bg.jpg&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fcta-bg.jpg&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fcta-bg.jpg&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fcta-bg.jpg&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/cta-bg.jpg"
+      }
+    ],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": []
+  }
+]

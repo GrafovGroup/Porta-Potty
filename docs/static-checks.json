@@ -1,0 +1,23 @@
+{
+  "broken_hrefs_repaired": 222,
+  "browser_sizes": 1305,
+  "css_references": 42,
+  "error_documents": 2,
+  "explicit_redirects": 1,
+  "forms": 22,
+  "fragment_checks": 1080,
+  "image_elements": 1971,
+  "interactive_faq_answers": 3496,
+  "internal_absolute_hrefs_localized": 5,
+  "internal_links": 85690,
+  "json_ld": 2945,
+  "manifest_icons": 2,
+  "matching_asset_and_discovery_bodies": 1407,
+  "metadata_tags": 27199,
+  "paired_switches": 1078,
+  "paired_switches_changed": 864,
+  "paths": 1080,
+  "query_states": 2,
+  "repaired_skip_targets": 1014,
+  "responsive_references": 18905
+}

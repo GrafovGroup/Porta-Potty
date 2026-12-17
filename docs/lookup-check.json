@@ -1,0 +1,33 @@
+{
+  "browser": "159.0.8154.107",
+  "checks": [
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "pages": 1080,
+      "query_variants": 2,
+      "resources": 8885,
+      "not_found": 369,
+      "accent_folded_matches": 363,
+      "errors": [],
+      "external_requests": [],
+      "overflow": 0
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "pages": 1080,
+      "query_variants": 2,
+      "resources": 8885,
+      "not_found": 369,
+      "accent_folded_matches": 363,
+      "errors": [],
+      "external_requests": [],
+      "overflow": 0
+    }
+  ]
+}

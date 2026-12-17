@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Porta-Potty.ca · Visual archive</title>
+<style>
+:root {color-scheme:light;--navy:#0d3b13;--ink:#1e293b;--rust:#1b5e20;--muted:#526371;--line:#dadfdc;--snow:#fafafa;--orange:#ff8f00}
+*{box-sizing:border-box}
+body{margin:0;height:100vh;height:100dvh;color:var(--ink);background:#e6ebe7;font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;display:grid;grid-template-rows:auto 1fr}
+button,input,select,a.action{font:inherit;color:inherit;border:1px solid #bdc7cb;border-radius:5px;padding:7px 10px;background:white}
+button,a{cursor:pointer}
+a.action{display:inline-block;text-decoration:none}
+button:hover,a.action:hover{background:#f0f4f1;border-color:var(--orange)}
+button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+button:disabled{opacity:.38;pointer-events:none}
+:focus-visible{outline:3px solid #1b5e20;outline-offset:2px}
+header,.tools,.switch,.heading,.caption,.search,.topline{display:flex;align-items:center;gap:12px}
+header{background:var(--navy);color:white;min-height:65px;padding:12px 24px;gap:20px}
+.brand{font-size:21px;letter-spacing:-.8px;font-weight:850;border-bottom:3px solid var(--orange);line-height:1.18}
+header h1{font-size:16px;font-weight:550;margin:0}
+header span{margin-left:auto;font-size:13px;font-variant-numeric:tabular-nums;color:#e3eaf1}
+header a{font-size:13px;text-underline-offset:3px;color:white}
+main{min-height:0;display:grid;grid-template-columns:clamp(270px,23vw,375px) 1fr}
+aside{display:flex;flex-direction:column;min-height:0;min-width:0;background:var(--snow);border-right:1px solid #c9d1d4}
+.search{align-items:stretch;padding:18px 16px 13px;flex-direction:column;gap:10px;border-bottom:1px solid var(--line)}
+.search input,.search select{width:100%;min-width:0}
+.search label{font-weight:650}
+.search div{display:flex;gap:8px}
+small,.meta{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.topline{justify-content:space-between}
+.topline strong{font-size:13px;letter-spacing:.05em;text-transform:uppercase}
+#list{overflow:auto;min-height:0;flex:1}
+#list button{display:block;text-align:left;overflow-wrap:anywhere;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:13px 16px 14px;width:100%;background:none}
+#list button:hover{background:#f0f4f1}
+#list button[aria-current=true]{box-shadow:inset 4px 0 var(--orange);background:#e5eee6}
+#list button b{display:block;font-size:15px;font-weight:680}
+#list button small{display:block;margin-top:3px;font-size:12px}
+#list button .state{font-size:13px;color:var(--rust);font-weight:600}
+#list button:focus-visible{outline-offset:-3px}
+#viewer{display:flex;flex-direction:column;min-height:0;min-width:0}
+.heading,.tools{flex-wrap:wrap;background:white;padding:14px 20px 0;gap:10px}
+.heading div{flex:1;min-width:0}
+.heading h2{font:700 21px/1.22 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;margin:0 0 4px;overflow-wrap:anywhere}
+#path{font:13px/1.35 ui-monospace,monospace;overflow-wrap:anywhere;color:var(--muted)}
+.tools{padding:12px 20px 14px;font-size:13px;font-weight:600;border-bottom:1px solid #c9d1d4}
+.switch{gap:0}
+.switch button:first-child{border-top-right-radius:0;border-bottom-right-radius:0}
+.switch button:last-child{border-top-left-radius:0;border-bottom-left-radius:0;margin-left:-1px}
+#spec{margin-left:auto;display:block}
+#frame{flex:1;overflow:auto;padding:18px}
+#shot{margin:0 auto;max-width:100%;display:block;box-shadow:0 1px 12px #1e293b25;background:white;cursor:zoom-in}
+#frame.actual #shot{max-width:none;cursor:zoom-out}
+.caption{padding:8px 20px;justify-content:space-between;line-height:1.25;background:var(--snow);border-top:1px solid var(--line)}
+.caption a{font-size:12px;color:var(--muted);text-underline-offset:3px}
+#browse,#dismiss{display:none}
+[hidden]{display:none!important}
+#none{padding:12px 20px}
+@media(max-width:920px){
+ header{gap:12px;padding:10px 14px;min-height:54px}
+ header .brand{font-size:18px}
+ header h1{font-size:14px}
+ header span{font-size:12px}
+ main{grid-template-columns:1fr}
+ aside{display:none;position:fixed;top:0;bottom:0;width:min(400px,95%);box-shadow:0 0 0 100vw #08162573;z-index:1}
+ aside.open{display:flex}
+ #browse,#dismiss{display:block;font-size:13px}
+ .heading,.tools{padding:12px 14px 0;gap:7px}
+ .tools{padding:10px 14px}
+ .heading h2{font-size:18px}
+ .heading button{padding:6px 10px}
+ #frame{padding:10px}
+}
+@media(max-width:640px){
+ header span,header a{display:none}
+ .heading div{order:2;flex-basis:100%}
+ .heading h2{font-size:17px}
+ #path{font-size:11px}
+ .heading #prev{margin-left:auto}
+ .tools button,.tools .action{padding:6px 8px;font-size:12px}
+ #spec{margin-left:0;font-size:11px}
+ .caption{padding:8px 12px}
+ .caption small{font-size:11px}
+}
+</style>
+<header>
+ <div class="brand">porta-potty.ca</div>
+ <h1>Visual archive</h1>
+ <span id="total"></span>
+ <a href="README.md">Capture notes</a>
+</header>
+<main>
+ <aside id="drawer">
+  <div class="search">
+   <div class="topline"><strong>Page index</strong><small id="count" aria-live="polite"></small><button id="dismiss">Close</button></div>
+   <input id="query" type="search" aria-label="Search titles, URLs and states in either language" placeholder="Search titles, URLs or states">
+   <div>
+    <select id="kind" aria-label="Capture type"><option value="">All views</option><option value="pages">Pages</option><option value="states">Interactions</option></select>
+    <select id="locale" aria-label="Language"><option value="en">English</option><option value="fr">Français</option></select>
+   </div>
+  </div>
+  <nav id="list" aria-label="Screenshots"></nav>
+  <p hidden id="none">No matching captures. Try another search or language.</p>
+ </aside>
+ <section id="viewer" aria-label="Image viewer">
+  <div class="heading">
+   <button id="browse">Browse captures</button>
+   <div><h2 id="title"></h2><div id="path"></div></div>
+   <button id="prev" aria-label="Previous view" title="Previous view">←</button>
+   <button id="next" aria-label="Next view" title="Next view">→</button>
+  </div>
+  <div class="tools">
+   <div class="switch"><button id="en">EN</button><button id="fr">FR</button></div>
+   <div class="switch"><button id="desktop">Desktop</button><button id="mobile">Mobile</button></div>
+   <button id="zoom">Actual size</button>
+   <a id="image" class="action" target="_blank" rel="noopener">Open JPEG ↗</a>
+   <small id="spec"></small>
+  </div>
+  <div id="frame" tabindex="0" aria-label="Scroll screenshot"><img id="shot" alt=""></div>
+  <div class="caption"><small id="info"></small><a href="index.json">Inventory</a></div>
+ </section>
+</main>
+<script>
+"use strict";
+const shots=/*CATALOG*/;
+const byId=id=>document.getElementById(id);
+const groups=new Map();
+const linkId=r=>r.image.split('/').pop().slice(0,-4);
+const groupId=r=>[r.example,r.state].join(':');
+const clean=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const label=s=>s.replaceAll('-',' ').replace(/^./,x=>x.toUpperCase());
+const path=r=>r.url.replace('https://porta-potty.ca','');
+for(const entry of shots){
+ const k=groupId(entry);
+ if(!groups.has(k))groups.set(k,[]);
+ groups.get(k).push(entry);
+}
+let active=shots.find(r=>linkId(r)===location.hash.slice(1))||shots[0],available=[];
+byId('total').textContent=shots.length+' screenshots · '+new Set(shots.map(r=>r.url)).size+' URLs';
+byId('locale').value=active.language;
+function setZoom(actual){
+ byId('frame').classList.toggle('actual',actual);
+ byId('zoom').textContent=actual?'Fit width':'Actual size';
+}
+function show(entry,ensure=false){
+ if(!entry)return;
+ active=entry;
+ const family=groups.get(groupId(entry));
+ for(const key of ['en','fr','desktop','mobile']){
+   const attr=key.length===2?'language':'device';
+   const found=family.find(r=>r[attr]===key && (attr==='language'?r.device===entry.device:r.language===entry.language));
+   byId(key).disabled=!found;
+   byId(key).setAttribute('aria-pressed',String(entry[attr]===key));
+   byId(key).onclick=()=>{byId('locale').value=found.language;active=found;refresh(true);};
+ }
+ byId('title').textContent=entry.state?label(entry.example)+' · '+entry.description:entry.title;
+ byId('path').textContent=path(entry);
+ byId('shot').src=entry.image;
+ byId('shot').alt=entry.description+' · '+entry.title+' · '+entry.device;
+ byId('image').href=entry.image;
+ byId('spec').textContent=entry.viewport.join(' × ')+' viewport · '+entry.width+' × '+entry.height+' image';
+ byId('info').textContent='Live site · '+entry.captured.slice(0,16).replace('T',' ')+' UTC · Chrome '+entry.chrome.split('.')[0]+(entry.motion==='reduce'?' · Reduced motion':' · Standard motion');
+ setZoom(false);
+ byId('frame').scrollTo(0,0);
+ for(const b of byId('list').children){
+    const current=b.dataset.id===groupId(active);
+    b.setAttribute('aria-current',String(current));
+    if(current&&ensure)b.scrollIntoView({block:'nearest'});
+ }
+ const i=available.indexOf(groupId(active));
+ byId('prev').disabled=i<=0;byId('next').disabled=i<0||i>=available.length-1;
+ if(location.hash.slice(1)!==linkId(active))location.replace('#'+linkId(active));
+}
+function select(k,ensure=true){
+ const candidates=groups.get(k).filter(r=>r.language===byId('locale').value);
+ show(candidates.find(r=>r.device===active.device)||candidates[0],ensure);
+}
+function refresh(ensure=false){
+ const search=clean(byId('query').value.trim()),kind=byId('kind').value;
+ const list=byId('list');
+ list.replaceChildren();available=[];
+ for(const [k,set] of groups){
+   const r=set.find(s=>s.language===byId('locale').value);
+   if(!r||(kind==='states'&&!r.state)||(kind==='pages'&&r.state))continue;
+   if(!set.some(s=>clean([s.url,s.title,s.description,label(s.example),s.state].join(' ')).includes(search)))continue;
+   available.push(k);
+   const button=document.createElement('button');
+   button.dataset.id=k;
+   const name=document.createElement('b'),detail=document.createElement('small');
+   name.textContent=r.state?r.description:label(r.example);
+   detail.textContent=r.state?label(r.example)+' · '+path(r):path(r);
+   detail.className=r.state?'state':'';
+   button.title=r.title+' · '+path(r);
+   button.append(name,detail);list.append(button);
+   button.onclick=()=>{select(k,false);closeDrawer();};
+ }
+ byId('count').textContent=available.length+(available.length===1?' view':' views');
+ byId('none').hidden=available.length>0;
+ if(available.length)select(available.includes(groupId(active))?groupId(active):available[0],ensure);
+ else byId('prev').disabled=byId('next').disabled=true;
+}
+function closeDrawer(){byId('drawer').classList.remove('open');}
+byId('browse').onclick=()=>{byId('drawer').classList.add('open');byId('query').focus();};
+byId('dismiss').onclick=closeDrawer;
+byId('prev').onclick=()=>select(available[available.indexOf(groupId(active))-1]);
+byId('next').onclick=()=>select(available[available.indexOf(groupId(active))+1]);
+byId('zoom').onclick=byId('shot').onclick=()=>setZoom(!byId('frame').classList.contains('actual'));
+byId('query').oninput=byId('kind').onchange=byId('locale').onchange=()=>refresh();
+document.addEventListener('keydown',e=>{
+ if(e.key==='Escape')closeDrawer();
+ if(e.target.matches('input,select')||e.ctrlKey||e.metaKey||e.altKey)return;
+ if(e.key==='ArrowLeft')byId('prev').click();
+ if(e.key==='ArrowRight')byId('next').click();
+});
+window.addEventListener('hashchange',()=>{
+ const match=shots.find(r=>linkId(r)===location.hash.slice(1));
+ if(!match||match===active)return;
+ byId('locale').value=match.language;byId('query').value='';byId('kind').value='';active=match;refresh(true);
+});
+refresh(true);
+</script>
+</html>

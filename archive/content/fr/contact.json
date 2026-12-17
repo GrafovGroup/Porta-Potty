@@ -1,0 +1,319 @@
+[
+  {
+    "path": "/fr/contact",
+    "url": "https://porta-potty.ca/fr/contact",
+    "language": "fr",
+    "type": "contact",
+    "source": "site/fr/contact/index.html",
+    "seo": {
+      "title": "Nous Joindre — Soumission Gratuite — Porta-Potty.ca",
+      "htmlLang": "fr-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Obtenez une soumission gratuite pour la location de toilettes portatives partout au Canada. Contactez-nous par téléphone ou courriel."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "ucfL5NP9OVjhSjiaTIrWViuswoA_Hv-AgXG5sOr3Pjk"
+        },
+        {
+          "property": "og:title",
+          "content": "Nous Joindre — Soumission Gratuite — Porta-Potty.ca"
+        },
+        {
+          "property": "og:description",
+          "content": "Obtenez une soumission gratuite pour la location de toilettes portatives partout au Canada. Contactez-nous par téléphone ou courriel."
+        },
+        {
+          "property": "og:url",
+          "content": "https://porta-potty.ca/fr/contact"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Porta-Potty.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "fr_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://porta-potty.ca/images/hero.jpg"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Nous Joindre — Soumission Gratuite — Porta-Potty.ca"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Nous Joindre — Soumission Gratuite — Porta-Potty.ca"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Obtenez une soumission gratuite pour la location de toilettes portatives partout au Canada. Contactez-nous par téléphone ou courriel."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://porta-potty.ca/images/hero.jpg"
+        }
+      ],
+      "canonical": "https://porta-potty.ca/fr/contact",
+      "alternates": {
+        "en-CA": "https://porta-potty.ca/contact",
+        "fr-CA": "https://porta-potty.ca/fr/contact",
+        "x-default": "https://porta-potty.ca/contact"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Obtenez Votre Soumission Gratuite"
+        },
+        {
+          "level": 3,
+          "text": "Coordonnées"
+        },
+        {
+          "level": 4,
+          "text": "Types d'Unités"
+        },
+        {
+          "level": 4,
+          "text": "Zones de Service"
+        },
+        {
+          "level": 4,
+          "text": "Entreprise"
+        },
+        {
+          "level": 4,
+          "text": "Recherches populaires"
+        }
+      ],
+      "structuredData": []
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "ac31f1ea32ea86fd",
+      "footer": "a8f1acd87a11635d",
+      "skip": "3c3904c8b75ba635"
+    },
+    "switch": "/contact",
+    "copy": "Accueil Nous Joindre\n# Obtenez Votre Soumission Gratuite\nDites-nous vos besoins en assainissement portable et nous vous mettrons en contact avec les meilleurs fournisseurs locaux.\nSoumission gratuite (855) 54-POTTY (547-6889)\nNom Complet *\nTéléphone *\nAdresse Courriel *\nVille / Lieu *\nNombre d'Unités\nDécrivez votre projet *\nDemander une Soumission Gratuite\nVos renseignements sont sécurisés et ne seront jamais partagés.\n### Coordonnées\nTéléphone\n(855) 54-POTTY (547-6889)\nCourriel\ninfo@porta-potty.ca\nEmplacement\nToronto, Canada\nRéponse sous 2 heures\nSoumission sans engagement\nConfidentialité garantie",
+    "links": [
+      {
+        "href": "/fr",
+        "text": "Accueil"
+      },
+      {
+        "href": "/fr/contact",
+        "text": "Soumission gratuite"
+      },
+      {
+        "href": "tel:+18555476889",
+        "text": "(855) 54-POTTY (547-6889)"
+      },
+      {
+        "href": "tel:+18555476889",
+        "text": "Téléphone(855) 54-POTTY (547-6889)"
+      },
+      {
+        "href": "mailto:info@porta-potty.ca",
+        "text": "Courrielinfo@porta-potty.ca"
+      }
+    ],
+    "media": [],
+    "controls": [
+      {
+        "tag": "form",
+        "attributes": {
+          "novalidate": "",
+          "class": "space-y-6"
+        }
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "type": "text",
+          "aria-label": "Honeypot (do not fill)",
+          "tabindex": "-1",
+          "autocomplete": "off",
+          "aria-hidden": "true",
+          "name": "website"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "contact-name",
+          "class": "block text-sm font-medium text-[#1e293b] mb-2"
+        },
+        "label": "Nom Complet *"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "type": "text",
+          "id": "contact-name",
+          "required": "",
+          "aria-required": "true",
+          "class": "w-full px-4 py-3 rounded-xl border border-gray-200 aria-invalid:border-red-400 focus:border-[#1B5E20] focus:ring-2 focus:ring-[#1B5E20]/20 transition-all outline-none",
+          "placeholder": "Jean Dupont",
+          "name": "name"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "contact-phone",
+          "class": "block text-sm font-medium text-[#1e293b] mb-2"
+        },
+        "label": "Téléphone *"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "type": "tel",
+          "inputmode": "tel",
+          "autocomplete": "tel",
+          "id": "contact-phone",
+          "required": "",
+          "aria-required": "true",
+          "class": "w-full px-4 py-3 rounded-xl border border-gray-200 aria-invalid:border-red-400 focus:border-[#1B5E20] focus:ring-2 focus:ring-[#1B5E20]/20 transition-all outline-none",
+          "placeholder": "(555) 123-4567",
+          "name": "phone"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "contact-email",
+          "class": "block text-sm font-medium text-[#1e293b] mb-2"
+        },
+        "label": "Adresse Courriel *"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "type": "email",
+          "id": "contact-email",
+          "required": "",
+          "aria-required": "true",
+          "class": "w-full px-4 py-3 rounded-xl border border-gray-200 aria-invalid:border-red-400 focus:border-[#1B5E20] focus:ring-2 focus:ring-[#1B5E20]/20 transition-all outline-none",
+          "placeholder": "courriel@exemple.com",
+          "name": "email"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "contact-city",
+          "class": "block text-sm font-medium text-[#1e293b] mb-2"
+        },
+        "label": "Ville / Lieu *"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "type": "text",
+          "id": "contact-city",
+          "required": "",
+          "aria-required": "true",
+          "class": "w-full px-4 py-3 rounded-xl border border-gray-200 aria-invalid:border-red-400 focus:border-[#1B5E20] focus:ring-2 focus:ring-[#1B5E20]/20 transition-all outline-none",
+          "placeholder": "Montréal, QC",
+          "name": "city"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "contact-quantity",
+          "class": "block text-sm font-medium text-[#1e293b] mb-2"
+        },
+        "label": "Nombre d'Unités"
+      },
+      {
+        "tag": "input",
+        "attributes": {
+          "type": "number",
+          "id": "contact-quantity",
+          "min": "1",
+          "class": "w-full px-4 py-3 rounded-xl border border-gray-200 aria-invalid:border-red-400 focus:border-[#1B5E20] focus:ring-2 focus:ring-[#1B5E20]/20 transition-all outline-none",
+          "placeholder": "1",
+          "name": "quantity"
+        },
+        "label": ""
+      },
+      {
+        "tag": "label",
+        "attributes": {
+          "for": "contact-message",
+          "class": "block text-sm font-medium text-[#1e293b] mb-2"
+        },
+        "label": "Décrivez votre projet *"
+      },
+      {
+        "tag": "textarea",
+        "attributes": {
+          "id": "contact-message",
+          "name": "message",
+          "required": "",
+          "aria-required": "true",
+          "minlength": "10",
+          "rows": "4",
+          "class": "w-full px-4 py-3 rounded-xl border border-gray-200 aria-invalid:border-red-400 focus:border-[#1B5E20] focus:ring-2 focus:ring-[#1B5E20]/20 transition-all outline-none resize-none",
+          "placeholder": "Type d'événement, dates, exigences spéciales..."
+        },
+        "label": ""
+      },
+      {
+        "tag": "button",
+        "attributes": {
+          "type": "submit",
+          "class": "w-full flex items-center justify-center gap-2 px-8 py-4 bg-[#FF8F00] hover:bg-[#E65100] text-white rounded-xl text-lg font-semibold transition-all duration-200 shadow-lg shadow-[#FF8F00]/25 hover:shadow-xl hover:-translate-y-0.5 disabled:opacity-60 disabled:cursor-not-allowed"
+        },
+        "label": "Demander une Soumission Gratuite"
+      }
+    ],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": []
+  }
+]

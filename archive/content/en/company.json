@@ -1,0 +1,244 @@
+[
+  {
+    "path": "/about",
+    "url": "https://porta-potty.ca/about",
+    "language": "en",
+    "type": "company",
+    "source": "site/about/index.html",
+    "seo": {
+      "title": "About Porta-Potty.ca — Portable Toilet Rental Canada",
+      "htmlLang": "en-CA",
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "next-size-adjust",
+          "content": ""
+        },
+        {
+          "name": "description",
+          "content": "Porta-Potty.ca provides portable toilet rental services in 49 cities across all 10 provinces. Learn about our mission and service."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+        },
+        {
+          "name": "google-site-verification",
+          "content": "ucfL5NP9OVjhSjiaTIrWViuswoA_Hv-AgXG5sOr3Pjk"
+        },
+        {
+          "property": "og:title",
+          "content": "About Porta-Potty.ca — Portable Toilet Rental Canada"
+        },
+        {
+          "property": "og:description",
+          "content": "Porta-Potty.ca provides portable toilet rental services in 49 cities across all 10 provinces. Learn about our mission and service."
+        },
+        {
+          "property": "og:url",
+          "content": "https://porta-potty.ca/about"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Porta-Potty.ca"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_CA"
+        },
+        {
+          "property": "og:image",
+          "content": "https://porta-potty.ca/images/hero.jpg"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "About Porta-Potty.ca — Portable Toilet Rental Canada"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "About Porta-Potty.ca — Portable Toilet Rental Canada"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Porta-Potty.ca provides portable toilet rental services in 49 cities across all 10 provinces. Learn about our mission and service."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://porta-potty.ca/images/hero.jpg"
+        }
+      ],
+      "canonical": "https://porta-potty.ca/about",
+      "alternates": {
+        "en-CA": "https://porta-potty.ca/about",
+        "fr-CA": "https://porta-potty.ca/fr/a-propos",
+        "x-default": "https://porta-potty.ca/about"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "About Porta-Potty.ca"
+        },
+        {
+          "level": 2,
+          "text": "Our Mission"
+        },
+        {
+          "level": 2,
+          "text": "Industry Knowledge You Can Trust"
+        },
+        {
+          "level": 2,
+          "text": "Serving All of Canada"
+        },
+        {
+          "level": 2,
+          "text": "Why Choose Porta-Potty.ca"
+        },
+        {
+          "level": 3,
+          "text": "Coast-to-Coast Coverage"
+        },
+        {
+          "level": 3,
+          "text": "Regulatory Compliance"
+        },
+        {
+          "level": 3,
+          "text": "Reliable Service"
+        },
+        {
+          "level": 3,
+          "text": "Expert Guidance"
+        },
+        {
+          "level": 3,
+          "text": "Quality Equipment"
+        },
+        {
+          "level": 3,
+          "text": "Transparent Pricing"
+        },
+        {
+          "level": 2,
+          "text": "Bilingual Service / Service bilingue"
+        },
+        {
+          "level": 2,
+          "text": "Get Your Free Quote in Minutes"
+        },
+        {
+          "level": 4,
+          "text": "Unit Types"
+        },
+        {
+          "level": 4,
+          "text": "Service Areas"
+        },
+        {
+          "level": 4,
+          "text": "Company"
+        },
+        {
+          "level": 4,
+          "text": "Popular Searches"
+        }
+      ],
+      "structuredData": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://porta-potty.ca/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "About Us",
+              "item": "https://porta-potty.ca/about"
+            }
+          ]
+        }
+      ]
+    },
+    "inertAnchors": [],
+    "components": {
+      "header": "427195948bdd9c8a",
+      "footer": "b871b9334b50f510",
+      "skip": "d470781182df502c"
+    },
+    "switch": "/fr/a-propos",
+    "copy": "Home About Us\n# About Porta-Potty.ca\nCanada's portable sanitation provider — delivering reliable service from coast to coast.\nGet a Free Quote (855) 54-POTTY (547-6889)\n## Our Mission\nPorta-Potty.ca was built to solve a simple problem: finding reliable portable toilet rental in Canada shouldn't be complicated. Whether you're a general contractor managing a 200-worker construction site, an event planner coordinating sanitation for a 10,000-person festival, or a homeowner hosting an outdoor wedding — you deserve fast quotes, transparent pricing, and dependable service.\nWe provide portable sanitation services across 49 Canadian cities in all 10 provinces. We maintain licensed waste disposal, carries commercial liability insurance, and operates vacuum trucks serviced to provincial environmental standards. We don't cut corners on compliance — because your project depends on it.\nFrom standard construction-grade units at $125/month to luxury restroom trailers with porcelain toilets and climate control at $800–$3,000/event, our fleet covers every need. We stock heated winter units rated to -40°C for Prairie and Northern Ontario construction, wheelchair accessible units compliant with AODA and the Accessible Canada Act, and portable hand wash stations meeting Health Canada food safety requirements.\n## Industry Knowledge You Can Trust\nOur team understands Canadian portable sanitation regulations inside and out. We track compliance requirements across all provinces — from Ontario's OHSA (1 toilet per 10 workers within 180 metres) to Quebec's CNESST standards, Alberta's OHS Code, and BC's WorkSafeBC regulations. For federally regulated sites — interprovincial pipelines, rail construction, military bases — we ensure Canada Labour Code Part II, Section 9.25 compliance.\nWe reference PSAI (Portable Sanitation Association International) guidelines for event unit calculations: 1 unit per 50 guests for 4-hour events, increased to 1 per 40 when alcohol is served. Municipal event permits in Toronto, Vancouver, Montreal, Calgary, and Ottawa all reference these standards — we help you meet them before the permit office asks.\nAll waste disposal follows provincial environmental protection legislation — Ontario's EPA, BC's Environmental Management Act, Quebec's Environment Quality Act. Licensed haulers maintain transportation manifests documenting origin, volume, collection date, and disposal facility. Records are retained for the provincially mandated minimum of 5 years.\n## Serving All of Canada\nOur network covers major markets across every province: Toronto, Ottawa, Mississauga, Hamilton in Ontario; Vancouver, Victoria, Kelowna, Surrey in BC; Calgary and Edmonton in Alberta; Montreal, Quebec City, Laval, Gatineau in Quebec; Winnipeg in Manitoba; Saskatoon and Regina in Saskatchewan; Halifax in Nova Scotia; Saint John, Moncton, Fredericton in New Brunswick; St. John's in Newfoundland; and Charlottetown in PEI.\nSame-day delivery is available in most major cities for orders placed before 10:00 AM. Rural and remote locations — including northern resource extraction camps, pipeline right-of-way sites, and island communities accessible via ferry — are served with advance scheduling and coordinated logistics.\n## Why Choose Porta-Potty.ca\n### Coast-to-Coast Coverage\nWe serve 49 Canadian cities across all 10 provinces, from Victoria to St. John's. Same-day delivery available in major markets.\n### Regulatory Compliance\nEvery unit meets Canada Labour Code, provincial OHS, AODA/ACA accessibility, and PSAI standards. We know the regulations so you don't have to.\n### Reliable Service\nWeekly servicing with licensed vacuum truck operators. Cold-weather chemical formulas for winter. Emergency deployment within hours.\n### Expert Guidance\nOur team helps you calculate unit counts per PSAI guidelines, plan placement, and schedule servicing — whether it's a 50-person wedding or a 500-unit construction project.\n### Quality Equipment\nUV-stabilized HDPE units, climate-controlled luxury trailers, arctic-grade heated toilets rated to -40°C. We match the right equipment to your needs.\n### Transparent Pricing\nNo hidden fees. Delivery, pickup, and weekly servicing included in every rental. Volume discounts for orders of 5+ units.\n## Bilingual Service / Service bilingue\nAs a Canadian company, we provide full service in both English and French. Our website, quotes, contracts, and on-unit signage are available in both official languages. This is particularly important for deployments in Quebec (where French-language signage is required under Bill 96), the National Capital Region, and New Brunswick — Canada's only officially bilingual province.\nContact us at (855) 54-POTTY (547-6889) or info@porta-potty.ca. We respond to all quote requests within 2 business hours.\n## Get Your Free Quote in Minutes\nTell us about your project and we'll prepare a custom quote with delivery, setup and weekly servicing included. Same-day delivery available.\nRequest Free Quote (855) 54-POTTY (547-6889)",
+    "links": [
+      {
+        "href": "/",
+        "text": "Home"
+      },
+      {
+        "href": "/contact",
+        "text": "Get a Free Quote"
+      },
+      {
+        "href": "tel:+18555476889",
+        "text": "(855) 54-POTTY (547-6889)"
+      },
+      {
+        "href": "tel:+18555476889",
+        "text": "(855) 54-POTTY (547-6889)"
+      },
+      {
+        "href": "mailto:info@porta-potty.ca",
+        "text": "info@porta-potty.ca"
+      },
+      {
+        "href": "/contact",
+        "text": "Request Free Quote"
+      },
+      {
+        "href": "tel:+18555476889",
+        "text": "(855) 54-POTTY (547-6889)"
+      }
+    ],
+    "media": [
+      {
+        "alt": "",
+        "loading": "lazy",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fcta-bg.jpg&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fcta-bg.jpg&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fcta-bg.jpg&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fcta-bg.jpg&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fcta-bg.jpg&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fcta-bg.jpg&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fcta-bg.jpg&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fcta-bg.jpg&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fcta-bg.jpg&w=3840&q=75",
+        "tag": "img",
+        "original": "/images/cta-bg.jpg"
+      }
+    ],
+    "controls": [],
+    "tables": [],
+    "specifications": [],
+    "faq": [],
+    "reviews": []
+  }
+]

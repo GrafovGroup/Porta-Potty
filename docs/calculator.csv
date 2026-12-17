@@ -1,0 +1,7 @@
+unit,en,fr,dayLow,dayHigh,monthLow,monthHigh
+standard,Standard portable toilet,Toilette portative standard,75,175,125,200
+deluxe,Deluxe flushable unit,Unité de luxe avec chasse,150,275,250,450
+accessible,Wheelchair-accessible unit,Unité accessible en fauteuil,125,250,200,350
+heated,Heated winter unit,Unité chauffée d'hiver,200,325,300,500
+trailer,Luxury restroom trailer,Remorque sanitaire de luxe,800,2500,1500,3000.0
+handwash,Hand-wash station,Station lave-mains,60,150,75,200

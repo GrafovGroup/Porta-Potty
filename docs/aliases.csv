@@ -1,0 +1,15 @@
+path,canonical,opposite,same_main_text,same_title,same_metadata,same_jsonld,same_body_links,same_media,same_faq,same_client_props,original_switch
+/fr/construction-portable-toilet,/fr/toilette-portative-chantier,/construction-portable-toilet,True,True,True,False,True,True,True,True,/construction-portable-toilet
+/fr/deluxe-flushable-unit,/fr/unite-luxe-chasse-eau,/deluxe-flushable-unit,False,True,True,False,False,True,True,False,/deluxe-flushable-unit
+/fr/disaster-emergency,/fr/urgence-catastrophe,/disaster-emergency,True,True,True,False,True,True,True,True,/disaster-emergency
+/fr/event-portable-toilet,/fr/toilette-portative-evenementielle,/event-portable-toilet,True,True,True,False,True,True,True,True,/event-portable-toilet
+/fr/film-tv-production,/fr/production-cine-tele,/film-tv-production,True,True,True,False,True,True,True,True,/film-tv-production
+/fr/hand-wash-station,/fr/station-lavage-mains,/hand-wash-station,True,True,True,False,True,True,True,True,/hand-wash-station
+/fr/heated-winter-portable-toilet,/fr/toilette-portative-chauffee-hiver,/heated-winter-portable-toilet,True,True,True,False,True,True,True,True,/heated-winter-portable-toilet
+/fr/luxury-restroom-trailer,/fr/remorque-toilettes-luxe,/luxury-restroom-trailer,True,True,True,False,True,True,True,True,/luxury-restroom-trailer
+/fr/municipal-government,/fr/municipal-gouvernement,/municipal-government,True,True,True,False,True,True,True,True,/municipal-government
+/fr/septic-pumping-service,/fr/service-pompage-septique,/septic-pumping-service,True,True,True,False,True,True,True,True,/septic-pumping-service
+/fr/sports-recreation,/fr/sports-loisirs,/sports-recreation,True,True,True,False,True,True,True,True,/sports-recreation
+/fr/standard-portable-toilet,/fr/toilette-portative-standard,/standard-portable-toilet,False,True,True,False,False,True,True,False,/standard-portable-toilet
+/fr/weddings-events,/fr/mariages-evenements,/weddings-events,True,True,True,False,True,True,True,True,/weddings-events
+/fr/wheelchair-accessible-unit,/fr/unite-accessible-fauteuil-roulant,/wheelchair-accessible-unit,False,True,True,False,False,True,True,False,/wheelchair-accessible-unit
