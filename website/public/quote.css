@@ -1,0 +1,33 @@
+/* Keep the existing form layout while its submit state changes. */
+#quote-form[hidden], #quote-form [hidden] { display: none }
+#quote-form a { text-decoration: underline; text-underline-offset: 2px }
+#quote-form button:disabled { opacity: .65; cursor: wait }
+#quote-form [aria-invalid="true"] { border-color: #c62828 }
+#quote-form .field-error { margin-top: .25rem; font-size: .875rem; color: #b91c1c }
+#quote-error, #quote-status {
+  overflow-wrap: anywhere;
+  scroll-margin: 7rem 0;
+  border-radius: .875rem;
+  font-size: 1rem;
+  line-height: 1.55;
+}
+#quote-error { padding: 1rem 1.25rem; background: #fef2f2; color: #991b1b; border: 1px solid #fecaca }
+#quote-status:not(:empty) {
+  margin-top: 1rem;
+  padding: 1.25rem;
+  background: #f0f4f1;
+  color: #0d3b13;
+  border: 1px solid #c8e6c9;
+}
+#quote-form[hidden] + #quote-status { margin-top: 0; padding: 2rem; text-align: center }
+#quote-status strong { display: block; margin-bottom: .5rem; font-size: 1.5rem }
+#quote-error:focus-visible, #quote-status:focus-visible { outline: 2px solid currentColor; outline-offset: 4px }
+#quote-status[data-state="sending"] {
+  position: absolute;
+  height: 1px;
+  width: 1px;
+  padding: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  clip-path: inset(50%);
+}

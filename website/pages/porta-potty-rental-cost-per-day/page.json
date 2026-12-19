@@ -1,0 +1,12 @@
+{
+  "language": "en-CA",
+  "components": {
+    "navigation": "en-navigation",
+    "footer": "en-footer",
+    "calculator": "en-calculator"
+  },
+  "values": {
+    "switch": "/fr/cout-toilette-portative-par-jour",
+    "control_id": "_R_95fiuuivb_"
+  }
+}

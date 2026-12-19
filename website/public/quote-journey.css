@@ -1,0 +1,76 @@
+/* Optional quote details appear when arriving from the catalogue or estimator. */
+#rental-selection {
+  container-type: inline-size;
+  scroll-margin-top: 1rem;
+  min-width: 0;
+  color: var(--spruce);
+  background: var(--wash);
+  border: 1px solid #c8dfce;
+  border-radius: 1.125rem;
+  padding: clamp(.875rem, 3vw, 1.375rem);
+}
+#rental-selection:focus { outline: none }
+#rental-selection:focus-visible,
+#rental-selection :is(button, input, select):focus-visible {
+  outline: 2px solid var(--leaf);
+  outline-offset: 2px;
+}
+.rental-heading, #rental-title, .rental-options, .rental-options label {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+}
+.rental-heading { justify-content: space-between; margin: -.375rem 0 .625rem }
+#rental-title { font-size: 1.125rem; font-weight: 750; line-height: 1.3 }
+#rental-title svg {
+  width: 1.875rem;
+  height: 1.875rem;
+  padding: .3rem;
+  flex: none;
+  border-radius: .5rem;
+  color: #703200;
+  background: #ffda99;
+}
+#rental-remove {
+  min-height: 2.75rem;
+  font-size: .875rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: .175rem;
+}
+#rental-remove:hover { color: #984000 }
+.rental-details { display: grid; grid-template-columns: minmax(0, 1fr); gap: .875rem }
+.rental-details > .grid { grid-template-columns: minmax(0, 1fr) minmax(8rem, .6fr); gap: .75rem }
+.rental-details label, .rental-options label {
+  font-size: .875rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.rental-details label { display: block; margin-bottom: .375rem }
+#rental-selection :is(select, input:not([type="checkbox"])) {
+  width: 100%;
+  min-width: 0;
+  color: var(--ink);
+  background-color: white;
+  border: 1px solid #b8cbbd;
+  border-radius: .5rem;
+  padding: .625rem .75rem;
+  font-size: 1rem;
+  line-height: 1.5;
+  min-height: 2.875rem;
+}
+#rental-selection input[aria-invalid="true"] { border-color: #b91c1c }
+.rental-details select { cursor: pointer; scroll-margin-top: 1rem }
+.rental-options { flex-wrap: wrap; gap: 0 1.5rem; margin: .5rem 0 -.5rem }
+.rental-options label { min-height: 2.75rem; cursor: pointer }
+.rental-options input { width: 1.125rem; height: 1.125rem; accent-color: var(--leaf); flex: none }
+@container (min-width: 30rem) {
+  .rental-details { grid-template-columns: minmax(0, 1fr) minmax(12rem, .65fr); column-gap: .75rem }
+  .rental-details > .grid { grid-column: 1 / -1; grid-template-columns: inherit }
+}
+@container (max-width: 19rem) {
+  #rental-title { font-size: 1rem }
+  #rental-title svg { display: none }
+  #rental-selection select { padding-inline: .375rem; font-size: .9375rem }
+  .rental-details > .grid { grid-template-columns: minmax(0, 1fr) }
+}

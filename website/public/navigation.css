@@ -1,0 +1,56 @@
+/* Keyboard paths share the original links and labels used by the mouse menus. */
+header.fixed :is(a, button):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -3px;
+}
+header.fixed .dropdown [role="menu"] { transition-property: opacity }
+header.fixed .dropdown [role="menu"] > div {
+  max-height: calc(100vh - 6rem);
+  max-height: calc(100dvh - 6rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+header.fixed .dropdown [role="menuitem"]:focus-visible,
+#mobile-menu .mobile-links a:is(:hover, :focus-visible) {
+  color: #154c1a;
+  background: #e3efe4;
+}
+
+/* Category links and disclosure buttons remain independent touch targets. */
+header.fixed #mobile-menu[hidden] { display: none !important }
+#mobile-menu { overscroll-behavior: contain }
+#mobile-menu .mobile-category { display: flex; align-items: center; gap: 4px }
+#mobile-menu .mobile-category > a { flex: 1 }
+#mobile-menu .mobile-toggle {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  color: #1b5e20;
+  background: #f0f6f0;
+  border-radius: 0.5rem;
+}
+#mobile-menu .mobile-toggle svg { width: 18px; height: 18px }
+#mobile-menu .mobile-toggle[aria-expanded="true"] svg { transform: rotate(180deg) }
+#mobile-menu .mobile-links {
+  margin: 4px 0 8px;
+  padding: 4px;
+  border-radius: 0.75rem;
+  background: #f0f6f0;
+  list-style: none;
+}
+#mobile-menu .mobile-links a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 8px 12px;
+  border-radius: 0.5rem;
+  color: #27372a;
+  font-size: 0.9375rem;
+  line-height: 1.4;
+}
+#mobile-menu .mobile-links li:last-child a { color: #1b5e20; font-weight: 700 }
+@media (prefers-reduced-motion: reduce) {
+  #mobile-menu .mobile-toggle svg,
+  header.fixed .dropdown [role="menu"] { transition: none }
+}

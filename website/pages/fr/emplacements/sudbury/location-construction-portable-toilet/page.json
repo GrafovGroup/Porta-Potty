@@ -1,0 +1,10 @@
+{
+  "language": "fr-CA",
+  "components": {
+    "navigation": "fr-navigation",
+    "footer": "fr-footer"
+  },
+  "values": {
+    "switch": "/locations/sudbury/construction-portable-toilet-rental"
+  }
+}

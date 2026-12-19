@@ -1,0 +1,428 @@
+{
+  "reference_commit": "3ac6d4230ce65ddc3e8a73cc83df7b22293c2ab8",
+  "approved_logo": "01-maple-door",
+  "export_files": 2504,
+  "export_types": {
+    ".css": 6,
+    ".html": 1083,
+    ".ico": 1,
+    ".jpg": 19,
+    ".js": 4,
+    ".json": 1,
+    ".mp4": 1,
+    ".png": 2,
+    ".svg": 3,
+    ".txt": 2,
+    ".webmanifest": 1,
+    ".webp": 1373,
+    ".woff2": 7,
+    ".xml": 1
+  },
+  "export_manifest_sha256": "4ceadeead0ce31c966c2de20eefa1e983f82ecebd028fcef9c7e0c48c447a164",
+  "city_update": {
+    "html_scanned": 1083,
+    "updated_city_phrases": 115,
+    "updated_counter_fields": 4,
+    "routes_en": 23,
+    "routes_fr": 23,
+    "verified_city_pairs": 48,
+    "provinces": 10,
+    "updated_metadata_fields": 34,
+    "updated_structured_fields": 7,
+    "refreshed_screenshots": 4,
+    "counter_checks": [
+      {
+        "language": "en",
+        "width": 320,
+        "scale": 2,
+        "motion": "reduce",
+        "number": 48
+      },
+      {
+        "language": "fr",
+        "width": 320,
+        "scale": 2,
+        "motion": "reduce",
+        "number": 48
+      },
+      {
+        "language": "en",
+        "width": 390,
+        "scale": 3,
+        "motion": "no-preference",
+        "number": 48
+      },
+      {
+        "language": "fr",
+        "width": 390,
+        "scale": 3,
+        "motion": "no-preference",
+        "number": 48
+      },
+      {
+        "language": "en",
+        "width": 1440,
+        "scale": 1,
+        "motion": "no-preference",
+        "number": 48
+      },
+      {
+        "language": "fr",
+        "width": 1440,
+        "scale": 1,
+        "motion": "no-preference",
+        "number": 48
+      },
+      {
+        "language": "en",
+        "width": 1440,
+        "scale": 1,
+        "motion": "reduce",
+        "number": 48
+      },
+      {
+        "language": "fr",
+        "width": 1440,
+        "scale": 1,
+        "motion": "reduce",
+        "number": 48
+      }
+    ]
+  },
+  "local_http": {
+    "aliases": 14,
+    "calculator_queries": 2,
+    "city_pages": 96,
+    "city_pairs": 48,
+    "city_product_cards": 864,
+    "email": 1087,
+    "fragment_links": 1626,
+    "http_200": 2486,
+    "http_301": 3021,
+    "http_308": 1080,
+    "http_404": 162,
+    "internal_links": 87237,
+    "json_ld": 2945,
+    "language_pairs": 532,
+    "noindex": 865,
+    "original_images": 87,
+    "paths": 1080,
+    "reachable_from_home": 1066,
+    "repaired_links": 222,
+    "repairs": 208,
+    "responsive_redirects": 1305,
+    "schema_phones": 961,
+    "schema_urls": 6124,
+    "sitemap": 201,
+    "social_cards": 1079,
+    "social_images": 19,
+    "static_redirects": 8,
+    "switches": 1079,
+    "telephone": 4269
+  },
+  "nginx_1_30_9": {
+    "aliases": 14,
+    "calculator_queries": 2,
+    "city_pages": 96,
+    "city_pairs": 48,
+    "city_product_cards": 864,
+    "email": 1087,
+    "fragment_links": 1626,
+    "http_200": 2486,
+    "http_301": 3021,
+    "http_308": 1080,
+    "http_404": 162,
+    "internal_links": 87237,
+    "json_ld": 2945,
+    "language_pairs": 532,
+    "noindex": 865,
+    "original_images": 87,
+    "paths": 1080,
+    "reachable_from_home": 1066,
+    "repaired_links": 222,
+    "repairs": 208,
+    "responsive_redirects": 1305,
+    "schema_phones": 961,
+    "schema_urls": 6124,
+    "sitemap": 201,
+    "social_cards": 1079,
+    "social_images": 19,
+    "static_redirects": 8,
+    "switches": 1079,
+    "telephone": 4269,
+    "video_range": 1
+  },
+  "updated_pages_chrome": {
+    "browser": "Google Chrome 159.0.8154.108",
+    "viewports": [
+      [
+        1440,
+        960
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        320,
+        700
+      ],
+      [
+        768,
+        900
+      ],
+      [
+        1024,
+        800
+      ],
+      [
+        1280,
+        720
+      ]
+    ],
+    "paths": 1080,
+    "tests": 276,
+    "problems": 0,
+    "requests": 5124,
+    "internal_links": 24072
+  },
+  "updated_pages_webkit": {
+    "browser": "Playwright WebKit 26.4",
+    "viewports": [
+      [
+        1440,
+        960
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "paths": 1080,
+    "tests": 92,
+    "problems": 0,
+    "requests": 1716,
+    "internal_links": 8024
+  },
+  "gallery": {
+    "tested": 32,
+    "problems": []
+  },
+  "previous_full_site_baseline": {
+    "chrome": {
+      "browser": "Google Chrome 159.0.8154.108",
+      "viewports": [
+        [
+          1440,
+          960
+        ],
+        [
+          390,
+          844
+        ],
+        [
+          320,
+          700
+        ],
+        [
+          768,
+          900
+        ],
+        [
+          1024,
+          800
+        ],
+        [
+          1280,
+          720
+        ]
+      ],
+      "paths": 1080,
+      "tests": 6492,
+      "problems": 0,
+      "requests": 105510,
+      "internal_links": 523422
+    },
+    "webkit": {
+      "browser": "Playwright WebKit 26.4",
+      "viewports": [
+        [
+          1440,
+          960
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "paths": 1080,
+      "tests": 2164,
+      "problems": 0,
+      "requests": 35192,
+      "internal_links": 174474
+    },
+    "header": {
+      "browser": "159.0.8154.108",
+      "cases": 40,
+      "failed": 0,
+      "states": {
+        "top": 40,
+        "menu": 14,
+        "footer": 40,
+        "restored": 40
+      },
+      "widths": [
+        320,
+        390,
+        768,
+        1023,
+        1024,
+        1072,
+        1073,
+        1200,
+        1201,
+        1256,
+        1257,
+        1279,
+        1280,
+        1306,
+        1344,
+        1345,
+        1384,
+        1385,
+        1440,
+        1600
+      ],
+      "telephone": "tel:+18555476889",
+      "label": "(855) 54-POTTY (547-6889)"
+    },
+    "navigation": {
+      "browser": "159.0.8154.108",
+      "cases": 12,
+      "failed": 0,
+      "destinations": 42
+    },
+    "phone": {
+      "counts": {
+        "html": 1083,
+        "headers": 1079,
+        "footers": 1079,
+        "logos": 2158,
+        "phone_links": 4271
+      },
+      "links": [
+        [
+          [
+            "tel:+18555476889",
+            "(855) 54-POTTY (547-6889)"
+          ],
+          4269
+        ],
+        [
+          [
+            "tel:+18555476889",
+            "Phone (855) 54-POTTY (547-6889)"
+          ],
+          1
+        ],
+        [
+          [
+            "tel:+18555476889",
+            "Téléphone (855) 54-POTTY (547-6889)"
+          ],
+          1
+        ]
+      ],
+      "changed": []
+    },
+    "rentals": {
+      "browser": "159.0.8154.108",
+      "widths": [
+        320,
+        390,
+        768,
+        1440
+      ],
+      "problems": [],
+      "approved_icon_checks": 32,
+      "video_play_and_pause": 8,
+      "finder_navigations": 24,
+      "directory_filters": 64,
+      "directory_resets": 16,
+      "unit_filters": 48,
+      "completed_cases": 8
+    },
+    "city_card_layout": {
+      "widths": [
+        320,
+        390,
+        639,
+        640,
+        767,
+        768,
+        1023,
+        1024,
+        1280,
+        1440
+      ],
+      "checked": [
+        "PASS /toronto",
+        "PASS /fr/st-johns",
+        "PASS /windsor",
+        "PASS /fr/trois-rivieres"
+      ]
+    },
+    "form": {
+      "browser": "159.0.8154.108",
+      "contact_pages": 2,
+      "document_loads": 24,
+      "duplicate_submit_guards": 4,
+      "errors": 0,
+      "handled_field": 4,
+      "handled_gateway": 4,
+      "handled_general": 4,
+      "handled_invalid_json": 4,
+      "handled_negative": 4,
+      "handled_network": 4,
+      "handled_throttled": 4,
+      "handled_timeout": 4,
+      "honeypot_rejections": 4,
+      "local_validation_cases": 12,
+      "localized_menu_checks": 2,
+      "matched_multipart_requests": 44,
+      "mock_success_200": 4,
+      "mock_success_204": 4,
+      "native_fallback_mocks": 4,
+      "preview_delivery_blocked": 8,
+      "preview_selection_delivery_blocked": 4,
+      "real_submissions": 0,
+      "static_CSP_checks": 1083,
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    "quote_selections": {
+      "browser": "159.0.8154.108",
+      "calculator_ctas": 40,
+      "calculator_default_clear": 2,
+      "catalogue_path_checks": 1007,
+      "city_translation_round_trips": 2,
+      "errors": 0,
+      "language_handoff_without_private_fields": 2,
+      "real_navigations_to_selection": 63,
+      "real_submissions": 0,
+      "rejected_invalid_fragments": 12,
+      "remove_keeps_edited_fields": 6,
+      "selection_checks": 67,
+      "sticky_quote_button": 1,
+      "untouched_estimator_general_links": 2,
+      "verified_mock_posts": 12,
+      "widths": [
+        1440,
+        390,
+        320
+      ]
+    }
+  }
+}

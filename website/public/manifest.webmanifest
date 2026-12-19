@@ -1,0 +1,28 @@
+{
+  "name": "Porta-Potty.ca",
+  "short_name": "Porta-Potty",
+  "description": "Portable toilet rental across Canada. 48 cities, 10 provinces.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAFAFA",
+  "theme_color": "#072f22",
+  "icons": [
+    {
+      "src": "/brand-app.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/favicon.ico",
+      "sizes": "256x256",
+      "type": "image/x-icon"
+    }
+  ]
+}

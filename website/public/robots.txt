@@ -1,0 +1,18 @@
+User-Agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api
+
+User-Agent: GPTBot
+Allow: /
+
+User-Agent: Claude-User
+Allow: /
+
+User-Agent: PerplexityBot
+Allow: /
+
+User-Agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://porta-potty.ca/sitemap.xml

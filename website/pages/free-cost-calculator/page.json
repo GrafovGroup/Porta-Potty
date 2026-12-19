@@ -1,0 +1,12 @@
+{
+  "language": "en-CA",
+  "components": {
+    "navigation": "en-navigation",
+    "footer": "en-footer",
+    "calculator": "en-calculator"
+  },
+  "values": {
+    "switch": "/fr#calculator",
+    "control_id": "_R_1lfiuuivb_"
+  }
+}

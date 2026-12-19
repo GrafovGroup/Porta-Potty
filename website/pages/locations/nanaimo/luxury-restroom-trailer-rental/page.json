@@ -1,0 +1,10 @@
+{
+  "language": "en-CA",
+  "components": {
+    "navigation": "en-navigation",
+    "footer": "en-footer"
+  },
+  "values": {
+    "switch": "/fr/emplacements/nanaimo/location-luxury-restroom-trailer"
+  }
+}

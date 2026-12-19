@@ -1,0 +1,12 @@
+{
+  "language": "en-CA",
+  "components": {
+    "navigation": "en-navigation",
+    "footer": "en-footer",
+    "calculator": "en-calculator"
+  },
+  "values": {
+    "switch": "/fr/location-toilette-portative-abordable",
+    "control_id": "_R_95fiuuivb_"
+  }
+}

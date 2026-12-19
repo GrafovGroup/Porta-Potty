@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Porta-Potty.ca" viewBox="0 0 100 100">
+<title>Porta-Potty.ca</title>
+<g transform="translate(18 0) skewX(-11)">
+<path fill="#1A2C3A" fill-rule="evenodd" d="M28 16Q29 9 37 9h40q7 0 8 7l2 7H26zM30 27h53v51H30zm11 8v35h30V35z"/>
+<path fill="#EF630C" d="M46 40h20v5H46zm0 9h20v5H46zM25 81h64v8H25z"/>
+<path fill="#1A2C3A" d="M72 89h12v6H72zm-42 0h12v6H30zM58 60h8v5h-8z"/>
+<path fill="#EF630C" d="M2 32h23v7H-2zm-7 14h30v7H-9zm15 14h15v7H6z"/>
+</g>
+</svg>

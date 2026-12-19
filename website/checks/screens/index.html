@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maple Door · Porta-Potty.ca rebuild preview</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#eff4f1;color:#102e24;font:16px/1.45 system-ui,sans-serif}
+header{background:#072f22;color:#fff}
+.wrap{width:min(1400px,92%);margin:auto}
+header .wrap,nav,.choice{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header .wrap{padding:22px 0;justify-content:space-between}
+header img{width:218px;display:block}
+h1{margin:0;color:#ffd185;font-size:17px;font-weight:550}
+nav{margin:24px 0;justify-content:space-between}
+.choice{gap:6px}
+button,select{border:1px solid #bacdc2;border-radius:8px;padding:11px 16px;background:white;color:#0b402b;font:600 15px/1.35 system-ui,sans-serif;cursor:pointer}
+button[aria-pressed=true]{background:#0b402b;color:white;border-color:#0b402b}
+button:hover,select:hover{border-color:#0b402b}
+:focus-visible{outline:3px solid #c4630a;outline-offset:3px}
+figure{margin:0 0 40px}
+#screen{display:block;margin:0 auto;max-width:100%;height:auto;border-radius:10px;box-shadow:0 10px 28px #0f2c2114}
+figcaption{margin-top:20px;color:#435a4d;font-size:14px;text-align:center}
+@media(max-width:650px){button,select{padding:10px 12px;font-size:14px}select{width:100%}nav{gap:12px;margin:14px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><img alt="Porta-Potty.ca" src="../../brand/options/01-maple-door/reverse.svg"><h1>Maple Door · Rebuild preview</h1></div></header>
+<main class="wrap">
+<nav aria-label="Screenshot options">
+<select aria-label="Page or action" id="state">
+<option value="home">Homepage</option><option value="menu">Unit menu</option><option value="search">City finder</option>
+<option value="units">Rental catalogue</option><option value="city">Toronto</option><option value="service">Standard rental in Toronto</option>
+<option value="selection">Quote with a selection</option><option value="form">Blank quote form</option>
+</select>
+<div role="group" aria-label="Screen" class="choice" id="size"><button value="1440" aria-pressed="true">Desktop</button><button value="390" aria-pressed="false">Phone</button></div>
+<div role="group" aria-label="Language" class="choice" id="language"><button value="en" aria-pressed="true">English</button><button lang="fr" value="fr" aria-pressed="false">Français</button></div>
+</nav>
+<figure><a id="original" href="en-1440-home.jpg"><img id="screen" src="en-1440-home.jpg" alt="English homepage on desktop"></a>
+<figcaption aria-live="polite">Choose a page and open the image to view it at full resolution.</figcaption></figure>
+</main>
+<script>
+const get = id => document.getElementById(id);
+const selected = id => get(id).querySelector('[aria-pressed="true"]');
+function show(){
+  const state=get('state'), size=selected('size'), lang=selected('language');
+  const name=[lang.value,size.value,state.value].join('-')+'.jpg';
+  const label=[state.selectedOptions[0].text,lang.textContent,size.value==='390'?'390 × 865':'1440 × 940'].join(' · ');
+  get('original').href=name;
+  get('screen').src=name;
+  get('screen').alt=label;
+  document.querySelector('figcaption').textContent=label+' · Open the image to view it at full resolution.';
+}
+document.querySelectorAll('button').forEach(button=>button.onclick=()=>{
+  selected(button.parentElement.id).setAttribute('aria-pressed','false');
+  button.setAttribute('aria-pressed','true');
+  show();
+});
+get('state').onchange=show;
+show();
+</script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "language": "fr-CA",
+  "components": {
+    "navigation": "fr-navigation",
+    "footer": "fr-footer"
+  },
+  "values": {
+    "switch": "/locations/quebec-city/standard-portable-toilet-rental"
+  }
+}

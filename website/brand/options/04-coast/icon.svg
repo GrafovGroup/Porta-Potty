@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Porta-Potty.ca" viewBox="0 0 100 100">
+<title>Porta-Potty.ca</title>
+<circle cx="50" cy="50" r="46" stroke-width="6" stroke="#104C40" fill="none"/>
+<circle cx="61" cy="30" r="11" fill="#F39B14"/>
+<path fill="#104C40" d="M12 60 36 23l25 35 12-16 16 21c-16-5-30 2-40-2l-14-21-13 20zM26 62l9-14 9 14z"/>
+<path fill="#104C40" d="M16 66c26-9 44 10 69-1l-5 9c-17 7-38-8-58 0zM27 79c15-6 29 5 46 1q-21 17-46-1"/>
+</svg>

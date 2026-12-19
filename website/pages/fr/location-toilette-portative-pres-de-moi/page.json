@@ -1,0 +1,12 @@
+{
+  "language": "fr-CA",
+  "components": {
+    "navigation": "fr-navigation",
+    "footer": "fr-footer",
+    "calculator": "fr-calculator"
+  },
+  "values": {
+    "switch": "/porta-potty-rental-near-me",
+    "control_id": "_R_95fiuuivb_"
+  }
+}
