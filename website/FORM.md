@@ -1,8 +1,8 @@
 # Quote delivery
 
-The [English form](pages/contact/body.html) and [French form](pages/fr/contact/body.html) submit to `https://formspree.io/f/xnpvbend`. **The intended notification inbox is info@porta-potty.ca.** The Formspree account controls that destination. Neither the account settings nor receipt of real email have been verified. All browser tests use synthetic data and intercepted requests.
+The [English form](pages/contact/body.html) and [French form](pages/fr/contact/body.html) submit to `https://formspree.io/f/xnpvbend`. **The notification inbox is info@porta-potty.ca.** During the December 23, 2026 launch, Formspree delivered a verification email to this address. The verified address was saved as the sole recipient. The enabled form and email action were checked again after saving. The verification email confirms mailbox access. Actual inquiry delivery remains untested. Browser submission tests used synthetic data and intercepted requests.
 
-## Before going live
+## Ongoing checks
 
 1. In the authorized Formspree account, check that `xnpvbend` belongs to this site and sends notifications to the verified address `info@porta-potty.ca`. Check any [delivery rules](https://help.formspree.io/articles/advanced-features/form-rules) for overrides. Confirm domain restrictions, spam controls, limits and any challenge requirements.
 2. Review the site’s privacy notices against the data Formspree processes and the actual storage, retention and recipient arrangements. Keep the notification recipient and other service settings under account control.

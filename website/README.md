@@ -2,7 +2,7 @@
 
 The [rebuild branch](https://github.com/GrafovGroup/Porta-Potty/tree/codex/rebuild/website) serves **48 cities across 10 provinces**, with an English and French page for each city. The [main branch](https://github.com/GrafovGroup/Porta-Potty/tree/main) preserves the original website. Run the commands below from the `website` folder on `codex/rebuild`.
 
-This folder contains a standalone bilingual website. Keep a separate untouched backup. You can move this folder to another computer and edit it without the archive, Node, React, a database or a network connection. Use Python 3.9 or later and a modern web browser. This rebuild uses the original URL structure, phone display and bilingual content. Its two contact pages use [Formspree](FORM.md) on the HTTPS production domain. The local preview blocks real submissions. Production notification routing to info@porta-potty.ca still needs verification. Tracking is off.
+This folder contains a standalone bilingual website. Keep a separate untouched backup. You can move this folder to another computer and edit it without the archive, Node, React, a database or a network connection. Use Python 3.9 or later and a modern web browser. This rebuild uses the original URL structure, phone display and bilingual content. Its two contact pages use [Formspree](FORM.md) on the HTTPS production domain. The local preview blocks real submissions. The enabled notification workflow targets the verified address info@porta-potty.ca. No real quote was sent during the [launch checks](checks/launch.md). Tracking is off.
 
 ## Maple Door
 
@@ -60,7 +60,7 @@ The 1,080 page directories represent discovered public paths. One additional sou
 
 * The [URL report](URLS.md) explains new permanent redirects, retained aliases, original search directives and the English-only calculator guide. No public ranking or traffic outcome is guaranteed.
 * Use [the routing guide](deploy/README.md) when deploying the export. Folder-only static hosting defaults can break the original URLs and French widget. Do not serve the repository, this source directory, the preview process or any private backups.
-* The [form guide](FORM.md) covers delivery settings, domain restrictions, local testing and privacy. Enable live use only after checking the verified Formspree inbox, any forwarding rules and the consent and privacy wording.
-* Review pricing, trailer schema and bilingual provider responsibilities before launch. The city total has been confirmed against the 48 unique locations in the service areas list.
+* The [form guide](FORM.md) covers delivery settings, domain restrictions, local testing and privacy. Check the consent and privacy wording against actual processing, and verify delivery with a separately authorized test.
+* Review pricing, trailer schema and bilingual provider responsibilities when maintaining the site. The city total has been confirmed against the 48 unique locations in the service areas list.
 
 The separate [preservation snapshot](https://github.com/GrafovGroup/Porta-Potty/commit/3ac6d4230ce65ddc3e8a73cc83df7b22293c2ab8) is the reference for the automated URL comparison. From the full repository you can run `python3 website/tests/urls.py`. The site builder itself has no dependency on the archive. See [verification results](checks/README.md).

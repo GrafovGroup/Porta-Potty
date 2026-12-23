@@ -29,7 +29,7 @@ The optional icon generator produced identical files on two consecutive runs aft
 
 The Chrome header harness reported a slow browser shutdown after its 40 cases completed. Its contexts closed and its results showed zero failures. No security policy was relaxed for testing.
 
-The original application and private server were not used by the rebuilt pages. No changes were deployed. Production mail routing, actual delivery, live redirects, DNS, TLS, indexing and traffic after launch remain unverified. See the [handoff](../deploy/README.md), [Formspree checklist](../FORM.md) and [URL review](../URLS.md).
+The original application and private server were not used by the rebuilt pages. These prelaunch tests did not access production. The separate [production report](launch.md) covers the later cutover, HTTPS, redirects and notification settings. Live inquiry delivery, indexing and traffic remain unverified. See the [handoff](../deploy/README.md), [Formspree checklist](../FORM.md) and [URL review](../URLS.md).
 
 ## Repeating the checks
 
