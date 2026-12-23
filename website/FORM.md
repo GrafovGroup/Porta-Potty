@@ -1,6 +1,6 @@
 # Quote delivery
 
-The [English form](pages/contact/body.html) and [French form](pages/fr/contact/body.html) submit to `https://formspree.io/f/xnpvbend`. **The notification inbox is info@porta-potty.ca.** During the December 23, 2026 launch, Formspree delivered a verification email to this address. The verified address was saved as the sole recipient. The enabled form and email action were checked again after saving. The verification email confirms mailbox access. Actual inquiry delivery remains untested. Browser submission tests used synthetic data and intercepted requests.
+The [English form](pages/contact/body.html) and [French form](pages/fr/contact/body.html) submit to `https://formspree.io/f/xnpvbend`. **The notification inbox is info@porta-potty.ca.** During the December 23, 2026 launch, Formspree delivered a verification email to this address. The verified address was saved as the sole recipient. The enabled form and email action were checked again after saving. The verification email confirms mailbox access. After launch, one authorized test from each live form arrived in the inbox with its localized subject, correct reply address and matching details. Automated local tests continue to intercept requests.
 
 ## Ongoing checks
 

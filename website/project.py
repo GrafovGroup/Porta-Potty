@@ -12,6 +12,9 @@ from urllib.parse import parse_qs, unquote, urlsplit
 HOME = Path(__file__).resolve().parent
 QUOTE_TARGET = 'https://formspree.io/f/xnpvbend'
 CONTACT = {'contact', 'fr/contact'}
+PHONE_DISPLAY = '(855) - 54 - POTTY (76889)'
+# The imported page bodies repeat this literal in their local call links.
+CAPTURED_PHONE = '(855) 54-POTTY (547-6889)'
 TOKEN = re.compile(r'\{\{([a-zA-Z_0-9]+)\}\}')
 
 
@@ -30,6 +33,10 @@ def build(output, logo=None):
         raise SystemExit(f'Unknown logo {logo}. Choose a directory name in brand/options.')
     templates = {f.stem: f.read_text(encoding='utf8') for f in (HOME / 'templates').glob('*.html')}
     shutil.copytree(HOME / 'public', output)
+    for relative in ('404.html', 'fr/404.html', 'llms.txt'):
+        target = output / relative
+        source = target.read_text(encoding='utf8')
+        target.write_text(apply(source, {'phone_display': PHONE_DISPLAY}), encoding='utf8')
     for src, name in [('ink.svg', 'brand-logo.svg'), ('reverse.svg', 'brand-logo-reverse.svg'),
                       ('icon.svg', 'favicon.svg'), ('favicon.ico','favicon.ico'),
                       ('icon-180.png', 'brand-touch.png'), ('icon-512.png', 'brand-app.png')]:
@@ -38,9 +45,12 @@ def build(output, logo=None):
     for spec in sorted((HOME / 'pages').rglob('page.json')):
         page = spec.parent
         settings = json.loads(spec.read_text(encoding='utf8'))
-        components = {slot: apply(templates[name], settings['values'])
+        values = dict(settings['values'], phone_display=PHONE_DISPLAY)
+        components = {slot: apply(templates[name], values)
                       for slot, name in settings['components'].items()}
-        body = apply((page / 'body.html').read_text(encoding='utf8'), components)
+        source = (page / 'body.html').read_text(encoding='utf8')
+        body = apply(source.replace(CAPTURED_PHONE, '{{phone_display}}'),
+                     dict(components, phone_display=PHONE_DISPLAY))
         head = (page / 'head.html').read_text(encoding='utf8')
         target = QUOTE_TARGET if page.relative_to(HOME / 'pages').as_posix() in CONTACT else "'none'"
         result = apply(templates['layout'], dict(settings, head=head, body=body, quote_target=target))

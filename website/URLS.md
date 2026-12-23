@@ -55,7 +55,7 @@ Following HTML links from either homepage reaches **1,066 distinct paths**, up f
 | [Crawler rules](public/robots.txt) and [AI guide](public/llms.txt) | Crawler rules are unchanged. Both service coverage statements in the AI guide and the [web manifest](public/manifest.webmanifest) describe 48 cities. |
 | Open Graph and Twitter | Preserved URLs and images. Titles, descriptions and image labels reflect the corrected city count. Updated the incorrect Open Graph width and height fields on all 1,079 cards from the actual dimensions of 19 original image files. |
 | Structured data | All 2,945 JSON-LD blocks retained. The coverage correction updates breadcrumb, FAQ and service area text. The 6,124 first-party URL references point to local pages or files. All 961 schema phone values are `+18555476889`. |
-| Contact links | All 4,269 phone links preserve `(855) 54-POTTY (547-6889)` and dial `+18555476889`. All 1,087 email links use `info@porta-potty.ca`. See [quote delivery](FORM.md) for separate verification of form routing. |
+| Contact links | All 4,269 page phone links and both error page links display `(855) - 54 - POTTY (76889)` and dial `+18555476889`. All 1,087 email links use `info@porta-potty.ca`. See [quote delivery](FORM.md) for separate verification of form routing. |
 
 ## Run the regression test
 

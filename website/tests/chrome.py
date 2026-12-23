@@ -20,9 +20,9 @@ from playwright.async_api import async_playwright
 WIDTHS = (320, 390, 768, 1023, 1024, 1072, 1073, 1200, 1201, 1256, 1257,
           1279, 1280, 1306, 1344, 1345, 1384, 1385, 1440, 1600)
 TEL = 'tel:+18555476889'
-LABEL = '(855) 54-POTTY (547-6889)'
+LABEL = '(855) - 54 - POTTY (76889)'
 
-# Breakpoints and the phone label follow the preserved English and French
+# Test the current phone label at the breakpoints of both language
 # templates. Test actual rendered links, including hit targets, not hidden clones.
 INSPECT = r"""async ({width, lang, tel, label, state}) => {
     const errors = [];

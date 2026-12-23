@@ -1,5 +1,11 @@
 # Rebuild verification
 
+## Live phone display
+
+The English and French builds use **(855) - 54 - POTTY (76889)** in 4,271 call links and once in `llms.txt`. All links dial `+18555476889`. All 961 structured phone values remain unchanged. The update changed 1,081 HTML files, one stylesheet and the text guide. Both embedded calculators are unchanged. The header tests passed 40 language and viewport combinations. The responsive review covered 706 layouts and 78 mobile hit tests. The [gallery](screens/index.html) now includes 22 refreshed previews showing the updated phone label. See the current [export hashes](export.sha256) and [test results](verification.json).
+
+## Prelaunch reference
+
 The reference copy is [3ac6d4230c](https://github.com/GrafovGroup/Porta-Potty/commit/3ac6d4230ce65ddc3e8a73cc83df7b22293c2ab8). These are prelaunch results for the new editable project. See [recorded checks](verification.json) and [export hashes](export.sha256) for the Maple Door build.
 
 ## Confirmed service area
@@ -29,7 +35,7 @@ The optional icon generator produced identical files on two consecutive runs aft
 
 The Chrome header harness reported a slow browser shutdown after its 40 cases completed. Its contexts closed and its results showed zero failures. No security policy was relaxed for testing.
 
-The original application and private server were not used by the rebuilt pages. These prelaunch tests did not access production. The separate [production report](launch.md) covers the later cutover, HTTPS, redirects and notification settings. Live inquiry delivery, indexing and traffic remain unverified. See the [handoff](../deploy/README.md), [Formspree checklist](../FORM.md) and [URL review](../URLS.md).
+The original application and private server were not used by the rebuilt pages. These prelaunch tests did not access production. The separate [production report](launch.md) covers the later cutover, HTTPS, redirects and notification settings. Both subsequent live test emails arrived. Indexing and traffic remain unverified. See the [handoff](../deploy/README.md), [Formspree checklist](../FORM.md) and [URL review](../URLS.md).
 
 ## Repeating the checks
 

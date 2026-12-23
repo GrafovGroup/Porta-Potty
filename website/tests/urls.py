@@ -20,6 +20,8 @@ PROJECT = Path(__file__).resolve().parents[1]
 DOMAIN = 'https://porta-potty.ca'
 EMBED = '/embed/calculator'
 TEL = 'tel:+18555476889'
+CAPTURED_LABEL = '(855) 54-POTTY (547-6889)'
+DISPLAY_LABEL = '(855) - 54 - POTTY (76889)'
 MAIL = 'mailto:info@porta-potty.ca'
 CAMPAIGN = '?utm_source=local%20test&part=1&part=2'
 OLD_COVERAGE = re.compile(r'\b49(?= (?:Canadian [Cc]ities|[Cc]ities|[Vv]illes)\b)')
@@ -60,6 +62,8 @@ class Page(HTMLParser):
         html = source.read_text(encoding='utf-8')
         if route is not None:
             check(not OLD_COVERAGE.search(html), route, 'Stale coverage count')
+            check(CAPTURED_LABEL not in html and '{{phone_display}}' not in html,
+                  route, 'Stale or unresolved phone label')
             if route in ('/', '/fr'):
                 counters = re.findall(r'<span\b[^>]*\bdata-total="(\d+)"[^>]*>([^<]*)</span>', html)
                 check(counters == [('48', '48'), ('9', '9'), ('24', '24h'), ('98', '98%')],
@@ -278,9 +282,14 @@ def compare(archive, output):
         files[route] = output / 'embed/calculator-fr.html' if r['language'] == 'fr' else files[EMBED]
     check(len(files) == 1082, 'Calculator query inventory')
     counts = Counter(paths=1080, calculator_queries=2)
+    for name in ('404.html', 'fr/404.html'):
+        error = Page(output / name, '/' + name)
+        check([(href, text) for href, text in error.links if href.startswith('tel:')]
+              == [(TEL, DISPLAY_LABEL)], name, 'Incorrect phone link')
     for name in ('robots.txt', 'llms.txt'):
         expected = (archive / 'site' / name).read_bytes()
         if name == 'llms.txt':
+            expected = expected.replace(CAPTURED_LABEL.encode(), DISPLAY_LABEL.encode())
             expected = expected.replace(b'We serve 49 cities', b'We serve 48 cities')
             expected = expected.replace(b'Serving 49 Canadian cities', b'Serving 48 Canadian cities')
         check(expected == (output / name).read_bytes(),
@@ -400,7 +409,12 @@ def compare(archive, output):
                 expected[url] += 1
         actual = Counter(href for href, _ in now.links)
         check(actual == expected, path, 'Removed', expected - actual, 'Added', actual - expected)
-        check(contact(now) == contact(before), path, 'Contact number, address or label changed')
+        expected_contacts = Counter()
+        for (href, label), count in contact(before).items():
+            if href == TEL:
+                label = label.replace(CAPTURED_LABEL, DISPLAY_LABEL)
+            expected_contacts[href, label] += count
+        check(contact(now) == expected_contacts, path, 'Contact number, address or label changed')
         for href, text in now.links:
             if text in ('EN', 'FR'):
                 switch = pairs.get(path, {}).get(text.lower() + '-CA', '/fr#calculator')

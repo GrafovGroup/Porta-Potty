@@ -18,7 +18,7 @@
     ".woff2": 7,
     ".xml": 1
   },
-  "export_manifest_sha256": "4ceadeead0ce31c966c2de20eefa1e983f82ecebd028fcef9c7e0c48c447a164",
+  "export_manifest_sha256": "64ae1b6a01018c7296a36682b5c70d27eab255435f1ebc5fcd7b8b04211519c0",
   "city_update": {
     "html_scanned": 1083,
     "updated_city_phrases": 115,
@@ -424,5 +424,59 @@
         320
       ]
     }
+  },
+  "phone_update": {
+    "display": "(855) - 54 - POTTY (76889)",
+    "telephone": "tel:+18555476889",
+    "telephone_links": 4271,
+    "schema_phones": 961,
+    "llms_text_labels": 1,
+    "changed_html": 1081,
+    "changed_css": 1,
+    "changed_txt": 1,
+    "unchanged_files": 1421,
+    "header": {
+      "browser": "159.0.8154.113",
+      "cases": 40,
+      "failed": 0,
+      "states": {
+        "top": 40,
+        "menu": 14,
+        "footer": 40,
+        "restored": 40
+      },
+      "widths": [
+        320,
+        390,
+        768,
+        1023,
+        1024,
+        1072,
+        1073,
+        1200,
+        1201,
+        1256,
+        1257,
+        1279,
+        1280,
+        1306,
+        1344,
+        1345,
+        1384,
+        1385,
+        1440,
+        1600
+      ],
+      "telephone": "tel:+18555476889",
+      "label": "(855) - 54 - POTTY (76889)"
+    },
+    "layout": {
+      "issues": 0,
+      "rows": 706,
+      "visible": 2178,
+      "errors": []
+    },
+    "touch_targets": 78,
+    "public_checks": 48
   }
 }

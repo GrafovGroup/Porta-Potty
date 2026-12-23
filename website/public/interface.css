@@ -53,3 +53,21 @@ footer .site-logo { width: min(205px, 100%) }
   :lang(en) header nav .flex-1 > .dropdown > div:first-child > a { padding-left: 12px }
   :lang(en) header nav .flex-1 > .dropdown > div:first-child > button { padding-right: 12px }
 }
+
+/* Keep the vanity number together where space permits, including inline links on 404s. */
+main a[href^="tel:"].w-full { padding-inline: 12px }
+p a[href^="tel:"] { display: inline-block; max-width: 100% }
+@media (min-width: 64rem) and (max-width: 67rem) {
+  footer a[href^="tel:"] { gap: 4px; letter-spacing: -.025em }
+}
+@media (max-width: 48rem) {
+  main .flex:has(> a[href^="tel:"].rounded-xl) > a { padding-inline: 12px; font-size: 1rem }
+}
+@media (max-width: 24rem) {
+  main > section:first-of-type.pt-20 .relative.z-10 > div:last-child > a[href^="tel:"] {
+    padding-inline: 10px;
+    font-size: .875rem;
+  }
+  main .p-8:has(> a[href^="tel:"].w-full, > .space-y-5 > a[href^="tel:"]) { padding-inline: 16px }
+  main a[href^="tel:"].gap-3 .font-semibold { font-size: .875rem }
+}
